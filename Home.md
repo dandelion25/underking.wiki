@@ -23,7 +23,7 @@ WHERE IN THE WORLD IS **HEL'LNU**?
 
 The Underking's territory encompasses the great crater basin at the centre of the continent; hot, dry, and at times swallowed by a thick, vaguely sulfurous miasma, it is a land enriched by copper, gold, salts, and fertile, ashen soils. Irrigation is vital for the continued food security of the nation, and much of the water supply is maintained only through a combination of treaty and duress. 
 
-To Hel'lnu's northeast sit the mountainous territories of Gran Goodland, chosen domain of techno-witches unmatched in artifice and the art of skyborne piracy. To the north, the lawless hills of Kebek bristle with irreverent, anarchist peasants; to the west are scattered numberless feudals of the Noerr Court, each caught up in countless byzantine plots. Though each of these regions are in possession of not insignificant power, they are but small fry to the overwhelming might of the Holy Cyattan Empire in the desolate south, our main rival in the past seventy years.
+To the northeast lie the mountainous territories of Gran Goodland, chosen domain of techno-witches unmatched in artifice and the art of skyborne piracy. To the north, the lawless hills of Kebek bristle with irreverent, anarchist peasants; to the west are scattered numberless feudals of the Noerr Court, each caught up in countless byzantine plots. Though collectively powerful enough to beat back the Underking's forces, they are but small fry to the overwhelming might of the Holy Cat Empire in the desolate south, our main rival in the past seventy years.
 
 
 ***
@@ -31,12 +31,12 @@ To Hel'lnu's northeast sit the mountainous territories of Gran Goodland, chosen 
 
 SO WHAT DO I DO ABOUT THAT??
 
-I have no idea! All I know is that you are a bunch of snooty little schemers gathered in a clubhouse frantically talking over each other about what the hell _you're_ going to do. Maybe you'll bully the news out of a few poor little kobolds, or maybe you'll go buy some poison just for the hell of it. Of course, all of you were approached one day...
+I have no idea! All I know is that you're a bunch of little schemers frantically talking over each other about what the hell _you're_ going to do. Maybe you'll bully the news out of a few poor little kobolds, or maybe you'll go buy some poison just for the hell of it. Of course, all of you were approached one day...
 * No, nobody told you to do anything to anybody to help a certain country invade or gain influence or anything like that. Preposterous. Unthinkable, Horribly unpatriotic. Impossible! Yes, whoever suggested it should be beheaded. Quietly.
 * You're obviously trying to assassinate a certain someone in a certain faction, just gotta get close... (and you are most definitely not being paid by said person to say that, that would be stupid, obviously.)
 * The Underking is such a cool guy, wouldn't it be even cooler if there were _no_ successors? All for the good of Hel'lnu...
 * etc.
 
-Come up with your own schemes and political opinions! Don't be afraid to get foreigners involved, and don't be (too, remain a little) afraid of contradicting your fellow schemers. Maybe you'll find compromise someday! After all, you're all in this together.
+Come up with your own schemes and political opinions! Don't be afraid to get foreigners involved, and don't be (too/remain a little) afraid of contradicting your fellow schemers. Maybe you'll find compromise someday! After all, you're all in this together.
 
 ...right?
