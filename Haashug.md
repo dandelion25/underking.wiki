@@ -13,15 +13,22 @@ Neither wheat nor barley grow well in this harsh land, but the wells yield fresh
 
 Wanderers and settled peoples coexist here, the latter gathering in high villages and unwalled cities among the trees - it is of note that few walls are necessary here, for armies cannot travel easily through the terrain of this region.
 
-Wuitam is currently controlled by the Noerr Court.
+Wuitam is controlled by the Noerr Court.
 
 ### Na'geyr
 The Na'geyr mountainous region extends southwards from the Continent, near the western edge of the Haashug peninsula; it terminates roughly halfway down, parallel with the start of the Tus'geyrh mountain range to the East. It is a cold, dry landscape carved by giants, with great channels blasted through its flat-topped mountains - were Wuitam stripped of all its trees, lofted many fathoms into the air, and simply made larger and harsher in every respect, it would much resemble Na'geyr.
 
-The rocky earth is unsuitable for tilling, and the scarcity of water makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain reside on the sun-licked sides of the mountains.
+The rocky ground is unsuitable for tilling, and the scarcity of water occasionally makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain reside on the sun-licked sides of the mountains.
 
 Though sparse villages and mining towns exist in these mountains, most who live here are nomads.
 
-The north of Na'geyr is under the protection of the Noerr Court; its southern reaches are organised by the witches of Goodland.
+Northern Na'geyr is considered territory of the Noerr Court; its southern reaches are allied to the witches of Gran Goodland.
 
 ### Mifoss
+The windswept coastal plain to the west of the Na'geyr mountains is pleasantly temperate for much of the year. Interspersed with young pine forests, bogs, small streams, and no small amount of wild game, it presents a stark contrast to the climes further east - its mild summers, harsh winter storms, and sparse, but not infrequent rains would make it a much-desired fief for lords and generals of the Noerr Court, were it not occupied by many fearsome powers.
+
+Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's wealth lies in the maritime bounties of the Boiling Coast.
+
+Though it is a settled land, many of cities and towns are heavily fortified, with the thickest bastions facing towards the sea.
+
+Mifoss is allied to the witches of Gran Goodland.
