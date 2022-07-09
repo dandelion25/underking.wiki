@@ -2,7 +2,7 @@
 
 The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Haashug Strait - a tract bitterly contested by the region's navies and pirates.
 
-The Haashug region can be divided into twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Tus'geyrh**, **Ul**, **Tumuscam**, **Horaass**, **Biligass**, **Kassad**, **Kuttam**, and **Hofor**.
+The Haashug region can be divided into twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Tus'geyrh**, **Ul**, **Tumuscam**, **Horaass**, **Biligass**, **Laimad**, **Kuttam**, and **Hofor**.
 
 ***
 
@@ -41,3 +41,19 @@ Though somewhat stony, the soil is sufficient and amenable to tilling; however i
 Though it is a settled land, many of cities and towns are heavily fortified. Ominously, their greatest bastions face towards the sea.
 
 Mifoss is allied to the witches of Gran Goodland.
+
+### Tus'geyrh
+
+### Ul
+
+### Tumuscam
+
+### Horaass
+
+### Biligass
+
+### Laimad
+
+### Kuttam
+
+### Hofor
