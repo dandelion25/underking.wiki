@@ -2,18 +2,27 @@
 
 The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Haashug Strait - a tract bitterly contested by the region's navies and pirates.
 
-The Haashug region can be divided into twelve major subregions: **Wuitam**, **Na'geyr**, **Mifoss**, **Nemm**, **Tus'geyrh**, **Ul**, **Tumuscam**, **Horaass**, **Biligass**, **Kassad**, **Kuttam**, and **Hofor**.
+The Haashug region can be divided into twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Tus'geyrh**, **Ul**, **Tumuscam**, **Horaass**, **Biligass**, **Kassad**, **Kuttam**, and **Hofor**.
 
 ***
 
 ### Wuitam
-Covering much of the base of the Haashug peninsula, Wuitam is a forested, heavily eroded wildland stretching between the mountains of Na'geyr and the Inner Sea. Though younger growths occasionally dot the landscape, much of the region's flora consists of groves of gnarled, ancient trees beneath which no light can reach; perhaps because of the deadly downpours of seasonal storms, the landscape is broken up between vast, empty channels and islands of this seemingly impenetrable vegetation.
+Covering much of the base of the Haashug peninsula, Wuitam is a forested, heavily eroded wildland stretching between the mountains of Na'geyr - the source of the Painted River - and the Inner Sea. Though younger growths occasionally dot the landscape, much of the region's flora consists of groves of gnarled, ancient trees beneath which no light can reach; perhaps because of the deadly downpours of seasonal storms, the landscape is broken up between vast, empty channels and islands of this seemingly impenetrable vegetation.
 
-Neither wheat nor barley grow well in this harsh land, but the wells yield fresh, cold water; hardy roots make for adequate fare, and the native vines yield fruits of great delicacy, raw, cooked, and pressed into wines. Great tame rats are delicacies in this region - sadly, they do not thrive easily in foreign lands.
+Both the shape of the land and the character of its soil make it unsuitable for even barley, but the wells yield fresh, cold water; hardy roots make for adequate fare, and the native vines yield fruits of great delicacy, raw, cooked, and pressed into wines. Great tame rats are delicacies in this region - sadly, they do not thrive easily in foreign lands.
 
-Wanderers and settled peoples coexist here, the latter gathering in high villages and unwalled cities among the trees - it is of note that few walls are necessary here, for armies cannot travel easily through the terrain of this region.
+The settled peoples of this land gather in high villages and unwalled cities within Wuitam's ancient groves - it is of note that few walls are necessary here, for armies cannot travel easily through the terrain of this region.
 
 Wuitam is controlled by the Noerr Court.
+
+### Nemm
+Downstream of the Wuitam wildlands, the great marshes of Nemm extend far to the southeast. Along its coast lies the terminus of the Painted River, its braids and tributaries cutting caves and cavities of unknowable depth into the region's limestone beds - so many channels run beneath the land of Nemm that its builders have grown wary of laying heavy foundations, for fear of disturbing unseen structures in the depths below. Wild grains thrive in the mud of Nemm, as do fish and migrating birds that come and go with the land's seasonal floods.
+
+The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other Continental crops. There is little ill to speak of it, though the land itself is host to a many pests and blights.
+
+Nestled near Nemm's lakes and riverbends are walled cities of earth and straw, many of which use bridges and canals in place of streets.
+
+Nemm is presently contested between the Noerr Court and the kingdom of Hel'lnoh.
 
 ### Na'geyr
 The Na'geyr mountainous region extends southwards from the Continent, near the western edge of the Haashug peninsula; it terminates roughly halfway down, parallel with the start of the Tus'geyrh mountain range to the East. It is a cold, dry landscape carved by giants, with great channels blasted through its flat-topped mountains - were Wuitam stripped of all its trees, lofted many fathoms into the air, and simply made larger and harsher in every respect, it would much resemble Na'geyr.
@@ -25,10 +34,10 @@ Though sparse villages and mining towns exist in these mountains, most who live 
 Northern Na'geyr is considered territory of the Noerr Court; its southern reaches are allied to the witches of Gran Goodland.
 
 ### Mifoss
-The windswept coastal plain to the west of the Na'geyr mountains is pleasantly temperate for much of the year. Interspersed with young pine forests, bogs, small streams, and no small amount of wild game, it presents a stark contrast to the climes further east - its mild summers, harsh winter storms, and sparse, but not infrequent rains would make it a much-desired fief for lords and generals of the Noerr Court, were it not occupied by many fearsome powers.
+The windswept coastal plain to the northwest of the Na'geyr mountains is pleasantly temperate for much of the year. Interspersed with young evergreen forests, bogs, small streams, and no small amount of wild game, it presents a stark contrast to the climes further east - its mild summers, harsh winter storms, and sparse, but not infrequent rains would make it a much-desired fief for lords and generals of the Noerr Court, were it not home to so many fearsome powers.
 
-Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's wealth lies in the maritime bounties of the Boiling Coast.
+Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's wealth lies in the maritime bounties of the Boiling Coast.
 
-Though it is a settled land, many of cities and towns are heavily fortified, with the thickest bastions facing towards the sea.
+Though it is a settled land, many of cities and towns are heavily fortified. Ominously, their greatest bastions face towards the sea.
 
 Mifoss is allied to the witches of Gran Goodland.
