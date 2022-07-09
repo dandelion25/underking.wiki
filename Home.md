@@ -9,7 +9,7 @@ WHO IS THE **UNDERKING**?
 
 The **Underking** is monarch of the glorious kingdom of **Hel'lnu**. Though a modest seventeen metres in height, he is well-respected throughout the known world; in all two hundred years of putting down Hel's rivals and internal uprisings, he has gained not a single blade-wrought scar. If any other were so described, they might be considered a coward - but the Underking has earned a reputation as an unrivalled tactician, considered by some to be the greatest since the First Underqueen.
 
-It is commonly understood, however, that the Underking is now feeling quite fed up. No longer willing or able to grapple with the inane and volatile politics of the Kingdom's thousand squabbling dukes and duchesses, His Majesty has expressed a desire to retire to the tropical province of **Un-bahham'as** while he is still young and handsome.
+It is commonly understood, however, that the Underking is now feeling quite fed up. No longer willing or able to grapple with the inane and volatile politics of the Kingdom's thousand squabbling dukes and duchesses, His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and handsome.
 
 As a result, there's currently a bit of a succession crisis.
 
