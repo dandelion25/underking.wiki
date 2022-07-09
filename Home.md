@@ -5,7 +5,7 @@ Welcome to the **underking** wiki!
 ***
 
 
-WHO IS THE **UNDERKING**?
+### WHO IS THE **UNDERKING**?
 
 The **Underking** is monarch of the glorious kingdom of **Hel'lnoh**. Though a modest seventeen metres in height, he is well-respected throughout the known world; in two hundred years of putting down Hel's rivals and internal uprisings, he has gained not a single scar in battle. So spoken of any other, one might consider them a coward - but the Underking is known to all as an unrivalled duellist and tactician, perhaps the greatest in Hel since the rise of First Underqueen, founder of Hel'lnoh.
 
@@ -17,7 +17,7 @@ As a result, there's currently a bit of a succession crisis.
 ***
 
 
-WHERE IN THE WORLD IS **HEL'LNOH**?
+### WHERE IN THE WORLD IS **HEL'LNOH**?
 
 **Hel'lnoh** was founded just over one thousand years ago, in the year 37 of this calendar cycle. Rising from the ashes of the kingdom of Hel'yis, burned to the ground because its last king was admittedly a bit of an asshole, the First Underqueen undertook a campaign so devastating that, at its end, every neighbouring kingdom - even those that did not fight the Underqueen's armies - agreed to relenquish control of land within the Hel Caldera to Her Majesty's domain. Though many of our greatest cities were lost in Hel'yis's fall, our provincial capitals - Imabesti, Aloffit, Adaeryu, Uwuk, Nommi, Ahaet'het and Tyred, from which our princes rule over the kingdom - were soon rebuilt under Her Majesty's oversight.
 
@@ -30,7 +30,7 @@ Hel'lnoh is bordered by four powers, with which it has courted both hostile and 
 ***
 
 
-SO WHAT DO I DO ABOUT THAT??
+### SO WHAT DO I DO ABOUT THAT??
 
 I have no idea! All I know is that you're a bunch of little schemers frantically talking over each other about what the hell _you're_ going to do. Maybe you'll bully the news out of a few poor little kobolds, or maybe you'll go buy some poison just for the hell of it. Of course, all of you were approached one day...
 * No, nobody told you to do anything to anybody to help a certain country invade or gain influence or anything like that. Preposterous. Unthinkable, Horribly unpatriotic. Impossible! Yes, whoever suggested it should be beheaded. Quietly.
