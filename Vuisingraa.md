@@ -1,5 +1,7 @@
-_Vuisingraa is a broken realm; it extends endlessly in all directions, each and every crevice filled with ruins and abandoned structures of ancient provenance. Torn apart at the seams by unimaginable sorceries, its very existence spilt out unto itself in a self-sustaining generative circle, the centrepiece of a ritual during which time stood still, the opus magnum of a vast empire witness to the subjugation of uncountable realities._
+**Vuisingraa** is a broken realm; its shattered pieces extend endlessly in all directions, each and every fragment filled with ruins and blighted gardens of ancient provenance. Torn apart at the seams by unimaginable sorceries, its very existence spilt out unto itself in a self-sustaining generative circle - its circumference, the centrepiece of a ritual to bind time itself, the opus magnum of an empire no doubt witness to the subjugation of uncountable realities.
 
-_All stitches must fray, however, and these borrowed folds were no exception; when the clocks finally began to tick again, Vuisingraa began to collapse in on itself. Before long, it was as if there had never been anyone there at all - at least, to an unskilled eye._
+What monarch thought it wise to even consider risking such a terminal fate upon one's homeland, it is a question pondered by planeswalkers throughout the known world; one way or another, there is no cure for the fractal blight that has settled itself upon the realm of Vuisingraa: what occurs here has not, and what has not occurred, has.
 
-_There is no earth in Vuisingraa._
+It is, perhaps, the only known example of a realm of true magic.
+
+***
