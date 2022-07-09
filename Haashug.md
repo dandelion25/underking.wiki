@@ -25,7 +25,7 @@ Nestled near Nemm's lakes and riverbends are walled cities of earth and straw, m
 Nemm is presently contested between the Noerr Court and the kingdom of Hel'lnoh.
 
 ### Na'geyr
-The mountain ridge of Na'geyr extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Tus'geyrh mountain range to the East. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
+The mountain ridge of Na'geyr extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Tus'geyrh mountain range to the East. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
 
 The rocky ground is unsuitable for tilling, and the scarcity of water occasionally makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain reside on the sun-licked sides of the mountains.
 
