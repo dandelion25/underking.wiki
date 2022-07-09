@@ -7,9 +7,9 @@ Welcome to the **underking** wiki!
 
 ### Who is the Underking?
 
-The **Underking** is monarch of the glorious kingdom of **Hel'lnoh**. Though a modest seventeen metres in height, he is well-respected throughout the known world; in two hundred years of putting down Hel's rivals and internal uprisings, he has gained not a single scar in battle. So spoken of any other, one might consider them a coward - but the Underking is known to all as an unrivalled duellist and tactician, perhaps the greatest in Hel since the rise of First Underqueen, founder of Hel'lnoh.
+The **Underking** is monarch of the glorious kingdom of **Hel'lnoh**. Though young and relatively unmarked, he is respected throughout the known world as an unrivalled duellist and general; in two hundred years of putting down Hel's rivals and internal uprisings, he has never failed to bring victory to the kingdom of Hel'lnoh. Alas - while His Majesty's tactical acumen is considered by many to be superior even to that of the First Underqueen herself, the duties and proceedings of the court have never once failed to arouse his profound and utter disinterest.
 
-It is commonly understood, however, that the Underking is now feeling quite fed up with governing the kingdom. No longer willing or able to grapple with the inane and volatile politics of the Kingdom's thousand squabbling dukes and duchesses, His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and handsome.
+After two hundred years of dutifully tending to matters of the kingdom, it is commonly understood that His Majesty is now quite fed up with governing. No longer willing to grapple with the volatile politics of the Kingdom's thousand squabbling dukes and duchesses, His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and handsome - and despite the legions of courtiers attempting to convince him otherwise, the Underking has declared himself no longer fit for the throne.
 
 As a result, there's currently a bit of a succession crisis.
 
