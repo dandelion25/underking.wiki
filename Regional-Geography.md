@@ -2,7 +2,7 @@
 
 The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Haashug Strait - a tract bitterly contested by the region's navies and pirates.
 
-Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Tus'geyrh**, **Ulr**, **Tumuscam**, **Horaass**, **Bimiiad**, **Laimad**, **Kuttam**, and **Hofor**.
+Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Tuu'geyrh**, **Ulr**, **Tumuscam**, **Horaass**, **Bimiiad**, **Laimad**, **Kuttam**, and **Hofor**.
 
 ***
 
@@ -25,7 +25,7 @@ _Nestled near Nemm's lakes and riverbends are walled cities of earth and straw, 
 _Nemm is presently contested between the Noerr Court and the kingdom of Hel'lnoh._
 
 ### Na'geyr
-The mountain ridge of **Na'geyr** extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Tus'geyrh mountain range to the East. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
+The **Na'genaad** mountain range extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Tuu'geyrh mountain range to the East, south of Nemm. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
 
 _The rocky ground is unsuitable for tilling, and the scarcity of water occasionally makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain reside on the sun-licked sides of the mountains._
 
@@ -38,11 +38,12 @@ The windswept coastal plain of **Mifoss** stretches between Na'geyr and the Flai
 
 _Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's wealth lies in the maritime bounties of the Boiling Coast._
 
-_Though it is a settled land, many of cities and towns are heavily fortified. Ominously, their greatest bastions face towards the sea._
+_Though it is a settled land, many of cities and towns are heavily fortified. Concerningly, most of their bastions face towards the sea._
 
 _Mifoss is allied to the witches of Gran Goodland._
 
-### Tus'geyrh
+### Tuu'geyrh
+The **Tuu'genaad** mountain range 
 
 ### Ulr
 
