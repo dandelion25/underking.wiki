@@ -8,7 +8,7 @@ The witches of **Gran Goodland** roost in the Northwest.
 
 The **Noerr Court** stretches to the Northeast.
 
-The **Kingdom of Hel'lno** lies in the heartland.
+The **Kingdom of Hel'lnoh** lies in the heartland.
 
 The **Kebekian Commonwealth** sits to the West.
 
@@ -52,7 +52,7 @@ The **Holy Catskatat Dominion** reigns over the South.
 
 ***
 
-## Hel'lno
+## Hel'lnoh
 
 ### Territories
 
