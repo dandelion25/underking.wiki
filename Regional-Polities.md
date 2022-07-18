@@ -16,20 +16,18 @@ The **Holy Catskatat Empire** reigns over the South.
 
 ***
 
-### Gran Goodland
+## Gran Goodland
 
-***
 
-### Noerr Court
+## Noerr Court
 
-***
 
-### Hel'lno
+## Hel'lno
 
-***
 
-### Kebekian Commonwealth
+## Kebekian Commonwealth
 
-**
 
-### Holy Catskatat Empire
+## Holy Catskatat Empire
+
+
