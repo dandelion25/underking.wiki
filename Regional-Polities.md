@@ -12,13 +12,13 @@ The **Kingdom of Hel'lno** lies in the heartland.
 
 The **Kebekian Commonwealth** sits to the West.
 
-The **Holy Catskatat Empire** reigns over the South.  
+The **Holy Ca'tt Empire** reigns over the South.  
 
 ***
 
 ## Gran Goodland
 
-### Provinces
+### Territories
 
 ### Society
 
@@ -36,7 +36,7 @@ The **Holy Catskatat Empire** reigns over the South.
 
 ## Noerr Court
 
-### Provinces
+### Territories
 
 ### Society
 
@@ -54,7 +54,7 @@ The **Holy Catskatat Empire** reigns over the South.
 
 ## Hel'lno
 
-### Provinces
+### Territories
 
 ### Society
 
@@ -72,7 +72,7 @@ The **Holy Catskatat Empire** reigns over the South.
 
 ## Kebekian Commonwealth
 
-### Provinces
+### Territories
 
 ### Society
 
@@ -88,9 +88,10 @@ The **Holy Catskatat Empire** reigns over the South.
 
 ***
 
-## Holy Catskatat Empire
+## Holy Ca'tt Empire
 
-### Provinces
+
+### Territories
 
 ### Society
 
@@ -99,6 +100,17 @@ The **Holy Catskatat Empire** reigns over the South.
 ### Economy
 
 ### History
+#### Pre-Founding
+
+The existence of cat kingdoms and their peculiar magicks had been recorded by the ancients, in the time before An Besar and his sorceries caused the destruction of their civilisation - but for centuries, such texts were laughed off by scholars who had only seen their scattered remnants begging and chasing rats to survive. Small and short-lived, they were either overlooked or seen as pests, forced to fight one another for scraps and territory - yet, not all were so quick to dismiss the cats. There were those who forged lasting friendships with the cat clans, and their services were much-valued by thieves, spies, and conspirators; those both mad and well-connected often spoke of a cat uprising, much to the confusion of their compatriots.
+
+#### Rise
+
+In the late 870s, a small marauding fleet based in the small town of Catskatat began to gain notoriety along the Boiling Coast. Armed with strange, thundering tubes projecting iron balls at great speed, they reduced a great many ships and fortifications to rubble - countless slaves were taken by the fleet as ransom, and many coastal towns were forced to swear fealty to the fleet in exchange for their lives.
+
+Those slaves who served as emissaries to the Catskatat Fleet 
+
+
 
 ### Assets
 
