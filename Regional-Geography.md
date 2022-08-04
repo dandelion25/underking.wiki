@@ -2,7 +2,7 @@
 
 The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Haashug Strait - a tract bitterly contested by the region's navies and pirates.
 
-Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Tuu'geyrh**, **Ulr**, **Tumuscam**, **Horaass**, **Bimiiad**, **Laimad**, **Kuttam**, and **Hofor**.
+Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Ennasseram**, **Ulr**, **Tumuscam**, **Horaass**, **Bimiiad**, **Laimad**, **Kuttam**, and **Hofor**.
 
 ***
 
@@ -18,16 +18,16 @@ _Wuitam is controlled by the Noerr Court._
 ### Nemm
 Downstream of the Wuitam wildlands, the great marshes of **Nemm** extend far to the southeast. Along its coast lies the terminus of the Painted River, its braids and tributaries cutting caves and cavities of unknowable depth into the region's limestone beds - so many channels run beneath the land of Nemm that its builders have grown wary of laying heavy foundations, for fear of disturbing unseen structures in the depths below. Wild grains thrive in the mud of Nemm, as do fish and migrating birds that come and go with the land's seasonal floods.
 
-_The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other Continental crops. There is little ill to speak of it, though the land itself is host to a many pests and blights._
+_The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other Continental crops. There is little ill to speak of it, though the land itself is host to many pests and blights._
 
 _Nestled near Nemm's lakes and riverbends are walled cities of earth and straw, many of which use bridges and canals in place of streets._
 
 _Nemm is presently contested between the Noerr Court and the kingdom of Hel'lnoh._
 
 ### Na'geyr
-The **Na'genaad** mountain range extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Tuu'geyrh mountain range to the East, south of Nemm. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
+The **Na'genaad** mountain range extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Ennasseram mountain range to the East, south of Nemm. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
 
-_The rocky ground is unsuitable for tilling, and the scarcity of water occasionally makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain reside on the sun-licked sides of the mountains._
+_The rocky ground is unsuitable for tilling, and the scarcity of water occasionally makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain grow on outcrops and gravelly terraces._
 
 _Though sparse villages and mining towns exist in these mountains, most who live here are nomads._
 
@@ -42,8 +42,8 @@ _Though it is a settled land, many of cities and towns are heavily fortified. Co
 
 _Mifoss is allied to the witches of Gran Goodland._
 
-### Tuu'geyrh
-The **Tuu'genaad** mountain range 
+### Ennasseram
+The **Ennasseram** mountain range 
 
 ### Ulr
 
