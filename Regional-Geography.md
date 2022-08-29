@@ -2,7 +2,7 @@
 
 The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Haashug Strait - a tract bitterly contested by the region's navies and pirates.
 
-Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Ennasseram**, **Ulr**, **Tumuscam**, **Horaass**, **Bimiiad**, **Laimad**, **Kuttam**, and **Hofor**.
+Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Ennazer**, **Tumus**, **Hora**, **Kattam**, **Laimad**, **Ulr**, and **Garac**.
 
 ***
 
@@ -20,41 +20,46 @@ Downstream of the Wuitam wildlands, the great marshes of **Nemm** extend far to 
 
 _The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other Continental crops. There is little ill to speak of it, though the land itself is host to many pests and blights._
 
-_Nestled near Nemm's lakes and riverbends are walled cities of earth and straw, many of which use bridges and canals in place of streets._
+_Nestled near Nemm's lakes and river-bends are great cities of earth and straw, many of which use bridges and canals in place of streets._
 
-_Nemm is presently contested between the Noerr Court and the kingdom of Hel'lnoh._
+_Nemm is split between the Noerr Court and the kingdom of Hel._
 
 ### Na'geyr
-The **Na'genaad** mountain range extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Ennasseram mountain range to the East, south of Nemm. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
+The **Na'genaad** mountain range extends southwards from the Continent, near the western edge of the Haashug peninsula; its terminus coincides with the start of the Ennazer mountain range to the East, south of Nemm. Cold, dry, and battered by the elements, the landscape of Na'geyr appears as if carved by giants, with great channels blasted through its peculiar, flat-topped mountains - were the region of Wuitam stripped its trees, lofted many fathoms skywards, and made greater and harsher in every respect, one might not notice the difference.
 
 _The rocky ground is unsuitable for tilling, and the scarcity of water occasionally makes one wonder if anyone can live here at all. Still, the brambles are enough to feed goats, and hardy varieties of grain grow on outcrops and gravelly terraces._
 
 _Though sparse villages and mining towns exist in these mountains, most who live here are nomads._
 
-_Northern Na'geyr is considered territory of the Noerr Court; its southern reaches are allied to the witches of Gran Goodland._
+_Northern Na'geyr is considered territory of the Noerr Court; its southern reaches are vassal to the witches of Gran Goodland._
 
 ### Mifoss
 The windswept coastal plain of **Mifoss** stretches between Na'geyr and the Flailing Ocean, exhibiting a pleasant, almost temperate climate. Interspersed with streams, bogs, and young forests filled with plentiful wild game, it presents a stark contrast to the climes further east - were it not such a dangerous region, its mild summers, harsh winter storms, and sparse, but not infrequent rains would have made it a much-desired fief for lords and generals of the Noerr Court.
 
-_Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's wealth lies in the maritime bounties of the Boiling Coast._
+_Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's prosperity is tied to the maritime bounty of the Boiling Coast._
 
-_Though it is a settled land, many of cities and towns are heavily fortified. Concerningly, most of their bastions face towards the sea._
+_Thickly walled towns and fishing villages are common here, _
 
-_Mifoss is allied to the witches of Gran Goodland._
+_Mifoss is split between Kebek and the witches of Gran Goodland._
 
-### Ennasseram
-The **Ennasseram** mountain range 
+### Ennazer
+The **Ennazer** mountains stretch across the coast of the Inner Sea, their rumbling peaks shedding vast quantities of black gravel and refuse onto the surrounding lands. Hundreds of steaming, acidic crater lakes dot the region, their toxic miasmas choking out what little green vegetation might have otherwise inhabited the rocky landscape - in their place grow tangles of strange, yellow crusts valued throughout the known world for their peculiar alchemical properties.
 
-### Ulr
+_Mining towns and ports dot the region despite the harsh environment, 
 
-### Tumuscam
+_Ennazer is split between the Kingdom of Hel and the Myaas'qh Confederation._
 
-### Horaass
+### Tumus
+**Tumus**, the cracked and boiling lowland nestled between the mountains, supposedly had not always been in this state: among the rock-spirits of this land there are ancient stories - even by their standards - of the colossal disturbance that blasted away the great plateau linking the easterna and western mountains. Either naturally or by the lingering of some primordial ire, these gravelly badlands have gained a reputation for giving way suddenly to deadly spouts of steam and mud. The climate here is both peculiarly wet and spectacularly dry, with most moisture coming from the land's geysers and brackish lakes.
 
-### Bimiiad
+_
+
+### Hora
+
+### Kattam
 
 ### Laimad
 
-### Kuttam
+### Ulr
 
-### Hofor
+### Garac
