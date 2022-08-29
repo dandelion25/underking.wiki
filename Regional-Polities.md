@@ -12,7 +12,7 @@ The **Kebekian Commonwealth** sits to the West.
 
 The **Kingdom of Hel'lnoh** lies in the heartland.
 
-The **Myaas'qh Sun Empire** reigns over the South.  
+The **Myaas'qh Confederation** reigns over the South.  
 
 ***
 
@@ -88,7 +88,7 @@ The **Myaas'qh Sun Empire** reigns over the South.
 
 ***
 
-## Myaas'qh Empire
+## Myaas'qh Confederation
 
 
 ### Territories
@@ -101,7 +101,7 @@ Ruled by Prince
 
 ### Economy
 
-The Myaas'qh Empire takes advantage of its location at the southern end of the peninsula, enacting steep tolls on maritime shipping headed into the Inner Sea; 
+The Myaas'qh Confederation heavily exploits of its location at the southern end of the peninsula, enacting steep tolls on maritime shipping headed into the Inner Sea; 
 
 ### History
 #### Prehistory
@@ -112,9 +112,11 @@ The existence of cat kingdoms was recorded by the ancients, in the time of the F
 
 In the late 870s, a small marauding fleet based in the small town of Catskatat began to gain notoriety along the Boiling Coast. Armed with strange, thundering tubes, they reduced a great many ships and fortifications to rubble - thousands of slaves were taken aboard the fleet as ransom, and many of coastal towns were forced to swear fealty to the mysterious fleet that now terrorised the Haashug Strait. Rumours abounded of the origin of the The only thing that could be learned from the fleet's unsettlingly loyal slave-emissaries was the name of the flagship - the Iron Rat - and the name of its thundering armament: kannons.
 
-A new cult began to spread amongst the slaves and tributaries of the Catskatat Fleet, in veneration of the golden sky disc and the cats that protected it; expounded upon by slave-priests and peculiar, disembodied voices promising freedom in return for belief, great crowds began gathering for sermons within months of their capitulation. The local cats, oddly, were not perturbed by this sudden adoration - and soon, they too began to serve as priests and preachers, gaining the respect of entire villages for the first time in millennia. By the early 890s, man and cat were, outside the sacred right of cats, seen as equal beings by all but the most obstinate; such individuals disappeared quietly in the night. Sometimes it was by accident - too perfect to be coincidental, yet untraceable all the same - but most of the time it was by the hand of the townspeople, fearful of reproach by the touring Catskatat Fleet.
+A new cult began to spread amongst the slaves of the quietly growing Catskatat Fleet, in veneration of the golden sky disc and the cats that protected it; expounded upon by slave-priests and peculiar, disembodied voices promising freedom in return for belief, small crowds began gathering for for the sermons. The local cats, oddly, were not perturbed by this sudden adoration - and soon, they too began to serve as priests and preachers, gaining the respect of larger peoples for the first time in millennia. By the early 890s, man and cat were largely accepted as being of equal ability by all but the most obstinate.
 
-When the crew of the fleet finally revealed themselves, it was to the shock of many - but the townspeople, now accustomed to addressing cats as equals, saw clearly that they had little choice but to accept the captain of the Iron Rat as their Prince. Thus was raised the Holy Catskatat Dominion in the year 904, blessed be its name.
+By this time, the identity of the Iron Rat's captain was common knowledge 
+
+the year 904 (founding)
 
 ### Assets
 
