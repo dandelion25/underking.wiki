@@ -1,18 +1,18 @@
 # Polities of Haashug
 
-The Haashug Peninsula's varied terrain and proximity to the kraken-swarming Flailing Ocean has long rendered it a difficult land to both hold and conquer, with few safe roads and fewer secure naval routes. Many eastern empires have attempted to conquer this place; most have failed. Those unlucky enough to succeed, but wise enough to withdraw from the territory's natural scourges and internal conflicts, have done so - as with the exile of the Noerr Court from the domain of Great Haggarka - and those foolish enough to stay seldom hang on for long; the famously regicidal lands of Kebek were once a Baalandish colony.
+The Haashug Peninsula's difficult terrain and proximity to the Flailing Ocean has long isolated it from the rest of the known world, with few safe roads and fewer safe naval routes. Many continental empires have attempted to gain a foothold in the region, to no avail; even discounting Hashuug's native civilizations, the constant attrition of krakens and Haashug's uniquely hostile environment are difficult barriers to overcome. Both the Noerr Court and the Kebekian Commonwealth were former domains of the Haggarkan and Baalandish empires, respectively; one seceded via rebellion, the other was simply abandoned. 
 
-There are **five** major powers on the Haashug Peninsula; while neither large nor populous by the standards of the East, each has come to wield considerable influence - after all, one does not last long on the Boiling Coast without aid of a powerful military.
+There are **five** major powers on the Haashug Peninsula; while neither large nor populous by the standards of the East, each has come to wield considerable influence on the rest of the world. One does not last long on the Boiling Coast without aid of a powerful military.
 
-The witches of **Gran Goodland** roost in the Northwest.
+The witches of **Gran Goodland** roost in the Northwest, secure in their dominion of the skies.
 
-The **Noerr Court** stretches to the Northeast.
+The **Noerr Court** stretches to the Northeast, united in fear of its southern neighbours.
 
-The **Kebekian Commonwealth** lies to the West.
+The **Kebekian Commonwealth** lies to the West, dogged in its pursuit of a secure future.
 
-The **Kingdom of Hel'lnoh** sits in the centre.
+The **Kingdom of Hel'lnoh** sits at the heart, uncompromising in its designs for order.
 
-The **Myaas'qh Confederation** reigns in the South.  
+The **Myaas'qh Confederation** reigns in the South, adamant in its quest for expansion.  
 
 ***
 
