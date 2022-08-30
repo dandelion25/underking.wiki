@@ -36,25 +36,32 @@ _Northern Na'geyr is considered territory of the Noerr Court; its southern reach
 ### Mifoss
 The windswept coastal plain of **Mifoss** stretches between Na'geyr and the Flailing Ocean, exhibiting a pleasant, almost temperate climate. Interspersed with streams, bogs, and young forests filled with plentiful wild game, it presents a stark contrast to the climes further east - were it not such a dangerous region, its mild summers, harsh winter storms, and sparse, but not infrequent rains would have made it a much-desired fief for lords and generals of the Noerr Court.
 
-_Though somewhat stony, the soil is sufficient and amenable to tilling; however its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the land's prosperity is tied to the maritime bounty of the Boiling Coast._
+_Though somewhat stony, the soil is sufficient and amenable to tilling - but its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the region's bounty is in the waters of the Boiling Coast._
 
-_Thickly walled towns and fishing villages are common here, _
+_Large towns and fishing villages dot the rivers and coasts, packed tightly behind rings of sturdy earthworks._
 
 _Mifoss is split between Kebek and the witches of Gran Goodland._
 
 ### Ennazer
-The **Ennazer** mountains stretch across the coast of the Inner Sea, their rumbling peaks shedding vast quantities of black gravel and refuse onto the surrounding lands. Hundreds of steaming, acidic crater lakes dot the region, their toxic miasmas choking out what little green vegetation might have otherwise inhabited the rocky landscape - in their place grow tangles of strange, yellow crusts valued throughout the known world for their peculiar alchemical properties.
+The **Ennazer** mountains stretch across the coast of the Inner Sea, their rumbling peaks shedding vast quantities of black gravel and refuse onto the surrounding lands. Hundreds of steaming, acidic crater lakes dot the region, their toxic miasmas choking out what few plants might have otherwise inhabited the rocky landscape - in their place thrive a diverse array of noxious tangles and colourful crusts, valued throughout the known world for their dyes and alchemical properties.
 
-_Mining towns and ports dot the region despite the harsh environment, 
+_Common crops cannot survive in the open here. Fare in this region consists largely of fish, game, and the meagre product of greenhouses, though some have taken up cultivating local weeds with some success - largely for use in fodder and composts._
+
+_Small mining towns and ports dot the region despite the harsh environment, carved into its windswept cliffs.
 
 _Ennazer is split between the Kingdom of Hel and the Myaas'qh Confederation._
 
 ### Tumus
-**Tumus**, the cracked and boiling lowland nestled between the mountains, supposedly had not always been in this state: among the rock-spirits of this land there are ancient stories - even by their standards - of the colossal disturbance that blasted away the great plateau linking the easterna and western mountains. Either naturally or by the lingering of some primordial ire, these gravelly badlands have gained a reputation for giving way suddenly to deadly spouts of steam and mud. The climate here is both peculiarly wet and spectacularly dry, with most moisture coming from the land's geysers and brackish lakes.
+the rifted flatlands of **Tumus** are pockmarked with salt lakes and mud rivers - home to the colossal Hel crater at the heart of the Haashug peninsula, it is a region practically devoid of fresh water. Forests of oversized brambles, resembling spidery trees, cling to the sides of towers and cliffs; in lieu of drinking from the brackish earth, they collect water from the mist and fog that rolls in from the Ennazer mountains. There are other advantages to keeping off the ground - naturally or by the lingering act of some primordial ire, the ground regularly gives way to eruptions of mud and steam.
 
-_
+_Particularly salt-tolerant varieties of barley are grown here, along with beets and native vines bearing sweet, pungent fruits. The earth is harsh and salty, and most continental crops will grow sick and die; visitors to the region often comment on the sulphuric smell of the soil._
+
+_The cities and towns of Tumus are thousands of years old, lifted above the shifting earth on wooden piles and concrete slabs._
+
+_Tumus is governed by the kingdom of Hel._
 
 ### Hora
+
 
 ### Kattam
 
