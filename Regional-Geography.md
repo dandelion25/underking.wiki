@@ -56,24 +56,24 @@ the rifted flatlands of **Nejsdag** are pockmarked with salt lakes and mud river
 
 _Particularly salt-tolerant varieties of barley are grown here, along with beets and native vines bearing sweet, pungent fruits. The earth is harsh and salty, and most continental crops will grow sick and die; visitors to the region often comment on the sulphuric smell of the soil._
 
-_The cities and towns of Nejsdag are vibrant as they are peculiar, raised above the shifting earth on wooden piles and concrete slabs._
+_The sprawling citadels of Nejsdag resemble artificial forests, raised high above the shifting earth on piles and cemented slabs._
 
 _Nejsdag is governed by the kingdom of Hel._
 
 ### Lamaica
-The **Lamaica** basin lies south 
+**Lamaica** (???)
 
 ### Hura
-The island of **Hura** lies off the southwestern coast, near the mouth of the Dorisere Strait; its climate, governed by the northwest wind, is similar to that of Mifoss. Said to be the remnant of a continent sunk by krakens, its quiet, weathered mountains are home to ageless forests and caverns large enough to house cities. Numerous crumbling ruins occupy these caverns, many of them dating back before the time of the Five Empires - a keen eye might find some resemblance between them and the kitten villages that dot the region today.
+The island of **Hura** lies off the southwestern coast, near the mouth of the Dorisere Strait; its climate, governed by the northwest wind, is similar to that of Mifoss. Said to be the remnant of a continent sunk by krakens, its quiet, weathered mountains are home to ageless forests and caverns large enough to house cities. Numerous crumbling ruins occupy these caverns, many of them dating back before the time of the Five Empires - using a keen eye, one might find similarities in the design between them and the kittenic villages that dot the region today.
 
-_The soil here is rich in clay, with a notably alkalic character; like in Nemm, the cultivation of rice is favoured where the ground is level. Wheat and rye are cultivated on the mountainsides, where well-drained terraces are constructed.
+_The soil here is rich in clay, with a notably alkalic character; like in Nemm, the cultivation of rice is favoured where the ground is level. Wheat and rye are cultivated on the mountainsides, where well-drained terraces can be constructed._
 
-__
+_Constructed from a fast-setting concrete known only to cats, the buildings of Hura's towns and villages cling to the walls of caves and sheer cliffs._
 
-_Hura is part of the Myaas'qh Confederation._
+_Hura is overseen by the Myaas'qh Confederation._
 
 ### Ulr
-**Ulr** 
+**Ulr** (jungle/swamp)
 
 ### Garac
-The floodplains of **Garac** stretch across the 
+**Garac** (???)
