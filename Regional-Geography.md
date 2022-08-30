@@ -1,8 +1,8 @@
 # Haashug Peninsula
 
-The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Haashug Strait - a tract bitterly contested by the region's navies and pirates.
+The region of **Haashug** spans a large, south-facing subtropical peninsula at the western edge of the Continent, separating the familiar waters of the Inner Sea from the unpredictable, monster-filled expanse of the Flailing Ocean to the west. Though hazardous to the extreme, the economic and strategic importance of the otherwise inaccessible mines and fisheries along the Boiling Coast have long drawn merchants and collectors through the Dorisere Strait - a tract bitterly contested by the region's navies and pirates.
 
-Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Ennazer**, **Tumus**, **Hora**, **Kattam**, **Laimad**, **Ulr**, and **Garac**.
+Haashug contains twelve major subregions: **Wuitam**, **Nemm**, **Na'geyr**, **Mifoss**, **Ennazer**, **Nejsdag**, **Lamaica**, **Hura**, **Ulr**, and **Garac**.
 
 ***
 
@@ -18,7 +18,7 @@ _Wuitam is controlled by the Noerr Court._
 ### Nemm
 Downstream of the Wuitam wildlands, the great marshes of **Nemm** extend far to the southeast. Along its coast lies the terminus of the Painted River, its braids and tributaries cutting caves and cavities of unknowable depth into the region's limestone beds - so many channels run beneath the land of Nemm that its builders have grown wary of laying heavy foundations, for fear of disturbing unseen structures in the depths below. Wild grains thrive in the mud of Nemm, as do fish and migrating birds that come and go with the land's seasonal floods.
 
-_The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other Continental crops. There is little ill to speak of it, though the land itself is host to many pests and blights._
+_The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other continental crops. There is little ill to speak of it, though the land itself is host to many pests and blights._
 
 _Nestled near Nemm's lakes and river-bends are great cities of earth and straw, many of which use bridges and canals in place of streets._
 
@@ -36,37 +36,44 @@ _Northern Na'geyr is considered territory of the Noerr Court; its southern reach
 ### Mifoss
 The windswept coastal plain of **Mifoss** stretches between Na'geyr and the Flailing Ocean, exhibiting a pleasant, almost temperate climate. Interspersed with streams, bogs, and young forests filled with plentiful wild game, it presents a stark contrast to the climes further east - were it not such a dangerous region, its mild summers, harsh winter storms, and sparse, but not infrequent rains would have made it a much-desired fief for lords and generals of the Noerr Court.
 
-_Though somewhat stony, the soil is sufficient and amenable to tilling - but its high moisture and frequently acidic character render it disagreeable to many Continental crops. Beans and squash grow well here, but much of the region's bounty is in the waters of the Boiling Coast._
+_Though somewhat stony, the soil is sufficient and amenable to tilling - but its high moisture and frequently acidic character render it disagreeable to many continental crops. Beans and squash grow well here, but much of the region's bounty is in the waters of the Boiling Coast._
 
 _Large towns and fishing villages dot the rivers and coasts, packed tightly behind rings of sturdy earthworks._
 
 _Mifoss is split between Kebek and the witches of Gran Goodland._
 
 ### Ennazer
-The **Ennazer** mountains stretch across the coast of the Inner Sea, their rumbling peaks shedding vast quantities of black gravel and refuse onto the surrounding lands. Hundreds of steaming, acidic crater lakes dot the region, their toxic miasmas choking out what few plants might have otherwise inhabited the rocky landscape - in their place thrive a diverse array of noxious tangles and colourful crusts, valued throughout the known world for their dyes and alchemical properties.
+The **Ennazer** mountains stretch across the coast of the Inner Sea, their trembling peaks shedding vast quantities of char-black gravel and refuse into the valleys below. Hundreds of steaming, acidic crater lakes dot the region, their toxic miasmas choking out what few plants might have otherwise inhabited the rocky landscape - in their place thrive a diverse array of noxious tangles and colourful crusts, valued throughout the known world for their dyes and alchemical properties.
 
-_Common crops cannot survive in the open here. Fare in this region consists largely of fish, game, and the meagre product of greenhouses, though some have taken up cultivating local weeds with some success - largely for use in fodder and composts._
+_Common crops cannot survive in the open here. Fare in this region consists largely of fish, game, and the meagre product of greenhouses, though some have taken to cultivating local weeds._
 
 _Small mining towns and ports dot the region despite the harsh environment, carved into its windswept cliffs.
 
 _Ennazer is split between the Kingdom of Hel and the Myaas'qh Confederation._
 
-### Tumus
-the rifted flatlands of **Tumus** are pockmarked with salt lakes and mud rivers - home to the colossal Hel crater at the heart of the Haashug peninsula, it is a region practically devoid of fresh water. Forests of oversized brambles, resembling spidery trees, cling to the sides of towers and cliffs; in lieu of drinking from the brackish earth, they collect water from the mist and fog that rolls in from the Ennazer mountains. There are other advantages to keeping off the ground - naturally or by the lingering act of some primordial ire, the ground regularly gives way to eruptions of mud and steam.
+### Nejsdag
+the rifted flatlands of **Nejsdag** are pockmarked with salt lakes and mud rivers - home to the colossal Hel crater at the heart of the Haashug peninsula, it is a region practically devoid of fresh water. Great masses of spidery, tree-sized brambles cling to the sides of towers and cliffs; in lieu of drinking from the brackish earth, they collect water from the mist and fog that rolls in from the Ennazer mountains. There are other advantages to keeping off the ground - naturally or by the lingering of some primordial ire, the ground regularly gives way to violent eruptions of steam and flaming mud.
 
 _Particularly salt-tolerant varieties of barley are grown here, along with beets and native vines bearing sweet, pungent fruits. The earth is harsh and salty, and most continental crops will grow sick and die; visitors to the region often comment on the sulphuric smell of the soil._
 
-_The cities and towns of Tumus are thousands of years old, lifted above the shifting earth on wooden piles and concrete slabs._
+_The cities and towns of Nejsdag are vibrant as they are peculiar, raised above the shifting earth on wooden piles and concrete slabs._
 
-_Tumus is governed by the kingdom of Hel._
+_Nejsdag is governed by the kingdom of Hel._
 
-### Hora
+### Lamaica
+The **Lamaica** basin lies south 
 
+### Hura
+The island of **Hura** lies off the southwestern coast, near the mouth of the Dorisere Strait. Said to be the remnant of a continent sunk by krakens, its quiet, weathered mountains are home to ageless forests and caverns large enough to house cities - and many did, once upon a time. Across the island are scattered crumbling ruins, many dating back before the time of the Five Empires;  Its climate, governed by the southwestern wind, is similar to that of Mifoss.
 
-### Kattam
+_[ ]_
 
-### Laimad
+_[ ]_
+
+_Hura is a member of the Myaas'qh Confederation._
 
 ### Ulr
+**Ulr** 
 
 ### Garac
+The floodplains of **Garac** stretch across the 
