@@ -18,7 +18,7 @@ _Wuitam is controlled by the Noerr Court._
 ### Nemm
 Downstream of the Wuitam wildlands, the great marshes of **Nemm** extend far to the southeast. Along its coast lies the terminus of the Painted River, its braids and tributaries cutting caves and cavities of unknowable depth into the region's limestone beds - so many channels run beneath the land of Nemm that its builders have grown wary of laying heavy foundations, for fear of disturbing unseen structures in the depths below. Wild grains thrive in the mud of Nemm, as do fish and migrating birds that come and go with the land's seasonal floods.
 
-_The mud here is wet and fertile, suitable for cultivation of wheat, beans, and many other continental crops. There is little ill to speak of it, though the land itself is host to many pests and blights._
+_The mud here is wet and fertile, and the climate perfect for the cultivation of rice; poor drainage and alkaline character make these soils inhospitable for other crops, however, and the land is host to many pests and blights._
 
 _Nestled near Nemm's lakes and river-bends are great cities of earth and straw, many of which use bridges and canals in place of streets._
 
@@ -34,9 +34,9 @@ _Though sparse villages and mining towns exist in these mountains, most who live
 _Northern Na'geyr is considered territory of the Noerr Court; its southern reaches are vassal to the witches of Gran Goodland._
 
 ### Mifoss
-The windswept coastal plain of **Mifoss** stretches between Na'geyr and the Flailing Ocean, exhibiting a pleasant, almost temperate climate. Interspersed with streams, bogs, and young forests filled with plentiful wild game, it presents a stark contrast to the climes further east - were it not such a dangerous region, its mild summers, harsh winter storms, and sparse, but not infrequent rains would have made it a much-desired fief for lords and generals of the Noerr Court.
+The windswept coastal plain of **Mifoss** stretches between Na'geyr and the Flailing Ocean, exhibiting a pleasant, almost temperate climate. Interspersed with streams, bogs, and young forests filled with plentiful wild game, it presents a stark contrast to the climes further east. With mild summers, harsh winters, and sparse, but not infrequent rains, it is oft described a pristine land by continental visitors. Said visitors are  eager to be out of the region by kraken season.
 
-_Though somewhat stony, the soil is sufficient and amenable to tilling - but its high moisture and frequently acidic character render it disagreeable to many continental crops. Beans and squash grow well here, but much of the region's bounty is in the waters of the Boiling Coast._
+_Though somewhat stony, the soil is rich, well drained, and amenable to a wide variety of crops. Unpredictable winters and yearly kraken attacks make for risky farming, however; most fare in Mifoss is harvested from the Flailing Ocean._
 
 _Large towns and fishing villages dot the rivers and coasts, packed tightly behind rings of sturdy earthworks._
 
@@ -64,13 +64,13 @@ _Nejsdag is governed by the kingdom of Hel._
 The **Lamaica** basin lies south 
 
 ### Hura
-The island of **Hura** lies off the southwestern coast, near the mouth of the Dorisere Strait. Said to be the remnant of a continent sunk by krakens, its quiet, weathered mountains are home to ageless forests and caverns large enough to house cities - and many did, once upon a time. Across the island are scattered crumbling ruins, many dating back before the time of the Five Empires;  Its climate, governed by the southwestern wind, is similar to that of Mifoss.
+The island of **Hura** lies off the southwestern coast, near the mouth of the Dorisere Strait; its climate, governed by the northwest wind, is similar to that of Mifoss. Said to be the remnant of a continent sunk by krakens, its quiet, weathered mountains are home to ageless forests and caverns large enough to house cities. Numerous crumbling ruins occupy these caverns, many of them dating back before the time of the Five Empires - a keen eye might find some resemblance between them and the kitten villages that dot the region today.
 
-_[ ]_
+_The soil here is rich in clay, with a notably alkalic character; like in Nemm, the cultivation of rice is favoured where the ground is level. Wheat and rye are cultivated on the mountainsides, where well-drained terraces are constructed.
 
-_[ ]_
+__
 
-_Hura is a member of the Myaas'qh Confederation._
+_Hura is part of the Myaas'qh Confederation._
 
 ### Ulr
 **Ulr** 
