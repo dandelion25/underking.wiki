@@ -118,27 +118,17 @@ The vote was unanimous; the petition was granted. The first Huran colony - Kitta
 
 #### Rise
 
-By the late 600s, the cats of Hura island had deciphered many ancient kittenic technologies. Using the capabilities provided by alchemical cement and water-powered cranes, among other advancements, they were able to construct large towns and fish traps capable of housing and feeding hundreds of thousands of cats - cats that were at this point flooding into the colony aboard Coven vessels, alongside a steady flow of merchants and visiting witches. News of the cat colony had crossed most of the known world, and the economy was growing rapidly as a result.
+By the late 600s, the cats of Hura island had deciphered many ancient kittenic technologies. Using the capabilities provided by alchemical cement and water-powered cranes, among other advancements, they were able to construct large towns and fish traps capable of housing and feeding hundreds of thousands of cats - cats that were at this point flooding into the colony aboard Coven vessels, alongside a steady flow of merchants and visiting witches. News of the cat colony had crossed most of the known world, and the economy was growing rapidly as a result; its isolation, as protective as it had been stifling, was coming to an end.
 
-In this time, steady advancements in shipboard artillery and construction had progressed to the point that seaborne vessels could reliably reach Hura Island. Its isolation, as protective as it had been stifling, was coming to an end - already, Huran anti-kraken catapults had seen use against several particularly ambitious pirates. In the year 688 came the first Huran military defeat, with the plunder and massacre of the fishing village of Haerbaaul at the hands of Nejsdagi buccaneers.
+Already, Huran anti-kraken catapults had seen use against pirates seeking to plunder the island's riches. Nejsdagi buccaneers, with their twin-hulled galleys and unparalleled swordsmanship, now menaced many a coastal village; the mere sight of blue banners was enough to send cats scampering inland, desperate to escape with their lives. It became obvious that Hura was in need of a navy - and while the cats had little experience in the way of shipbuilding, 
 
-Hura island was in need of a navy.
+The first keels laid in Hura were at the behest of their own towns, commissioned, designed, and built within their walls. All sorts of shapes, sizes, and materials were chosen - large hulls, small hulls, hulls of wood, rattan and reeds. Many vessels broke apart in the sea due to poor construction and even poorer navigation - but enterprising feline inventors had devised waterproof hulls of rattan-reinforced concrete, providing a steady supply of cheap, sturdy hulls upon which the fledgling mariners could cut their teeth.
 
-Most of the Huran colonies had acted as independent entities until this point, having had little need for cooperation outside trade and technology sharing agreements. Even defence against krakens was seldom a collaborative affair; no patrols could be made without a navy, and the attacks would thus arrive suddenly and without warning - too quickly for neighbouring towns to send support before all was done. There had been no practical use for such large political constructs, and thus there were none - a state that would catalyse Hura's descent into chaos.
+Lacking the political unity and organisational unity of mainlander navies, however, the cats of Hura could not reliably eliminate the pirate threat - and more often than not, their underpaid and overworked crews would use their vessels to prey on merchant ships themselves. The kittenic colonies were now trapped in a peculiar naval arms race: port towns could no longer afford to skimp on their navies, lest they be descended upon by the opportunistic marauders that they themselves were creating by the hundreds. Huran developments - horse-drawn paddle wheels, mechanised rams, hydraulic flamethrowers - succeeded only in strengthening the hold of meowing marauders over the Dorisere Strait.
 
-The first keels laid in Hura were at the behest of their own towns, commissioned, designed, and built within their walls. All sorts of shapes, sizes, and materials were chosen - some vessels were the size of krakens, some were but small skiffs, some were built from wood, others were cast from alchemical cement. The inexperience of the cats in the design of warships was apparent, with many designs breaking apart during trials of seaworthiness - but upon each design were ingenious elements, and the cats learned quickly.
-
-Composite hulls were developed using rattan and straw-reinforced alchemical cement, allowing many ships to be built with the meagre strength of cats - these hulls were also more resistant to rot and artillery fire, and quick to repair.
-
-Paddle wheels could be driven by unintelligent draft animals, and were used in place of oars to provide manoeuvrability to cat-crewed galleys where they otherwise would have been lacking oars.
-
-Tubes of firedust - initially interpreted as an advanced mining tool - were adopted as powerful projectiles, their violent blasts punching deep, smouldering holes into enemy vessels.
-
-The next generation of vessels, while unwieldy, were monstrous beasts capable of reliably chasing off krakens; (go on to detail growing cat piracy and eventual retribution by mainland navies, leading to unification under catskatat marauding fleet)
+By the year 804, the mainland kingdoms of Haashug decided this could go on no longer. In a neigh-unprecedented event, Hel'lnoh, Gran Goodland, and the Noerr Court joined their navies to create a grand fleet of four thousand ships, loaded with tens of thousands of marines to pacify the island. Towns and villages burned as the disparate polities of Hura scrambled to put up a resistance, their loose and disorganised flotillas disassembled piecemeal by the seasoned admirals of the mainland; the cities could repel krakens, but none were built to withstand the siege techniques of the landed Helish engineers. Just two months into the expedition, founding city of Kittaun was reduced to rubble; when an emergency gathering was called amongst the leaders of Hura, they had agreed upon a united front in less than a day. 
 
 
-
-(founding: year 904)
 
 ### Assets
 
