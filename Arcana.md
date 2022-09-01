@@ -18,5 +18,7 @@ At the heart of the Nacraic Reveries lies the principle of memory - that all thi
 Exceptions to this procedure, of course, do exist - the famous example of the visitor's apple, first demonstrated in the time of the Five Empires, relies on the object's stubbornness. It is among the earliest attempts towards achieving true void, that which is abhorred by nature. Stubborn in spirit, like living apples plucked from their trees, it tricks reality into believing its existence, while reality itself knows that it is gone; thusly, the contradiction of loss - something thought only applicable to the living - has been stretched to the all. Being imperfect as all things are, the delusion is eventually broken, and nature rushes into fill the nothingness left behind.
 
 Thing-memories, as they are called, are integral to the workings of sky-barges; in peculiar fashion, particularly large thing-memories with weak thoughts of mass are prone to fly up into the air, and are typically buoyant in water as well, raising the thought that perhaps air and water are not so different in nature. Harnessed, they can buttress great masses; however, one must take care not to disturb it, lest it be known beyond that there may be nothing there. This technique, typically used with great masses of fuming substances, was used by the first witches to flee the chaos of the cataclysm - fleeing the nightmare through use of a dream.
+
+
 ---
 
