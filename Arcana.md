@@ -34,7 +34,9 @@ At the heart of the Nacraic Reveries lies the principle of memory - that all thi
 
 The enchanters of the Five Empires were the first to reverse this practice - the famous example of the visitor's apple, discovered by Saakcht the Hungry, relies on the object's stubbornness. It is among the earliest attempts towards achieving true void, that which is abhorred by nature. Stubborn in spirit, like living apples plucked from their trees, it tricks reality into believing its existence, while reality itself knows that it is gone; thusly, the contradiction of loss - something thought only applicable to the living - has been stretched to the all. Being imperfect as all things are, the delusion is eventually broken, and nature rushes into fill the nothingness left behind; such happenings are called thing-memories, for their absence is stubborn as a dawning dream.
 
-Interestingly, thing-memories possess a tendency to float up into the air. Harnessed, sufficiently large thing-memories can lift great masses - but one must take care not to disturb them in doing so, lest they finally realise their fleeting nonexistence; likewise one must take care around them: a careless witch may suffocate, never conscious of their own crafted unreality, and the breathable essences thusly excluded. When the first sky-witches took to the clouds, it was this artifice that saved them - high in the sky, they had looked on forlornly as the last remnants of the Five Empires succumbed to their living nightmares.
+Interestingly, thing-memories possess a tendency to float up into the air. Harnessed, sufficiently large thing-memories can lift great masses - but one must take care not to disturb them in doing so, lest they finally realise their fleeting nonexistence. When the first sky-witches took to the clouds, it was this artifice that saved them - high in the sky, they had looked on forlornly as the last remnants of the Five Empires succumbed to their living nightmares.
+
+One must take care in the presence of thing-memories: many a careless witch has suffocated in the persistent vacuum of their absence.
 
 ---
 
