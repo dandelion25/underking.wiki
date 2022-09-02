@@ -16,7 +16,7 @@ Scholars of the Besaric Arts find themselves performing strange rituals, their m
 
 Those who use this power, however, do so at a cost: frequent casters of powerful Besaric spells are oft-afflicted with hallucinations and twisted visions of the world around them - faces appear as if covered by masks, faint music sounds in their ears, shadows give way to mirages of endless corridors. Though usually harmless in of themselves, many suspect it is but a prelude to a greater illness - some victims are known to wake up from nightmares with scarred, feral claw marks, and many of the greatest Besaric mages have been discovered staring blankly at walls - frozen, with haunted expressions on their faces.
 
-(applies to all original dnd 5e magic: each time you successfully cast a non-cantrip spell, add its level to your degree of Affliction.)
+(applies to all original dnd 5e magic: each time you successfully cast a non-cantrip spell, add its level to your degree of Affliction. This quantity is permanent.)
 
 ---
 
