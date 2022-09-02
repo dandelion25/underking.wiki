@@ -6,7 +6,7 @@
 >
 > _It is my duty to perform this task six hundred times a day. My men look upon me with pity, and I have been exhausting them on nonstop raids for weeks. Next time I send for the 4th Harpies, I will insist they bring their own mages._
 >
-> _Enough about me; are you well? I hear the fields are blooming early this year._
+> _How about you - are you well? I hear the fields are blooming early this year._
 >
 > _C.C.A. The smoked meats you sent me were delicious; do send me more._
 >
