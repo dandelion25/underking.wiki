@@ -1,6 +1,6 @@
 ---
 
-## Dreams of the Blood: The Besaric Arts
+## Dreams of the Outsiders: The Besaric Arts
 
 > _A feather from the wing of a bird - what meaning has it? I do not know, but I follow the teachings of An Besar; I am used to this. Then, the incantation - a mangle of unworldly speech, but who am I to question? These things i can stand, but waving my arms, dancing in a circle like a headless chicken - it is too much! I am to do this one thousand times a day. The soldiers look upon me with pity, and I have been marching them day and night for a week._
 >
