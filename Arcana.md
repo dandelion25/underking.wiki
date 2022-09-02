@@ -2,13 +2,13 @@
 
 ## Dreams of the Outsiders: The Besaric Arts
 
-> _A feather from the wing of a bird - what meaning has it? I do not know, but I follow the teachings of An Besar; I am used to this. Then, the incantation - a mangle of unworldly speech, but who am I to question? These things i can stand, but waving my arms, dancing in a circle like a headless chicken - it is too much! I am to do this one thousand times a day. The soldiers look upon me with pity, and I have been marching them day and night for a week._
+> _A feather from the wing of an unladen swallow - this is the offering, in the words of my teachers. Then, the incantation - a mangle of unworldly speech, but who am I to question? The Besaric arts have always been strange. These things i can stand, but flapping my arms, dancing in a circle like a possessed chicken - it is too much! Two hundred and fifty times a day I must do this. The soldiers look upon me with pity, and I have been marching them day and night for a week. Next time I send for the 4th Harpies, I will insist they bring their own mages._
 >
 > _C.C.A. The smoked meats you sent me were delicious; do send me more._
 >
 > _Love, Hassa._
 >
-> A letter by Warmaster Hassa to her husband, shortly before the battle of Furaittik'ken Peak.
+> A letter by Warmaster Hassa to her husband, written during the battle of Furaittik'ken Peak.
 
 First discovered by the legendary emperor An Besar, these magicks of foreign blood are the favoured art of continental mages. Passed down through the blood, it is said that those bestowed with the Besaric Arts - those marked with the emblem of shattered Vuisin'graa - owe their powers to the covenant of its obliviated king, of promises realised before being scattered across unending realities. Fire, water, life and death: such things are simply ripped into this world, granted in exchange for trifles, trinkets, blood and promises.
 
