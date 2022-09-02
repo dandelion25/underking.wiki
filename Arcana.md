@@ -2,7 +2,11 @@
 
 ## Dreams of the Outsiders: The Besaric Arts
 
-> _A feather from the wing of an unladen swallow - this is the offering, in the words of my teachers. Then, the incantation - a mangle of unworldly speech, but who am I to question? The Besaric arts have always been strange. These things i can stand, but flapping my arms, dancing in a circle like a possessed chicken - it is too much! A thousand and two hundred and fifty times a day I must do this. My men look upon me with pity, and I have been exhausting them on nonstop raids for weeks. Next time I send for the 4th Harpies, I will insist they bring their own mages._
+> _A feather from the wing of an unladen swallow - this is the offering, in the words of my teachers. Then, the incantation - a mangle of unworldly speech, but who am I to question? The Besaric arts have always been strange. These things i can stand, but flapping my arms, dancing in a circle like a possessed chicken - I am humble enough to suffer this indignity once, perhaps even twice in the morn._
+>
+> _It is my duty to perform this task six hundred times a day. My men look upon me with pity, and I have been exhausting them on nonstop raids for weeks. Next time I send for the 4th Harpies, I will insist they bring their own mages._
+>
+> _Enough about me; are you well? I hear the fields are blooming early this year.
 >
 > _C.C.A. The smoked meats you sent me were delicious; do send me more._
 >
