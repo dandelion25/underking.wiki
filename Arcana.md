@@ -20,7 +20,7 @@ Those who use this power, however, do so at a cost: frequent casters of powerful
 
 ---
 
-## The Haashugite Witches: The Nacraic Reveries
+## The Blood of Stones: The Nacraic Reveries
 
 > _"The fable of the philosopher's stone speaks of the mutability of all things - of lead, of gold, of grass - but none have succeeded in its pursuit. Their failures are a mark of pride and foolishness, an unwillingness to learn from true gods. The power of the primordial, it is to shape something from nothing - and to create nothing from something, the ultimate reduction of meaning._
 > 
@@ -28,7 +28,7 @@ Those who use this power, however, do so at a cost: frequent casters of powerful
 > 
 > Musings of Thaumiurge Saakcht, creator of the visitor's apple.
 
-The magical traditions of the sky-witches are founded in the ancient discourses of the Five Empires, preserved for thousands of years within their shrines and mountaintop libraries. Though perhaps not as innate or immediate as the Besaric Arts, such practices have enabled the creation of enchanted artifices of unmatched complexity; even such things as golems, found only as relics from before the Blighting, have been recreated - albeit simple and crude in comparison.
+The magical traditions of the Haashugite sky-witches are founded in the ancient discourses of the Five Empires, preserved for thousands of years within their shrines and mountaintop libraries. Though perhaps not as innate or immediate as the Besaric Arts, such practices have enabled the creation of enchanted artifices of unmatched complexity; even such things as golems, found only as relics from before the Blighting, have been recreated - albeit simple and crude in comparison.
 
 At the heart of the Nacraic Reveries lies the principle of memory - that all things do what they do because they know what they are. In principle, severing this is the first step of creating an enchanted object; in practice, objects naturally embodying accommodative properties are most often used as the base for unexceptional creations. Water-mist, gelatin, blighted tin, raw clay - such things are as forgetful as they are transitory, and lack the will of living things to remain as they are. These are the tools of the fledgling witch; the scarcest of dreams is all that is needed to make them embody other qualities.
 
