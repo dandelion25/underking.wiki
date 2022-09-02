@@ -1,9 +1,26 @@
 ---
 
+## Dreams of the Blood: The Besaric Arts
 
+> _A feather from the wing of a bird - what meaning has it? I do not know, but I follow the teachings of An Besar; I am used to this. Then, the incantation - a mangle of unworldly speech, but who am I to question? These things i can stand, but waving my arms, dancing in a circle like a headless chicken - it is too much! I am to do this one thousand times a day. The soldiers look upon me with pity, and I have been marching them day and night for a week._
+>
+> _C.C.A. The smoked meats you sent me were delicious; do send me more._
+>
+> _Love, Hassa._
+>
+> A letter by Warmaster Hassa to her husband, shortly before the battle of Furaittik'ken Peak.
 
+First discovered by the legendary emperor An Besar, these magicks of foreign blood are the favoured art of continental mages. Passed down through the blood, it is said that those bestowed with the Besaric Arts - those marked with the emblem of shattered Vuisin'graa - owe their powers to the covenant of its obliviated king, of promises realised before being scattered across unending realities. Fire, water, life and death: such things are simply ripped into this world, granted in exchange for trifles, trinkets, blood and promises.
 
-## Sorceries of the Sky-witches: The Nacraic Reveries
+Scholars of the Besaric Arts find themselves performing strange rituals, their meaning long forgotten in the journey between realities; pieces of string to summon invisible servants, bits of sulfur to manifest great flaming balls of fuelless fire - it is little wonder that the ancient accounts so often described such sorceries as the acts of madmen, little rhyme or reason to their processes. Yet who would deny such power? On the hellish battlefields of the known world today, one would be madder to refuse it.
+
+Those who use this power, however, do so at a cost: frequent casters of powerful Besaric spells are oft-afflicted with hallucinations and twisted visions of the world around them - faces appear as if covered by masks, faint music sounds in their ears, shadows give way to mirages of endless corridors. Though usually harmless in of themselves, many suspect it is but a prelude to a greater illness - some victims are known to wake up from nightmares with scarred, feral claw marks, and many of the greatest Besaric mages have been discovered staring blankly at walls - frozen, with haunted expressions on their faces.
+
+(applies to all original dnd 5e magic: each time you successfully cast a non-cantrip spell, add its level to your degree of Affliction.)
+
+---
+
+## The Haashugite Witches: The Nacraic Reveries
 
 > _"The fable of the philosopher's stone speaks of the mutability of all things - of lead, of gold, of grass - but none have succeeded in its pursuit. Their failures are a mark of pride and foolishness, an unwillingness to learn from true gods. The power of the primordial, it is to shape something from nothing - and to create nothing from something, the ultimate reduction of meaning._
 > 
@@ -11,7 +28,7 @@
 > 
 > Musings of Thaumiurge Saakcht, creator of the visitor's apple.
 
-The magical traditions of the sky-witches are founded from the ancient discourses of the Five Empires, preserved for thousands of years within their shrines and mountaintop libraries. Though perhaps not as innate or immediate as the Besaric Arts, such practices have enabled the creation of enchanted artifices of unmatched complexity; even such things as golems, found only as relics from before the Blighting, have been recreated - albeit simple and crude in comparison.
+The magical traditions of the sky-witches are founded in the ancient discourses of the Five Empires, preserved for thousands of years within their shrines and mountaintop libraries. Though perhaps not as innate or immediate as the Besaric Arts, such practices have enabled the creation of enchanted artifices of unmatched complexity; even such things as golems, found only as relics from before the Blighting, have been recreated - albeit simple and crude in comparison.
 
 At the heart of the Nacraic Reveries lies the principle of memory - that all things do what they do because they know what they are. In principle, severing this is the first step of creating an enchanted object; in practice, objects naturally embodying accommodative properties are most often used as the base for unexceptional creations. Water-mist, gelatin, blighted tin, raw clay - such things are as forgetful as they are transitory, and lack the will of living things to remain as they are. These are the tools of the fledgling witch; the scarcest of dreams is all that is needed to make them embody other qualities.
 
