@@ -12,7 +12,7 @@
 >
 > _Love, Hassa._
 >
-> A letter by Warmaster Hassa to her husband, written during the battle of Furaittik'ken Peak.
+> A letter by Warmaster Turronto to her husband, written during the battle of Furaittik'ken Peak.
 
 First discovered by the legendary emperor An Besar, these magicks of foreign blood are the favoured art of continental mages. Passed down through the blood, it is said that those bestowed with the Besaric Arts - those marked with the emblem of shattered Vuisin'graa - owe their powers to the covenant of its obliviated king, of promises realised before being scattered across unending realities. Fire, water, life and death: such things are simply ripped into this world, granted in exchange for trifles, trinkets, blood and promises.
 
