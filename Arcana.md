@@ -44,3 +44,16 @@ One must take care in the presence of thing-memories: many a careless witch has 
 
 ---
 
+### Seven-Tiered Alembics: The Principles of Khatalysis
+
+> _Meow, meow meow meow, meow. Meow meow meow meow, meow meow._
+>
+> _Meow meow meow. Meow meow meow meow meow, meow meow; meow meow meow meow meow._
+>
+> _HISS._
+>
+> _Meow. Meow, meow._
+>
+> A passage from Commentary on Chronoreversible Cycling of Multiply-Bonded Reagents, an ancient kittenic text.
+
+Though many of its intricacies have been lost to the ages, the scholars of Hura are slowly piecing together the alchemical secrets of the ancient cat kingdoms.
