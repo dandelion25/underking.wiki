@@ -44,7 +44,7 @@ One must take care in the presence of thing-memories: many a careless witch has 
 
 ---
 
-### Seven-Tiered Alembics: The Principles of Khatalysis
+### Stirrings of the Still: The Art of Catalhiixis
 
 > _Meow, meow meow meow, meow. Meow meow meow meow, meow meow._
 >
@@ -54,6 +54,11 @@ One must take care in the presence of thing-memories: many a careless witch has 
 >
 > _Meow. Meow, meow._
 >
-> A passage from Commentary on Chronoreversible Cycling of Multiply-Bonded Reagents, an ancient kittenic text.
+> A passage from Commentary on Asymmetric Cycling of Multiply-Bonded Reagents, an ancient kittenic text.
 
-Though many of its intricacies have been lost to the ages, the scholars of Hura are slowly piecing together the alchemical secrets of the ancient cat kingdoms.
+The practice of Catalhiixis is founded in traditional kittenic philosophy, wherein all things are animate - some things are simply less reactive than others. A nervous cat will jump at the drop of a pin; a large rock will crush that which takes what is under it; the very earth shakes in rage at some unseen offense, somewhere. It is thus reasoned that all things can be provoked - and thus, a fundamental provoker must exist for each: the _hiixis_. Within this framework, to embody _hiixis_ is to have agency; to possess many _hiixes_ is to be powerful. The art of Catalhiixis, the experimental search for material _hiixes_, is thus the root of all physical power.
+
+Material _hiixes_ - quickeners, fluxes, reactors - are fundamental to the processes of the kittenic alchemist; seventeen are known broadly amongst the cats of Hura, among them such exotic materials as star-iron, red niter, and kraken spittle. Catalhiixic experiments have produced a plethora of novel substances, from bird-cement to thunderfluff - and though inferior in curative power to the Besaric panaceas, kittenic medicines are prized by smugglers throughout the known world
+
+
+
