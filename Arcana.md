@@ -44,7 +44,7 @@ One must take care in the presence of thing-memories: many a careless witch has 
 
 ---
 
-### Stirrings of the Still: The Art of Catalhiixis
+### Omnipotent Antagonism: The Learnings of Catalhiixis
 
 > _Meow, meow meow meow, meow. Meow meow meow meow, meow meow._
 >
@@ -58,7 +58,6 @@ One must take care in the presence of thing-memories: many a careless witch has 
 
 The practice of Catalhiixis is founded in traditional kittenic philosophy, wherein all things are animate - some things are simply less reactive than others. A nervous cat will jump at the drop of a pin; a large rock will crush that which takes what is under it; the very earth shakes in rage at some unseen offense, somewhere. It is thus reasoned that all things can be provoked - and thus, a fundamental provoker must exist for each: the _hiixis_. Within this framework, to embody _hiixis_ is to have agency; to possess many _hiixes_ is to be powerful. The art of Catalhiixis, the experimental search for material _hiixes_, is thus the root of all physical power.
 
-Material _hiixes_ - quickeners, fluxes, reactors - are fundamental to the processes of the kittenic alchemist; seventeen are known broadly amongst the cats of Hura, among them such exotic materials as star-iron, red niter, and kraken spittle. Catalhiixic experiments have produced a plethora of novel substances, from bird-cement to thunderfluff - and though inferior in curative power to the Besaric panaceas, kittenic medicines are prized by smugglers throughout the known world
+Material _hiixes_ - quickeners, fluxes, reactors - are fundamental to the processes of the kittenic alchemist; seventeen are known broadly amongst the cats of Hura, among them such exotic materials as star-iron, red niter, and kraken spittle. Their effect is much dependent on the nature of the feed, but often the temperature is just as important; chilled hiixations are often used for their calming effect on the preparation of ill-tempered substances as thunderfluff or bird-cement, where disturbances can easily exhaust the product. Conversely, when such exhaustion is the desired result, a hot hiixation - often self-driving - is often used, as a means to drive off such products in the form of spirits. The curing of bird-cement displays this most impressively, forming a strong, spongy matrix from a sandy pulp in mere moments through the action of phlogistinated sugar-iron.
 
-
-
+The livelihood of the kittenic alchemist is not typically so portable as that of the Besaric practitioner, or even that of the sky-witch: few places are capable of providing the abundance of cheap ingredients necessary for their practice, as in the cities of the Catskatat Confederation. Little deters the mad and the stubborn, however, traits comorbid and endemic among cats; a select (and very lucky) few have, for some reason or other, survived the process of instilling within their very bodies the properties of select _hiixes_. Spittle, blood, hair, and claws are gathered or applied directly in their pursuit of Catalhiixis - in the hands of a fighting cat, the results are often gruesome.
