@@ -44,7 +44,7 @@ One must take care in the presence of thing-memories: many a careless witch has 
 
 ---
 
-### Omnipotent Antagonism: The Learnings of Catalhiixis
+### Elixirs of Fury: The Learnings of Catalhiixis
 
 > _Meow, meow meow meow, meow. Meow meow meow meow, meow meow._
 >
