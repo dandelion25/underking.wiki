@@ -1,6 +1,6 @@
-# Civilised Creatures
+# Settled Tribes
 
-At the far edge of what is considered civilised land within the known world, the Haashug Peninsula has long served as the port of last call for outcasts, refugees, and hermits across the nations of the Inner Sea. From sea-witches to kobolds, countless tribes have carved their lives into the stones of this land; it is said that the shores of Haashug are the greatest archivists of all, for there are no inhabitants whole enough to curate them - only broken remnants, content to live as pebbles in their cobbled grave-mosaics.
+
 
 ---
 
@@ -57,9 +57,15 @@ At the far edge of what is considered civilised land within the known world, the
 
 ***
 
-# Beastly Creatures 
+# Beastly Tribes 
 
-# Ancient Creatures
+At the far edge of the known world, the Haashug Peninsula has served as the port of last call for outcasts, refugees, and hermits across the Inner Sea for thousands of years. From sea-witches to kobolds, countless peoples have carved their lives into its stones - but Haashug is neither peaceful nor forgiving, and not all are welcome within its cities. Called as such by the city peoples for their wandering lifestyle and proclivity for scrounging and pilfering, the beastly tribes of Haashug often live out their lives as nomads - trading, sowing, and hunting with the passing of the seasons.
+
+### [loremipsumdocemiwishiknewtherestofthewordshere]
+
+***description***
+
+# Ancient Tribes
 
 ### Sah-Nalil
 
