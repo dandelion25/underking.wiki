@@ -6,8 +6,7 @@
 
 ### Humans
 
-***Humans have always been well-travelled; even before the time of the Five Empires, there were few kingdoms that did not know of them. Hardy, sociable, and adaptable to a variety of climes, they have seen fit to settle far and wide - but it was the fall of An Besar that scattered them so thoroughly, that there is no place in the world where they are not, and none where they belong. An age has passed on by, and still human kingdoms are few and far between 
-- despite everything, they persevere.***
+***Humans have always been well-travelled; even before the time of the Five Empires, there were few kingdoms that did not know of them. Hardy, sociable, and adaptable to a variety of climes, they had long travelled great distances in search of a better life - but it was the fall of An Besar that scattered them so thoroughly, that there is no place in the world where they are not and none where they belong. Despite everything, they persevere.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Constitution score increases by 2, and your Charisma score increases by 1.
@@ -20,7 +19,7 @@
 
 ### Cats
 
-***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent - it is perhaps by this virtue that old cats acquire their vast knowledge and wisdom, almost as great as the difficulty of finding an old cat. Elders with bloody claws are deeply respected by all, for their cunning is unmatched in the known world.***
+***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent - , it is by this virtue that old cats acquire their vast knowledge and wisdom, almost as great as the difficulty of finding an old cat. Elders with bloody claws are deeply respected by all, for their cunning is unmatched in the known world.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Dexterity score increases by 3, and both your Wisdom and Intelligence scores increase by 1.
