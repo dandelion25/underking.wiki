@@ -10,7 +10,7 @@
 * **Alignment.** Dwarves tend towards lawful behaviour, but exceptions are plentiful in the Haashugite population.
 * **Size.** Your size is Medium. Dwarves stand between 4 and 5 feet tall and average about 150 pounds in weight.
 * **Tool Proficiency.** You gain proficiency with an artisan's tool of your choice.
-* **Dwarven Exceptionalism.** Items crafted by you can be sold at twice the market rate to non-dwarves.
+* **Dwarven Exceptionalism.** Items and services produced by by you can be sold at twice the market rate to non-dwarves.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
 
 ---
