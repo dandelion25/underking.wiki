@@ -23,7 +23,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 ### Cats
 
-***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent - though a significant contributor to their high mortality rate, it is by this virtue that old cats acquire their vast knowledge and wisdom. Elders with bloody claws are deeply respected by all, for their cunning is unmatched in the known world.***
+***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent - though a significant contributor to their high mortality rate, it is by this virtue that old cats acquire their vast knowledge and wisdom. Elders with bloody claws are deeply respected by all, for their cunning is truly without peer.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Dexterity score increases by 3, and your Wisdom score increases by 1.
