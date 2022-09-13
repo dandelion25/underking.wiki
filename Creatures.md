@@ -23,7 +23,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 ### Cats
 
-***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent - though a significant contributor to their high mortality rate, it is by this virtue that old cats acquire their vast knowledge and wisdom. Elders with bloody claws are deeply respected by all, for their cunning is truly without peer.***
+***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent. Though most likely the cause of many preventable deaths, it is by this virtue that old cats acquire their vast wisdom - an elder with bloody claws is respected by all cats, for their cunning is truly without peer.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Dexterity score increases by 3, and your Wisdom score increases by 1.
@@ -45,7 +45,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 || T R A I T S
 * **Ability Score Increase.** Your Charisma score increases by 2.
-* **Age.** Fae can live indefinitely - but their bodies last but twenty-one years, at which point they will shrivel and die as if from old age. A faerie must steal the skin of another (non-cat) sapient creature, resetting the timer and granting them youth once again. Some, especially young fae, may choose not to partake in the hunt, preferring to live out their lives as mortal creatures.
+* **Age.** Fae can live indefinitely - but their bodies last but twenty-one years, at which point they will shrivel and die as if from old age. A faerie must therefore steal the skin of another (non-cat) sapient creature, restoring their physical youth. Some, especially young fae, may choose not to partake in the hunt, preferring to live out their lives as mortal creatures.
 * **Alignment.** Fae tend to be lawful creatures, and are seldom neutral in outlook.
 * **Size.** Your size is Medium. Fae range from four to twelve feet in height, and vary wildly in weight depending on their form.
 * **Speed.** Your base walking speed is 30ft.
@@ -80,7 +80,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 **The mysterious sea-weavers, with their eight legs and eight arms, are philosophers at heart, watching the world around them as they pluck away at its secrets. It is in their nature to do things step by step - it is often remarked by other tribes that, in conversation with Naacrisi, one feels as if they are at once behind and waiting for the other to catch up, trapped in the space between stutters. The Naacrisi are not numerous, and they do not congregate in villages as do the peoples of other tribes; they simply are, they simply go, and they simply do.***
 
 || T R A I T S
-* **Ability Score Increase.** Your Wisdom score increases by 2.
+* **Ability Score Increase.** Your Strength score increases by 1, and your Wisdom score increases by 2.
 * **Age.** Nuibai mature around the age of ten, and live naturally to the age of 230 years.
 * **Alignment.** Nuibai tend towards neutrality, perhaps due to their ponderous nature.
 * **Size.** Your size is Medium. Naacrisi are between 4 and 6 feet in height, and average 250 pounds in weight.
@@ -99,7 +99,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 ***The Sah-Nalil built neither temples nor cities, for they had need of neither; it is upon their tombs that their records remain. To the natives of Haashug, they are a familiar sight - likenesses of whiskered wyrms, carved into into the mountainsides - but few have come close to deciphering their flowing inscriptions.***
 
 || T R A I T S
-* **Ability Score Increase.** Your wisdom score increases by 1 for every regret that you hold.
+* **Ability Score Increase.** Your Wisdom score increases by 1 for each lingering regret.
 * **Age.** Sah-Nalil can survive for eons; they emerge fully formed from ancient river stones, with about as much personality.
 * **Alignment.** Sah-Nalil tend to be neutral in nature.
 * **Size.** Your size can be anything from Small to Large; Sah-Nalil can grow to be over ten meters long and half a meter thick.
