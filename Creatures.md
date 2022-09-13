@@ -77,7 +77,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 
 ### Naacrisi
 
-**The mysterious sea-weavers, with their eight legs and eight arms, are philosophers at heart, watching the world around them as they pluck away at its secrets. It is in their nature to do things step by step - it is often remarked by other tribes that, in conversation with Naacrisi, one feels as if they are at once behind and waiting for the other to catch up, trapped in the space between stutters. The Naacrisi are not numerous, and they do not congregate in villages as do the peoples of other tribes; they simply are, they simply go, and they simply do.
+**The mysterious sea-weavers, with their eight legs and eight arms, are philosophers at heart, watching the world around them as they pluck away at its secrets. It is in their nature to do things step by step - it is often remarked by other tribes that, in conversation with Naacrisi, one feels as if they are at once behind and waiting for the other to catch up, trapped in the space between stutters. The Naacrisi are not numerous, and they do not congregate in villages as do the peoples of other tribes; they simply are, they simply go, and they simply do.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Wisdom score increases by 2.
