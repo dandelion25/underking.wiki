@@ -11,7 +11,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 ### Dwarves
 
-***With their long histories and equally long beards, the dwarves have served as builders and administrators of empires since antiquity. Diligent, stubborn, and hardworking in their millennial ambitions, they regard cats and other, flightier tribes with no small amount of disdain; what could they offer, when the dwarven empires have stood as beacons of civilization for ten thousand continuous years? Dwarves, however, are nothing if not entrepeneurial - gold is gold, and the dwarves are all too happy to bring their finely honed crafts to the four corners of the known world.***
+***With their long histories and equally long beards, the dwarves have served as builders and administrators of empires since antiquity. Diligent, stubborn, and hardworking in their millennial ambitions, they regard other, flightier peoples with no small amount of disdain; what could they offer, when the dwarven empires have stood as beacons of civilization for ten thousand continuous years? Dwarves, however, are nothing if not entrepeneurial - gold is gold, and the dwarves are all too happy to show off their finely crafts to the four corners of the world.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Intelligence score increases by 2.
@@ -70,7 +70,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Speed.** Your base walking speed is 30ft.
 * **Mancatcher.** Once every short rest, you can pick a creature as your quarry; you can travel at twice your normal speed when moving directly towards it. Incapacitating your quarry will not only restore use of this ability, but allow you to steal its voice, granting you advantage on skill checks where appropriate. You may only hold one stolen voice at a time.
 * **Faebane.** You have disadvantage on attack rolls and ability checks while in contact with cold iron or large bodies of flowing water.
-* **Languages.** You can read, speak, and write Tradetongue and Entish.
+* **Languages.** You can read, speak, and write Tradetongue and Darric.
 
 ***
 
@@ -107,7 +107,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 * **Abyssal Shell.** You are resistant to crushing damage.
 * **Contemplate.** As an action on your turn, you can ponder your next move; you gain advantage on one targeted attack roll, save, or skill check you think will come in useful later in combat. you can have only one prepared roll at any given moment.
 * **Ponderous.** At the end of each turn, you decide what action (not including movement, reactions, etc.) you will attempt on your next turn; deviating from this course will inflict disadvantage on attack rolls for the remainder of that turn.
-* **Languages.** You can read, speak, and write Tradetongue and Choroic.
+* **Languages.** You can read, speak, and write Tradetongue and one other language of your choice.
 
 # Ancient Tribes
 
