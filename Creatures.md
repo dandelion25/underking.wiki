@@ -36,8 +36,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 - **Darkvision.** You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
 - **H A L P.** As an action on your turn, you can wail pathetically to distract nearby foes. Until the end of your next turn, your allies gain advantage on attack rolls against enemies within 10 feet of you that can see you. Once you use this trait, you can't use it again until you finish a short or long rest.
 - **Pack Tactics.** You have advantage on an attack roll against a creature if at least one of your allies is within 5 feet of the creature and the ally isn't incapacitated.
-- **
-- **Languages. You can speak, read, and write Tradetongue and Choroic.
+- **Languages.** You can speak, read, and write Tradetongue and Choroic.
 
 ---
 
