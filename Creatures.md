@@ -1,25 +1,42 @@
-An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. A quick overview as follows:
-- **Dwarves** are awesome. The women have magnificent beards, as is only proper.
-- **Kobolds** are oh so very helpful. So helpful. Very good dogs. Bestest dogs.
+An list of the races of Haashug, with some recast in context of the world's culture, history, and magic.
+
+A brief index.
+- **Dwarves** are awesome. Also, beard-gals. Every dwarf deserves a beard.
+- **Nesharak** 
+- **Kobolds** are very helpful. The most helpful. Good lizard-puppers.
 - **Cats**: exactly.
 - **Fae** will eat your child. Then you. Beware anyone offering you lollipops with minimal down payment.
-- **Centaurs** are coming to town~
 - **Humans** are actually as tough as you would assume a 'why are they everywhere' species would be.
-- **Byssites**, your friendly neighborhood shrimpsnailspider.
+- **Byssites**, your friendly neighborhood shrimpspiders. You never know what they're planning.
 
 # Settled Tribes
 
 ### Dwarves
 
-***With their long histories and equally long beards, the dwarves have served as builders and administrators of empires since antiquity. Diligent, stubborn, and hardworking in their millennial ambitions, they regard other, flightier peoples with no small amount of disdain; what could they offer, when the dwarven empires have stood as beacons of civilization for ten thousand continuous years? Dwarves, however, are nothing if not entrepeneurial - gold is gold, and the dwarves are all too happy to show off their finely crafts to the four corners of the world.***
+***With their long histories and equally long beards, the dwarves have served as builders and administrators of empires since antiquity. Diligent, stubborn, and hardworking in their millennial ambitions, many regard other peoples with disdain; what could they offer, when the dwarven empires alone have stood as beacons of civilization for ten thousand continuous years? Dwarves, however, are nothing if not entrepeneurial - gold is gold, and they are all too happy to show off their finely crafts to the four corners of the world.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Intelligence score increases by 2.
-* **Age.** Dwarves mature around the age of thirty, and live naturally to the age of two centuries.
+* **Age.** Dwarves mature around the age of thirty, and live naturally to the age of three hundred years.
 * **Alignment.** Dwarves tend towards lawful behaviour, but exceptions are plentiful in the Haashugite population.
 * **Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds in weight. Your size is Medium.
 * **Tool Proficiency.** You gain proficiency with an artisan's tool of your choice.
-* **Dwarven Exceptionalism.** When performing any action with a non-combat tool you are proficient in, you can channel the hairiness of your beard to apply advantage to any roll; Things created in this way can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality. Once you use this trait, you can't use it again until you finish a short or long rest.
+* **Dwarven Exceptionalism.** When performing an action with a non-combat tool you are proficient in, you channel the hairiness of your beard to apply advantage to all rolls - attack rolls, damage rolls, skill checks, and skill saves alike. Things created using this trait can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality. Once you use this trait, you can't use it again until you finish a short or long rest.
+* **Languages.** You can read, speak, and write Tradetongue and Choroic.
+
+---
+
+### Nesherak
+
+***A warlike people native to Haashug, the Nesherak place great emphasis on the virtues of strength and ambition. More than any other people, they thrive off conflict; those who never stop fighting will continue growing throughout their lives, unafflicted by the infirmities of age. ***
+
+|| T R A I T S
+* **Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.
+* **Age.** Nesherak mature around the age of twenty; most die at sixty years of age, but there are those who live thousands of years by sheer force of will.
+* **Alignment.** Nesherak are typically either Neutral or Evil in alignment.
+* **Size.** Lesser Nesherak stand between 5 and 7 feet tall and weigh between 200 and 300 pounds. Your size is Medium.
+* **Ironskin.** You have resistance to fire damage.
+* **Larger than Life.** For every five levels you gain, add one foot to your height and double your lifespan.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
 
 ---
@@ -48,11 +65,11 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Ability Score Increase.** Your Dexterity score increases by 2.
 * **Age.** Most cats live to be about twenty years old; however, some cat lineages have greatly extended their natural lifespans through various alchemical means. Cats are considered mature at the age of four.
 * **Alignment.** Cats seldom lean heavily towards good or evil, and are typically chaotic in temperament.
-* **Size.** Your size is Small. Cats are typically one to two feet in length, and weigh about ten pounds.
+* **Size.** Your size is Small. Cats are typically one to two feet in length, and weigh about 10 pounds.
 * **Speed.** Your base walking speed is 30ft.
+* **Darkvision.** You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
 * **Knife Hands.** Because of your claws, you have a climbing speed of 30 feet. In addition, your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal slashing damage equal to 1d4 + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike.
 * **Natural Stalker.** You have proficiency in the Perception and Stealth skills.
-* **Darkvision.** You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
 * **Witchbane.** As a cat, you cannot cast magic; however, you gain immunity to illusions, charms, and enchantments, and you are resistant to spell-inflicted psychic and force damage. Over a short or long rest, you can prepare a 10ft circle of your fur, blood, and/or spittle within which magic cannot be casted; this will last up to one day.
 * **Languages.** You can read, speak, and write Tradetongue and Nracetic.
 
@@ -60,7 +77,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 ### Fae
 
-***With heads of beasts and stolen bodies, there is little love for the fae and their bloodthirsty hunts - but their place amongst civil peoples is undisputed, for a promise among fae is a promise kept. Even between bitter enemies, contracts are to be respected, lest they forfeit their right to the Faerie Pact; so cast out, their true form is revealed as they return to the simple animals from whence they came. To the fae, skillful misdirection and legalese are thus matters of life and death; to have earned the trust of a faerie is a rare feat.***
+***With heads of beasts and stolen bodies, there is little love for the fae and their bloodthirsty hunts - but their place amongst civil peoples is undisputed, for a promise among fae is a promise kept. Even between bitter enemies, contracts are to be respected, lest they forfeit their right to the Faerie Pact; so cast out, their true form is revealed as they return to the simple animals from whence they came. To the fae, skillful misdirection and legalese are thus matters of life and death; to earn the trust of a faerie is a rare thing.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Charisma score increases by 2.
