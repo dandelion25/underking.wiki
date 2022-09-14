@@ -75,20 +75,19 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 
 ---
 
-### Naacrisi
+### Byssii
 
-**The mysterious sea-weavers, with their eight legs and eight arms, are philosophers at heart, watching the world around them as they pluck away at its secrets. It is in their nature to do things step by step - it is often remarked by other tribes that, in conversation with Naacrisi, one feels as if they are at once behind and waiting for the other to catch up, trapped in the space between stutters. The Naacrisi are not numerous, and they do not congregate in villages as do the peoples of other tribes; they simply are, they simply go, and they simply do.***
+**The Byssii are among the most inscrutable of tribes; one wonders if they experience time the same way as others do, the way their thoughts and actions stutter in lock-step with an unseen clockwork. Perhaps it is their nature, perhaps it is because land is to them as the sea is to us - the Byssii do not gather in villages, nor do they hold familial kinships; they walk with friends or walk alone, scuttling on their many legs towards whatever goal pleases them most.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Wisdom score increases by 2.
-* **Age.** Nuibai mature around the age of ten, and live naturally to the age of 230 years.
-* **Alignment.** Nuibai tend towards neutrality, perhaps due to their ponderous nature.
-* **Size.** Your size is Medium. Naacrisi are between 4 and 6 feet in height, and average 250 pounds in weight.
-* **Speed.** Your base walking speed is 35ft. You cannot swim, but you can breathe underwater.
+* **Age.** Byssii mature between the ages of ten and ninety, and live naturally to the age of three centuries.
+* **Alignment.** Byssii tend towards neutrality, perhaps due to their ponderous nature.
+* **Size.** Your size is Medium. Byssii are between 7 and 8 feet in height when fully upright, and average 250 pounds in weight.
+* **Speed.** Your base walking speed is 35ft. You cannot swim, but you can walk and breathe unimpeded underwater.
 * **Abyssal Shell.** You are resistant to crushing damage.
-* **Ponderous.** In combat, all actions you take must be planned at least one turn ahead of time; movement need not be planned. If your action is no longer possible, it is cancelled. Spending one turn pondering, in which you cannot move or act, will give you advantage on one attack, save, or skill check you plan to take effect, or plan to expect on the next turn.
+* **Ponderous.** In combat, all actions you take must be planned at least one turn ahead of time; reactions and movement are unaffected. If your action is no longer possible, it is cancelled. Spending one turn pondering, in which you can neither move or act, will give you advantage on one attack, save, or skill check you plan to take effect, or plan to expect on the next turn.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
-
 
 # Ancient Tribes
 
