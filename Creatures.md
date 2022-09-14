@@ -1,8 +1,11 @@
-An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. A list of immediate differences are as follows:
-- Humies are special, because we deserve to be special snowflakes too :)))
-- Dwarves are awesome.
-- c a t
-- 
+An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. A quick overview as follows:
+- **Dwarves** are awesome. The women have magnificent beards, as is only proper.
+- **Kobolds** are oh so very helpful. So helpful. Very good dogs. Bestest dogs.
+- **Cats**: exactly.
+- **Fae** will eat your child. Then you. Beware anyone offering you lollipops with minimal down payment.
+- **Centaurs** are coming to town~
+- **Humans** are actually as tough as you would assume a 'why are they everywhere' species would be.
+- **Byssites**, your friendly neighborhood shrimpsnailspider.
 
 # Settled Tribes
 
@@ -12,12 +15,29 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Intelligence score increases by 2.
-* **Age.** Dwarves mature around the age of fifty, and live naturally to the age of three centuries.
+* **Age.** Dwarves mature around the age of thirty, and live naturally to the age of two centuries.
 * **Alignment.** Dwarves tend towards lawful behaviour, but exceptions are plentiful in the Haashugite population.
-* **Size.** Your size is Medium. Dwarves stand between 4 and 5 feet tall and average about 150 pounds in weight.
+* **Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds in weight. Your size is Medium.
 * **Tool Proficiency.** You gain proficiency with an artisan's tool of your choice.
-* **Dwarven Exceptionalism.** When performing any action with a non-combat tool you are proficient in, you can channel the hairiness of your glorious beard to apply advantage to any roll; you may only do this once per long rest. Things created in this way can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality.
+* **Dwarven Exceptionalism.** When performing any action with a non-combat tool you are proficient in, you can channel the hairiness of your beard to apply advantage to any roll; Things created in this way can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality. Once you use this trait, you can't use it again until you finish a short or long rest.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
+
+---
+
+### Kobolds
+
+***Lone kobolds often find themselves at the bottom of the food chain, maligned for their weakness and cowardice by cats and those of greater stature - but kobolds are both clever and devoted to their tribe. Together, their capacity for coordination more than makes up for their limitations.***
+
+|| T R A I T S
+- **Ability Score Increase.** Your Dexterity score increases by 1, and your Charisma score increases by 1.
+- **Age.** Kobolds reach adulthood at age 6 and can live up to 120 years but rarely do so.
+- **Size.** Kobolds are between 2 and 3 feet tall and weigh between 25 and 35 pounds. Your size is Small.
+- **Speed.** Your base walking speed is 30 feet.
+- **Darkvision.** You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
+- **H A L P.** As an action on your turn, you can wail pathetically to distract nearby foes. Until the end of your next turn, your allies gain advantage on attack rolls against enemies within 10 feet of you that can see you. Once you use this trait, you can't use it again until you finish a short or long rest.
+- **Pack Tactics.** You have advantage on an attack roll against a creature if at least one of your allies is within 5 feet of the creature and the ally isn't incapacitated.
+- **
+- **Languages. You can speak, read, and write Tradetongue and Choroic.
 
 ---
 
@@ -26,7 +46,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 ***Quick-witted, quick-footed, quick to rouse and quick to suspicion, no creature is as twitchy as the cat, smallest of the races. When not in flight from some imagined fright, cats are intensely curious and equally irreverent. Though most likely the cause of many preventable deaths, it is by this virtue that old cats acquire their vast wisdom - an elder with bloody claws is respected by all cats, for their cunning is truly without peer.***
 
 || T R A I T S
-* **Ability Score Increase.** Your Dexterity score increases by 3, and your Wisdom score increases by 1.
+* **Ability Score Increase.** Your Dexterity score increases by 2.
 * **Age.** Most cats live to be about twenty years old; however, some cat lineages have greatly extended their natural lifespans through various alchemical means. Cats are considered mature at the age of four.
 * **Alignment.** Cats seldom lean heavily towards good or evil, and are typically chaotic in temperament.
 * **Size.** Your size is Small. Cats are typically one to two feet in length, and weigh about ten pounds.
@@ -75,18 +95,19 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 
 ---
 
-### Byssii
+### Byssites
 
-**The Byssii are among the most inscrutable of tribes; one wonders if they experience time the same way as others do, the way their thoughts and actions stutter in lock-step with an unseen clockwork. Perhaps it is their nature, perhaps it is because land is to them as the sea is to us - the Byssii do not gather in villages, nor do they hold familial kinships; they walk with friends or walk alone, scuttling on their many legs towards whatever goal pleases them most.***
+**The Byssites are among the most inscrutable of tribes; one wonders if they experience time the same way as others do, the way their thoughts and actions stutter in lock-step with an unseen clockwork. Perhaps it is their nature, perhaps it is because land is to them as the sea is to us - Byssites do not gather in villages, nor do they hold familial kinships or obligations; they walk with friends or walk alone, scuttling on their many legs towards whatever goal pleases them most.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Wisdom score increases by 2.
-* **Age.** Byssii mature between the ages of ten and ninety, and live naturally to the age of three centuries.
-* **Alignment.** Byssii tend towards neutrality, perhaps due to their ponderous nature.
-* **Size.** Your size is Medium. Byssii are between 7 and 8 feet in height when fully upright, and average 250 pounds in weight.
-* **Speed.** Your base walking speed is 35ft. You cannot swim, but you can walk and breathe unimpeded underwater.
+* **Age.** Byssites mature between the ages of ten and ninety, and live naturally to the age of three centuries.
+* **Alignment.** Byssites tend towards neutrality, perhaps due to their ponderous nature.
+* **Size.** Your size is Medium. Byssites are between 7 and 8 feet in height when fully upright, and average 250 pounds in weight.
+* **Speed.** Your base walking speed is 35ft. You can walk and breathe unimpeded underwater.
 * **Abyssal Shell.** You are resistant to crushing damage.
-* **Ponderous.** In combat, all actions you take must be planned at least one turn ahead of time; reactions and movement are unaffected. If your action is no longer possible, it is cancelled. Spending one turn pondering, in which you can neither move or act, will give you advantage on one attack, save, or skill check you plan to take effect, or plan to expect on the next turn.
+* **Contemplate.** As an action on your turn, you can ponder your next move; you gain advantage on one targeted attack roll, save, or skill check you think will come in useful later in combat. you can have only one prepared roll at any given moment.
+* **Ponderous.** At the end of each turn, you decide what action (not including movement, reactions, etc.) you will attempt on your next turn; deviating from this course will inflict disadvantage on attack rolls for the remainder of that turn.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
 
 # Ancient Tribes
