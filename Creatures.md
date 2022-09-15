@@ -1,12 +1,12 @@
 # Playable Races
 An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. This list is non-exhaustive, and players may ask to use other races if it does not conflict with the setting.
 - **Dwarves** are awesome. Also, beard-gals. Every dwarf deserves a beard.
-- **Nesharak** 
+- **Nesharak** gon' do what the Nesherak do, ain't nobody gonna stop them. Unless they like being stomped on.
 - **Kobolds** are very helpful. The most helpful. Good lizard-puppers.
 - **Cats**: exactly.
 - **Fae** will eat your child. Then you. Beware anyone offering you lollipops with minimal down payment.
-- **Humans** are actually as tough as you would assume a 'why are they everywhere' species would be.
-- **Byssites**, your friendly neighborhood shrimpspiders. You never know what they're planning.
+- **Humans**, actually as tough as you would assume a 'why are they everywhere' species would be.
+- **Byssites** probably taste horrible. They seem way too smug about this.
 
 ## Settled Races
 
@@ -21,13 +21,13 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds in weight. Your size is Medium.
 * **Tool Proficiency.** You gain proficiency with an artisan's tool of your choice.
 * **Dwarven Exceptionalism.** When performing an action with a non-combat tool you are proficient in, you channel the hairiness of your beard to apply advantage to all rolls - attack rolls, damage rolls, skill checks, and skill saves alike. Things created using this trait can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality. Once you use this trait, you can't use it again until you finish a short or long rest.
-* **Languages.** You can read, speak, and write Tradetongue and Choroic.
+* **Languages.** You can read, speak, and write Tradetongue and Darrah.
 
 ---
 
 ### Nesherak
 
-***A warlike people native to Haashug, the Nesherak place great emphasis on the virtues of strength and ambition. More than any other people, they thrive off conflict; those who never stop fighting will continue growing throughout their lives, unafflicted by the infirmities of age. ***
+***A warlike people native to Haashug, the Nesherak place great emphasis on the virtues of strength and ambition. More than any other people, they thrive off conflict; those who never stop fighting will continue growing throughout their lives, unafflicted by age or sickness.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.
@@ -86,7 +86,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Speed.** Your base walking speed is 30ft.
 * **Mancatcher.** Once every short rest, you can pick a creature as your quarry; you can travel at twice your normal speed when moving directly towards it. Incapacitating your quarry will not only restore use of this ability, but allow you to steal its voice, granting you advantage on skill checks where appropriate. You may only hold one stolen voice at a time.
 * **Faebane.** You have disadvantage on attack rolls and ability checks while in contact with cold iron or large bodies of flowing water.
-* **Languages.** You can read, speak, and write Tradetongue and Darric.
+* **Languages.** You can read, speak, and write Tradetongue and Darrah.
 
 ***
 
