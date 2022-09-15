@@ -1,4 +1,4 @@
-#Playable Races
+# Playable Races
 An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. This list is non-exhaustive, and players may ask to use other races if it does not conflict with the setting.
 - **Dwarves** are awesome. Also, beard-gals. Every dwarf deserves a beard.
 - **Nesharak** 
