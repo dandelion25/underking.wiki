@@ -16,7 +16,7 @@ For some, the symptoms are physical. Most, the signs are much less visible.
 
 Slowly, they are replaced; when the Affliction has run its course, the only thing remaining is a slavering, gibbering creature.
 
-### Its forms binding in their delirium.
+### Its forms binding in their delirium
 
 The visions that come with the onset of the Affliction are varied as they are disturbing.
 
@@ -28,7 +28,7 @@ The curse of clarity.
 
 Only in such a reflection can one's estrangement can become so devastatingly certain, if the mind is not already addled; the final pushes of the Affliction are completed by will of the afflicted alone - for reality never slips away until it is given up in the end.
 
-### And so you call, to dream again.
+### and so you call, to dream again.
 
 Those rare few with desires strong enough, who do not shy away from the decay the Affliction inevitably brings - they are different. Their manifestations produce a far more coherent form than that of most who suffer - an unseen, thinking mirage that is neither ghost nor spirit, a trailing shadow tied to the flaking memory of their creator.
 
