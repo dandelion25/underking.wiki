@@ -1,11 +1,11 @@
 ### Haashug Peninsula
 * [Geography](https://github.com/dandelion25/underking/wiki/Regional-Geography)
 * [Political Bodies](https://github.com/dandelion25/underking/wiki/Regional-Polities)
-  * [Catskatat](https://github.com/dandelion25/underking/wiki/Regional-Polities#catskatat-confederation)
+  * [Catskatatia](https://github.com/dandelion25/underking/wiki/Regional-Polities#catskatat-confederation)
   * [Gran Gudlanh](https://github.com/dandelion25/underking/wiki/Regional-Polities#gran-goodland)
-  * [Hel'lnoh](https://github.com/dandelion25/underking/wiki/Regional-Polities#hellnoh)
-  * [Kebek](https://github.com/dandelion25/underking/wiki/Regional-Polities#kebekian-commonwealth)
-  * [Noerr](https://github.com/dandelion25/underking/wiki/Regional-Polities#noerr-court)
+  * [Helnoha](https://github.com/dandelion25/underking/wiki/Regional-Polities#hellnoh)
+  * [Kebekia](https://github.com/dandelion25/underking/wiki/Regional-Polities#kebekian-commonwealth)
+  * [Noerriisif](https://github.com/dandelion25/underking/wiki/Regional-Polities#noerr-court)
 * [Creatures](https://github.com/dandelion25/underking/wiki/Creatures)
   * [Playable Races](https://github.com/dandelion25/underking/wiki/Creatures#playable-races)
   * [Beasts and Monstrosities]
