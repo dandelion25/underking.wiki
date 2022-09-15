@@ -1,6 +1,5 @@
-An list of the races of Haashug, with some recast in context of the world's culture, history, and magic.
-
-A brief index.
+#Playable Races
+An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. This list is non-exhaustive, and players may ask to use other races if it does not conflict with the setting.
 - **Dwarves** are awesome. Also, beard-gals. Every dwarf deserves a beard.
 - **Nesharak** 
 - **Kobolds** are very helpful. The most helpful. Good lizard-puppers.
@@ -9,7 +8,7 @@ A brief index.
 - **Humans** are actually as tough as you would assume a 'why are they everywhere' species would be.
 - **Byssites**, your friendly neighborhood shrimpspiders. You never know what they're planning.
 
-# Settled Tribes
+## Settled Races
 
 ### Dwarves
 
@@ -91,9 +90,9 @@ A brief index.
 
 ***
 
-# Beastly Tribes 
+## Beastly Races 
 
-At the far edge of the known world, the Haashug Peninsula has served as the port of last call for outcasts, refugees, and hermits across the Inner Sea for thousands of years. From sea-witches to kobolds, countless peoples have carved their lives into its stones - but Haashug is neither peaceful nor forgiving, and not all are welcome within its cities. Called as such in the cities for their wandering lifestyle and proclivity for scrounging and pilfering, most of the beastly tribes of Haashug live out their lives as nomads - trading, sowing, and hunting with the passing of the seasons.
+At the far edge of the known world, the Haashug Peninsula has served as the port of last call for outcasts, refugees, and hermits across the Inner Sea for thousands of years. From sea-witches to kobolds, countless peoples have carved their lives into its stones - but Haashug is neither peaceful nor forgiving, and not all are welcome within its cities. Called as such in the cities for their wandering lifestyle and proclivity for scrounging and pilfering, most of the beastly races of Haashug live out their lives as nomads - trading, sowing, and hunting with the passing of the seasons.
 
 ---
 
@@ -113,7 +112,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 
 ### Byssites
 
-**The Byssites are among the most inscrutable of tribes; one wonders if they experience time the same way as others do, the way their thoughts and actions stutter in lock-step with an unseen clockwork. Perhaps it is their nature, perhaps it is because land is to them as the sea is to us - Byssites do not gather in villages, nor do they hold familial kinships or obligations; they walk with friends or walk alone, scuttling on their many legs towards whatever goal pleases them most.***
+**The Byssites are among the most inscrutable of peoples; one wonders if they experience time the same way as others do, the way their thoughts and actions seem to stutter in lock-step to some unseen clockwork. Byssites do not gather in villages, nor do they hold familial kinships or obligations; they walk with friends or walk alone, scuttling on their many legs towards whatever goal pleases them most.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Wisdom score increases by 2.
@@ -126,7 +125,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 * **Ponderous.** At the end of each turn, you decide what action (not including movement, reactions, etc.) you will attempt on your next turn; deviating from this course will inflict disadvantage on attack rolls for the remainder of that turn.
 * **Languages.** You can read, speak, and write Tradetongue and one other language of your choice.
 
-# Ancient Tribes
+## Dead Races
 
 ### Sah-Nalil
 
