@@ -3,7 +3,7 @@
 * [Political Bodies](https://github.com/dandelion25/underking/wiki/Regional-Polities)
   * [Catskatatia](https://github.com/dandelion25/underking/wiki/Regional-Polities#catskatat-confederation)
   * [Gran Gudlanh](https://github.com/dandelion25/underking/wiki/Regional-Polities#gran-goodland)
-  * [Helnoha](https://github.com/dandelion25/underking/wiki/Regional-Polities#hellnoh)
+  * [Hel'Noha](https://github.com/dandelion25/underking/wiki/Regional-Polities#hellnoh)
   * [Kebekia](https://github.com/dandelion25/underking/wiki/Regional-Polities#kebekian-commonwealth)
   * [Noerriisif](https://github.com/dandelion25/underking/wiki/Regional-Polities#noerr-court)
 * [Creatures](https://github.com/dandelion25/underking/wiki/Creatures)
