@@ -11,7 +11,7 @@
   * [Beasts and Monstrosities]
 
 ### Magic and Metaphysics
-* [Introduction to Magic](https://github.com/dandelion25/underking/wiki/Introducion-to-Magic)
+* [Introduction to Magic](https://github.com/dandelion25/underking/wiki/Introduction-to-Magic)
   * [CASTING: Visions and Nightmares]
   * [INFUSION: Witches and Alchemy]
   * [CATALYSIS: A Kittenic Legacy]
