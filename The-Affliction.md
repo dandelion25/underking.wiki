@@ -72,33 +72,33 @@ Knowledge is accessible to those who seek it; it does not take a mage to offer w
 The Affliction is an insidious taint, eroding the very bounds of reality around those it preys upon. Its effects manifest over the length of a long rest; any number of effects may arise, which will last until your next long rest. To determine which, roll a d20 in the appropriate table.
 
 **Stage 1** | Affliction < 5
-> 1-10: Nothing happens.
-> 11-12: You cannot tell between blood and water.
-> 13: Your breath is heavy, your heart pounds. +2 to passive perception.
-> 14: You feel lucky.
-> 15-17: Choose one emotion your face and voice will be stuck in: joy, sadness, anger, fear. 
-> 18: You cannot read.
-> 19: You have 19 fingers and 19 toes. They are functional; only you can see them.
-> 20: You try to shake yourself off. Make a Wisdom saving throw; upon failure, take 3d6 psychic damage. On success, your Affliction is turned back to zero.
+> * 1-10: Nothing happens.
+> * 11-12: You cannot tell between blood and water.
+> * 13: Your breath is heavy, your heart pounds. +2 to passive perception.
+> * 14: You feel lucky.
+> * 15-17: Choose one emotion your face and voice will be stuck in: joy, sadness, anger, fear. 
+> * 18: You cannot read.
+> * 19: You have 19 fingers and 19 toes. They are functional; only you can see them.
+> * 20: You try to shake yourself off. Make a Wisdom saving throw; upon failure, take 3d6 psychic damage. On success, your Affliction is turned back to zero.
 
 **Stage 2** | Affliction < 10
-> 1-5: Your eyes glow in the dark. This does not mean you can see in the dark.
-> 6-8: Any magic you cast will also target you.
-> 9: You can taste things others within 10 feet of you are touching. This can be surprisingly useful.
-> 10: Your vision is located 2 feet above your actual eyes.
-> 11: All liquids within 5 feet of (and outside of) you taste and act fizzy when you are touching them. If relevant, causes 1d6 damage per turn.
-> 12-15: Nothing happens.
-> 16-17: If a failed attack roll against you is above 10, you take 1d4 psychic damage.
-> 18-19: If you close your eyes, you cannot open them by yourself. Whenever you take damage, you must make a Constitution saving throw (DC 10) to not close them.
-> 20: You're cured. 
+> * 1-5: Your eyes glow in the dark. This does not mean you can see in the dark.
+> * 6-8: Any magic you cast will also target you.
+> * 9: You can taste things others within 10 feet of you are touching. This can be surprisingly useful.
+> * 10: Your vision is located 2 feet above your actual eyes.
+> * 11: All liquids within 5 feet of (and outside of) you taste and act fizzy when you are touching them. If relevant, causes 1d6 damage per turn.
+> * 12-15: Nothing happens.
+> * 16-17: If a failed attack roll against you is above 10, you take 1d4 psychic damage.
+> * 18-19: If you close your eyes, you cannot open them by yourself. Whenever you take damage, you must make a Constitution saving throw (DC 10) to not close them.
+> * 20: You're cured. 
 
 **Stage 3** | Affliction < 20
-> 1-5: Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action.
-> 6: You can only see opaque things that are behind other opaque things. Disadvantage to all attack rolls on opaque things that are not behind other opaque things. You cannot see water.
-> 7-8: 
+> * 1-5: Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action.
+> * 6: You can only see opaque things that are behind other opaque things. Disadvantage to all attack rolls on opaque things that are not behind other opaque things. You cannot see water.
+> * 7-8: 
 
 **Stage 4** | Affliction < 50
 
 **Stage 5**
 >
-> 20: You're cured. Make a Wisdom saving throw; upon failing, you lose a finger, arm, leg, eye, ear, or nose of your choice.
+> * 20: You're cured. Make a Wisdom saving throw; upon failing, you lose a finger, arm, leg, eye, ear, or nose of your choice.
