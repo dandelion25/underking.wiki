@@ -13,7 +13,7 @@
 >
 > ***Does it give back in kind for what is done to the mind?***
 >
-> _-_ *Velvet Violet Cracks in White, the last work of Archmage Siaatran before his disappearance.*
+> _-_ *Velvet Violet Cracks in White, an unfinished manuscript by the late Erag Siaatran.*
 
 ### The waking world, manifest.
 
@@ -65,40 +65,23 @@ And so they grow, their hunger a shield for the sickness that blights their craz
 
 Knowledge is accessible to those who seek it; it does not take a mage to offer what is not theirs. The true marker of a powerful mage is that which stays them from consumption.
 
+**Arcane Foci** - puppets, gems, totems - are powerful tools, serving to 
 
+### Effect: Mutation <a name="mech_stdr"/>
 
-### Effect: Stolen Dreams <a name="mech_stdr"/>
+Upon accumulating a certain number of Affliction points, you will progress to a new stage - along with all its effects, which are permanent to your character. To choose your symptoms, roll a d100 or choose as appropriate to your character.
 
-The Affliction is an insidious taint, eroding the very bounds of reality around those it preys upon. Its effects manifest over the length of a long rest; any number of effects may arise, which will last until your next long rest. To determine which, roll a d20 in the appropriate table.
+| Stage | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Affliction | 0 | 5 | 10 | 25 | 50 | 100 |
+| Symptoms | 0 | 2 | 3 | 4 | 5 | 6 |
 
-**Stage 1** | Affliction < 5
-> * 1-10: Nothing happens.
-> * 11-12: You cannot tell between blood and water.
-> * 13: Your breath is heavy, your heart pounds. +2 to passive perception.
-> * 14: You feel lucky.
-> * 15-17: Choose one emotion your face and voice will be stuck in: joy, sadness, anger, fear. 
-> * 18: You cannot read.
-> * 19: You have 19 fingers and 19 toes. They are functional; only you can see them.
-> * 20: You try to shake yourself off. Make a Wisdom saving throw; upon failure, take 3d6 psychic damage. On success, your Affliction is turned back to zero.
-
-**Stage 2** | Affliction < 10
-> * 1-5: Your eyes glow in the dark. This does not mean you can see in the dark.
-> * 6-8: Any magic you cast will also target you.
-> * 9: You can taste things others within 10 feet of you are touching. This can be surprisingly useful.
-> * 10: Your vision is located 2 feet above your actual eyes.
-> * 11: All liquids within 5 feet of (and outside of) you taste and act fizzy when you are touching them. If relevant, causes 1d6 damage per turn.
-> * 12-15: Nothing happens.
-> * 16-17: If a failed attack roll against you is above 10, you take 1d4 psychic damage.
-> * 18-19: If you close your eyes, you cannot open them by yourself. Whenever you take damage, you must make a Constitution saving throw (DC 10) to not close them.
-> * 20: You're cured. 
-
-**Stage 3** | Affliction < 20
-> * 1-5: Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action.
-> * 6: You can only see opaque things that are behind other opaque things. Disadvantage to all attack rolls on opaque things that are not behind other opaque things. You cannot see water.
-> * 7-8: 
-
-**Stage 4** | Affliction < 50
-
-**Stage 5**
+**SYMPTOMS** | 
+> * 1: **Veilwhisper.** Every so often, you hear something no one else hears. Some of it holds grains of truth.
+> * 2: **Witness.** You cannot open or close your eyes on your own - another must do it for you.
+> * 3: **Law of the Risen.** Any targeted spell you cast will also target yourself.
+> * 4: **Alagaddja.** When taking a long rest, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by a +2 bonus.
+> * 5: **Clamours of the Beyond.** Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action.
+> * 6: **The Crawling.** Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw - use your own spell DC.
 >
-> * 20: You're cured. Make a Wisdom saving throw; upon failing, you lose a finger, arm, leg, eye, ear, or nose of your choice.
+
