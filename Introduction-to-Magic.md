@@ -8,7 +8,7 @@
 
 CHANGES: CASTING SPELLS
 * Material components are required.
-* Arcane foci no longer eliminate material requirements. For new behaviour, see [The Affliction] (https://github.com/dandelion25/underking/wiki/The-Affliction).
+* Arcane foci no longer eliminate material requirements. For new behaviour, see [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction).
 * Spell slots are no longer used. See: **Flux**
 
 CHANGES: PREPARING SPELLS
