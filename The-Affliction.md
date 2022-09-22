@@ -47,10 +47,10 @@ To select your symptoms, roll a d100. With permission of your DM, you may choose
 | 4 | Witness | You cannot open or close your eyes on your own - another must do it for you. |
 | 5 | Clamours of the Beyond | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
 | 6 | The Crawling | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw - use your own spell DC. |
-| 7 | mrlmrlrm | mrelmrelrmelrm |
-| 8 | mrlmrlrm | mrelmrelrmelrm |
-| 9 | mrlmrlrm | mrelmrelrmelrm |
-| 10 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | Exaltation | You are plagued constantly by the tolling of distant bells; if your Flux is greater than or equal to your Inoculation, you will be deafened by it. Certain artifacts are known to relieve this pressure. |
+| 8 | Witchbane | You lose the ability to cast magic. Your presence acts like an antimagic field, suppressing all magics in a 10 ft radius. |
+| 9 | Selahiagi | You must pluck one flower a day, and keep it on your person as it wilts; failure to do so will cause you to fall into a deep sleep until a freshly plucked flower is brought to you. |
+| 10 | Flux Fever | At the beginning of each day, add 1d6 to your Flux. |
 | 11 | mrlmrlrm | mrelmrelrmelrm |
 | 12 | mrlmrlrm | mrelmrelrmelrm |
 | 13 | mrlmrlrm | mrelmrelrmelrm |
