@@ -16,8 +16,8 @@ CHANGES: PREPARING SPELLS
 
 NEW: MAGIC STATS
 * **Flux**. This stat replaces the spell slot system. Each time you cast a spell, add its level (0 for cantrips) to your current Flux. Over a long rest (or short rest, for classes that recover spell slots accordingly), your Flux is reduced by a number of points equal to your Inoculation.
-* **Inoculation**. This stat represents your tolerance for free magic and thaumaturgic wastes. To calculate, add up the total level of your spell slots, subtract your Warp and divide by two (rounding down).
-* **Warp**. A stat representing your buildup of magical affliction. See [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction) for its effects.
+* **Inoculation**. This stat represents your tolerance for thaumic pollution. To calculate, add up the total level of your spell slots, subtract your Warp and divide by two (rounding down).
+* **Warp**. This stat represents your buildup of thaumic pollution. See [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction) for its effects.
 * **Spell Level**. Your maximum spellcasting level, defined by what would be your highest level spell slot.
 
 There is no hard limit to your Flux buildup; however exceeding the limits of your Inoculation will cause the following complications.
