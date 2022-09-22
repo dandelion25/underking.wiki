@@ -16,10 +16,10 @@ You cannot use more than one focus at a time.
 
 | Focus Type | Draw | Flex | Description |
 | --- | --- | --- | --- |
-| Symbol | 1 | NaN | A small conduit to a powerful benefactor, crafted to lighten one's burdens. Common amongst clerics, warlocks, and druids. |
-| Crystal | 1 | 1 | A small crystal capable of absorbing meagre amounts of flux before shattering. Used for cantrips by mages everywhere. |
-| Shrine | 4 | 10 | A large construct, designed to slowly dissipate corruption. 1 Flux/d for every 500 lbs of material, 2 if over running water. |
-| Friend | 2 | 5 | A familiar, spirit, or false daemon of the Affliction. A long rest will renew them, as it would living beings. |
+| Symbol | 1 | NaN | A small conduit to a powerful benefactor. Common amongst clerics, warlocks, and druids. |
+| Crystal | 1 | 1 | A small crystal capable of absorbing meagre amounts of flux before shattering. |
+| Shrine | 4 | 10 | A construct designed to hold and dissipate corruption. A shrine will dissipate 1 Flux per day for every 1000 pounds of material, 2 if in contact with running water. |
+| Friend | 2 | 5 | A familiar, spirit, or false daemon of the Affliction. A long rest will renew them. |
 | Quiet | 0 | 20 | An inanimate trinket. What is inside? |
 | Resentful | -2 | 50 | A rare device that magnifies thaumic pollution; they are found in ancient Choroic tombs. |
 | Poppet | 5 | ? | A doll tethered to the soul of another, an invention of the ancient physician Vduzis. |
