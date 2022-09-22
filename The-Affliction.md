@@ -30,7 +30,7 @@ Other focus types may be created by a DM as needed; these are just a few.
 
 ### Progression 
 
-Though ultimately fatal for many who suffer it, the Affliction is seldom straightforward in its development - there are even those for which it has all but stood still, though few among them consider it a life worth living.
+The Affliction is seldom straightforward in its development. Many of its symptoms can be strangely benign, others deadly - but those far progressed in their affliction seldom consider theirs a life worth living.
 
 To select your symptoms, roll a d100. With permission of your DM, you may choose to roll again.
 
