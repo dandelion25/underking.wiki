@@ -17,7 +17,7 @@ You cannot use more than one focus at a time.
 | Focus Type | Draw | Flex | Description |
 | --- | --- | --- | --- |
 | Symbol | 1 | NaN | A weak conduit to a powerful benefactor. Common amongst clerics, warlocks, and druids. |
-| Splinter | 1 | 1 | A small crystal or token capable of passively absorbing a small amount of flux before shattering. |
+| Splinter | 1 | 1 | A small crystal or token that soaks up a small amount of thaumic waste before cracking. |
 | Shrine | 4 | 10 | A construct designed to hold and dissipate corruption. A shrine will dissipate 1 Flux per day for every 1000 pounds of material, 2 if in contact with running water. |
 | Friend | 2 | 5 | A familiar, spirit, or false daemon of the Affliction. A long rest will renew them. |
 | Quiet | 0 | 20 | An inanimate trinket. What is inside? |
