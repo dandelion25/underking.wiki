@@ -24,7 +24,7 @@ You cannot use more than one focus at a time.
 | Resentful | -2 | 50 | A rare device that magnifies thaumic pollution. They are found in ancient tombs bearing inscriptions in Old Choroic. |
 | Poppet | 5 | ? | A doll tethered to the soul of another, an invention of the ancient physician Vduzis - her worst fears have come to pass. |
 
-Other focus types can be created by a DM as desired; these are just a few.
+Other focus types may be created by a DM as needed; these are just a few.
 
 ---
 
