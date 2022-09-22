@@ -41,23 +41,23 @@ To select your symptoms, roll a d100. With permission of your DM, you may choose
 
 | NUM | SYMPTOM | DESCRIPTION |
 | --- | --- | --- |
-| 1 | Veilwhisper | Every so often, you hear something no one else hears. Some of it holds grains of truth. |
+| 1 | Whispers | Every so often, you hear something no one else hears. Some of it holds grains of truth. |
 | 2 | Law of Hmur | Any targeted spell you cast will also target yourself. |
 | 3 | Alagddj | When taking a long rest, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by a +2 bonus. |
-| 4 | Witness | You cannot open or close your eyes on your own - another must do it for you. |
-| 5 | Clamours of the Beyond | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
-| 6 | The Crawling | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw against your own spell save DC to toss it away. |
-| 7 | Exaltation | You are plagued constantly by the tolling of distant bells; if your Flux is greater than or equal to your Inoculation, you will be deafened by it. Certain artifacts are known to relieve this pressure. |
+| 4 | Witness | You cannot open or close your eyes - another must do it for you. |
+| 5 | Tic | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
+| 6 | Infestation | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw against your own spell save DC to toss it away. |
+| 7 | Tolling | You are plagued constantly by the sound of distant bells; if your Flux is greater than or equal to your Inoculation, you will be deafened by it. Certain artifacts are known to relieve this pressure. |
 | 8 | Witchbane | You lose the ability to cast magic. Your presence acts like an antimagic field, suppressing all magics in a 10 ft radius. |
 | 9 | Selahiagi | You must pluck one flower a day, and keep it on your person as it wilts; failure to do so will cause you to fall into a deep sleep until a freshly plucked flower is brought to you. You no longer age. |
-| 10 | Flux Fever | At the beginning of each day, add 1d6 to your Flux. |
+| 10 | Thaumic Fever | At the beginning of each day, add 1d6 to your Flux. |
 | 11 | Echo | You are compelled to repeat the words of anyone in a 10 ft radius; cutting out the tongue will render these words unintelligible. |
 | 12 | Living Memory | Direct observation of your body will cause you to flake away into nothingness. If uncovered, take 1d10 damage per turn; enchanted blindfolds and other, similar devices will permit you to see safely. |
 | 13 | A Friend | Some time in the next day, you will be approached by an unknown creature that only you can see. It will follow you and heed your commands. It is capable of teleporting anywhere within 30 feet of you, and can attack a creature for 1d4 psychic damage; as an action, you can call it back to your person. it cannot be separated from you, and cannot interact with physical objects. It may be used as an arcane focus. |
 | 14 | Mosagosagosag | You gain the ability to eat moss, grass, and lichens; you can no longer eat anything else. |
-| 15 | The Searchers | Something is trying to find you. You must hide. It will not give up. |
+| 15 | The Searchers | Something is trying to find you. You gain Visibility, which falls by 2 points every long rest. Speaking to a stranger increases your visibility by 5. Speaking to someone outside your party increases your visibility by 1. Casting a spell in public increases your visibility by 1. Leaving survivors in combat will increase your visibility by 1. Once your Visibility reaches 10, people you have never met will know your name. At 20, you gain disadvantage on Deception checks. At 30, others will instinctually avoid associating with you. At 50, you are found. |
 | 16 | Ogoniost | Each time you come into contact with a quantity of water greater than 1 gallon, make a Charisma saving throw against your own spell save DC. Succeeding will cause you to sink into it, regardless of your size; this can kill you, unless you are a gelatinous creature. |
-| 17 | mrlmrlrm | mrelmrelrmelrm |
+| 17 | Dead Hand | One of your hands cease responding to you, dangling limply from your wrist; any harm done towards it will cause it to respond in kind through unknown means. An attack roll directed towards you triggers a Dexterity saving throw, with the attack roll as the DC. If you succeed and are hit, the offending creature will suffer what you suffer.
 | 18 | mrlmrlrm | mrelmrelrmelrm |
 | 19 | mrlmrlrm | mrelmrelrmelrm |
 | 20 | mrlmrlrm | mrelmrelrmelrm |
