@@ -17,12 +17,11 @@ You cannot use more than one focus at a time.
 | Focus Type | Draw | Flex | Description |
 | --- | --- | --- | --- |
 | Symbol | 1 | NaN | A weak conduit to a powerful benefactor. Common amongst clerics, warlocks, and druids. |
-| Splinter | 1 | 1 | A small crystal or token that soaks up a small amount of thaumic waste before cracking. |
-| Shrine | 4 | 10 | A construct designed to hold and dissipate corruption. A shrine will dissipate 1 Flux per day for every 1000 pounds of material, 2 if in contact with running water. |
+| Shard | 1 | 1 | A crystal or token that soaks up a small amount of thaumic waste before cracking. |
+| Shrine | 5 | 5 | A stone construct designed to hold and safely disperse corruption, inlaid with precious stones and metals. A shrine will dissipate one point of Flux daily per ton of mass - two if in contact with running water. |
 | Friend | 2 | 5 | A familiar, spirit, or false daemon of the Affliction. A long rest will renew them. |
-| Quiet | 0 | 20 | An inanimate trinket. What is inside? |
-| Resentful | -2 | 50 | A rare device that magnifies thaumic pollution; they are found in ancient Choroic tombs. |
-| Poppet | 5 | ? | A doll tethered to the soul of another, an invention of the ancient physician Vduzis. |
+| Distortion | -5 | 50 | A rare device that magnifies thaumic pollution. They are found in ancient Choroic tombs. |
+| Poppet | 5 | ? | A doll tethered to the soul of another. These were once physician's tools. |
 
 Other focus types may be created by a DM as needed; these are just a few.
 
