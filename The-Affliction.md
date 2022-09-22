@@ -6,11 +6,11 @@ Knowledge is accessible to those who seek it; it does not take a mage to offer w
 
 ### Arcane Foci
 
-Arcane foci - puppets, gems, totems - are powerful tools for mages of all stripes, serving to draw the scattered intent of ephemeral magics away from the caster. With prolonged use, however, they too will warp and bend; it seems that even an inanimate object cannot survive its dreams.
+Arcane foci - puppets, gems, totems - are powerful tools for mages of all stripes, serving to draw the scattered intent of ephemeral magics away from the caster. With prolonged use, they too will become corrupted; most arcane foci will simply shatter. Not all are so benign.
 
 An arcane focus possesses the following qualities:
 * **Draw.** This is the quantity of Flux an arcane focus can siphon from each casting, easing the burden on the caster.
-* **Flex.** This is the quantity of Flux an arcane focus can draw before becoming unstable.
+* **Flex.** This is the quantity of Flux an arcane focus can accumulate before becoming unstable.
 
 You cannot use more than one focus at a time.
 
