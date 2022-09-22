@@ -21,8 +21,8 @@ You cannot use more than one focus at a time.
 | Shrine | 4 | 10 | A large construct, designed to slowly dissipate corruption. 1 Flux/d for every 500 lbs of material, 2 if over running water. |
 | Friend | 2 | 5 | A familiar, spirit, or false daemon of the Affliction. A long rest will renew them, as it would living beings. |
 | Quiet | 0 | 20 | An inanimate trinket. What is inside? |
-| Resentful | -2 | 50 | A rare device that magnifies thaumic pollution. They are found in ancient tombs bearing inscriptions in Old Choroic. |
-| Poppet | 5 | ? | A doll tethered to the soul of another, an invention of the ancient physician Vduzis - her worst fears have come to pass. |
+| Resentful | -2 | 50 | A rare device that magnifies thaumic pollution; they are found in ancient Choroic tombs. |
+| Poppet | 5 | ? | A doll tethered to the soul of another, an invention of the ancient physician Vduzis. |
 
 Other focus types may be created by a DM as needed; these are just a few.
 
