@@ -1,12 +1,12 @@
 # Playable Races
 An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. This list is non-exhaustive, and players may ask to use other races if it does not conflict with the setting.
 - **Dwarves** are awesome. Also, beard-gals. Every dwarf deserves a beard.
-- **Nesharak** gon' do what the Nesherak do, ain't nobody gonna stop them. Unless they like being stomped on.
+- **Nesharak**, most eligible beings for supreme leader.
 - **Kobolds** are very helpful. The most helpful. Good lizard-puppers.
-- **Cats**: exactly.
+- **Cats** will do what cats will do.
 - **Fae** will eat your child. Then you. Beware anyone offering you lollipops with minimal down payment.
 - **Humans**, actually as tough as you would assume a 'why are they everywhere' species would be.
-- **Byssites** probably taste horrible. They seem way too smug about this.
+- **Byssites** probably taste horrible.
 
 ## Settled Races
 
@@ -27,7 +27,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 ### Nesherak
 
-***A warlike people native to Haashug, the Nesherak place great emphasis on the virtues of strength and ambition. More than any other people, they thrive off conflict; those who never stop fighting will continue growing throughout their lives, unafflicted by age or sickness.***
+***A warlike people native to Haashug, the Nesherak place great emphasis on the virtues of strength and ambition. More than any other people, they thrive on conflict; those who never stop fighting will continue growing throughout their lives, unafflicted by age or sickness.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.
@@ -35,7 +35,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Alignment.** Nesherak are typically either Neutral or Evil in alignment.
 * **Size.** Lesser Nesherak stand between 5 and 7 feet tall and weigh between 200 and 300 pounds. Your size is Medium.
 * **Ironskin.** You have resistance to fire damage.
-* **Larger than Life.** For every five levels you gain, add one foot to your height and double your lifespan.
+* **Imposing.** For every five levels you gain, add one foot to your height and double your lifespan.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
 
 ---
@@ -69,7 +69,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Darkvision.** You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
 * **Knife Hands.** Because of your claws, you have a climbing speed of 30 feet. In addition, your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal slashing damage equal to 1d4 + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike.
 * **Natural Stalker.** You have proficiency in the Perception and Stealth skills.
-* **Witchbane.** As a cat, you cannot cast magic; however, you gain immunity to illusions, charms, and enchantments, and you are resistant to spell-inflicted psychic and force damage. Over a short or long rest, you can prepare a 10ft circle of your fur, blood, and/or spittle within which magic cannot be casted; this will last up to one day.
+* **Witchbane.** As a cat, you cannot cast magic; however, you gain immunity to illusions, charms, and enchantments, and you are resistant to psychic damage.
 * **Languages.** You can read, speak, and write Tradetongue and Nracetic.
 
 ---
@@ -141,7 +141,7 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 * **Speed.** Your base walking speed is 25ft. Your base swimming speed is increased to 30ft.
 * **Stonesense.** Your sense of touch extends to all stones in a radius of 120 feet, as if they were your own skin.
 * **Erosion.** You possess a natural AC bonus of +4, and take a maximum of one damage per turn in combat unless struck by a critical hit. In return, spells, short rests, and elixirs cannot heal you - a long rest will restore up to 1d3 health points, regardless of level.
-* **Languages.** You can speak, read, and write Tradetongue, Old Choroic, and one other language of your choice.
+* **Languages.** You can speak, read, and write Old Choroic and one other language of your choice.
 
 ---
 
