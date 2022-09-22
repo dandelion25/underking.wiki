@@ -2,11 +2,35 @@
 
 Knowledge is accessible to those who seek it; it does not take a mage to offer what is not theirs. The true marker of a powerful mage is that which stays them from consumption.
 
-**Arcane Foci.** Arcane foci - puppets, gems, totems - are powerful tools for the young and the sickly, serving to draw the scatteredd intent of ephemeral magics away from the caster. Over time, however, they too will warp and strain under its effects; 
+---
 
-### The Affliction: Symptomatic Progression
+### Arcane Foci
 
-Though ultimately fatal for many who suffer it, the Affliction is seldom straightforward in its progression - and some have indeed survived it for thousands of years. There are those who question whether it is a sickness at all; how could it be, when the waking world fails before your eyes?
+Arcane foci - puppets, gems, totems - are powerful tools for mages of all stripes, serving to draw the scattered intent of ephemeral magics away from the caster. With prolonged use, however, they too will warp and bend; it seems that even an inanimate object cannot survive its dreams.
+
+An arcane focus possesses the following qualities:
+* **Draw.** This is the quantity of Flux an arcane focus can siphon from each casting, easing the burden on the caster.
+* **Flex.** This is the quantity of Flux an arcane focus can draw before becoming unstable.
+
+You cannot use more than one focus at a time.
+
+| Focus Type | Draw | Flex | Description |
+| --- | --- | --- | --- |
+| Symbol | 1 | NaN | A small conduit to a powerful benefactor, crafted to lighten one's burdens. Common amongst clerics, warlocks, and druids. |
+| Crystal | 1 | 1 | A small crystal capable of absorbing meagre amounts of flux before shattering. Used for cantrips by mages everywhere. |
+| Shrine | 4 | 10 | A large construct, designed to slowly dissipate corruption. 1 Flux/d for every 500 lbs of material, 2 if over running water. |
+| Friend | 2 | 5 | A familiar, spirit, or false daemon of the Affliction. A long rest will renew them, as it would living beings. |
+| Quiet | 0 | 20 | An inanimate trinket. What is inside? |
+| Resentful | -2 | 50 | A rare device that magnifies thaumic pollution. They are found in ancient tombs bearing inscriptions in Old Choroic. |
+| Poppet | 5 | ? | A doll tethered to the soul of another, an invention of the ancient physician Vduzis - her worst fears have come to pass. |
+
+Other focus types can be created by a DM as desired; these are just a few.
+
+---
+
+### Progression 
+
+Though ultimately fatal for many who suffer it, the Affliction is seldom straightforward in its development - there are even those for which it has all but stood still, though few among them consider it a life worth living.
 
 To select your symptoms, roll a d100. With permission of your DM, you may choose to roll again.
 
