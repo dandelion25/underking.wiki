@@ -39,12 +39,22 @@ To select your symptoms, roll a d100. With permission of your DM, you may choose
 | Warp | 0 | 5 | 10 | 25 | 50 | 100 |
 | Symptoms | 0 | 2 | 3 | 4 | 5 | 6 |
 
-**SYMPTOMS** | 
-> * 1: **Veilwhisper.** Every so often, you hear something no one else hears. Some of it holds grains of truth.
-> * 2: **Witness.** You cannot open or close your eyes on your own - another must do it for you.
-> * 3: **Law of the Ascended.** Any targeted spell you cast will also target yourself.
-> * 4: **Alagaddja.** When taking a long rest, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by a +2 bonus.
-> * 5: **Clamours of the Beyond.** Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action.
-> * 6: **The Crawling.** Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw - use your own spell DC.
->
+| NUM | SYMPTOM | DESCRIPTION |
+| --- | --- | --- |
+| 1 | Veilwhisper | Every so often, you hear something no one else hears. Some of it holds grains of truth. |
+| 2 | Law of Hmur | Any targeted spell you cast will also target yourself. |
+| 3 | Alagddj | When taking a long rest, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by a +2 bonus. |
+| 4 | Witness | You cannot open or close your eyes on your own - another must do it for you. |
+| 5 | Clamours of the Beyond | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
+| 6 | The Crawling | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw - use your own spell DC. |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+| 7 | mrlmrlrm | mrelmrelrmelrm |
+
 
