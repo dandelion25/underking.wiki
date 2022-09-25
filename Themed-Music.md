@@ -86,17 +86,17 @@ Set 7
 * Relic (five empires), short | [Systems Check](https://www.youtube.com/watch?v=8d-AKQA75-A)
 
 Set 8
-* Relic (kittenic - Quality), short | [Droogdroogdroog](https://www.youtube.com/watch?v=DApuMNoN3ME)
-* Relic (kittenic), short | [Droogdroogdroog 2](https://www.youtube.com/watch?v=OJHABPMb7Uw)
-* Relic (kittenic - Quality), short | [Droogdroogdroog 3](https://www.youtube.com/watch?v=qibx62koZr8)
-* Relic (kittenic), short | [Droogdroogdroog 4](https://www.youtube.com/watch?v=AXT-ZpP2lTI)
-* Relic (kittenic), short | [Droogdroogdroog 5](https://www.youtube.com/watch?v=qYqXYbyON0Q)
-* Relic (kittenic), short | [Droogdroogdroog 6](https://www.youtube.com/watch?v=m6Usk1eoQcM)
-* Relic (kittenic boss), short | [Droogdroogdroog 7](https://www.youtube.com/watch?v=B8diSUGiklM)
-* Relic (kittenic), short | [Droogdroogdroog 8](https://www.youtube.com/watch?v=DlRkSjJ-wvI)
-* Relic (kittenic), medium | [Droogdroogdroog 9](https://www.youtube.com/watch?v=NuudxByC7V8)
-* Relic (kittenic boss), short | [Droogdroogdroog 10](https://www.youtube.com/watch?v=0p0IbHYMOxM)
-* Relic (kittenic), medium | [Pinnacle](https://www.youtube.com/watch?v=R_sn9CwApbQ)
+* Relic (kittenic - Quality), short | [Little Crucibles](https://www.youtube.com/watch?v=DApuMNoN3ME)
+* Relic (kittenic), short | [Discrepancy Destroyer](https://www.youtube.com/watch?v=OJHABPMb7Uw)
+* Relic (kittenic - Quality), short | [Misalignment](https://www.youtube.com/watch?v=qibx62koZr8)
+* Relic (kittenic), short | [Megapestle Factory](https://www.youtube.com/watch?v=AXT-ZpP2lTI)
+* Relic (kittenic), short | [Robot of Reaction](https://www.youtube.com/watch?v=qYqXYbyON0Q)
+* Relic (kittenic), short | [Reactor Density](https://www.youtube.com/watch?v=m6Usk1eoQcM)
+* Relic (kittenic boss), short | [Banshee Biscuits](https://www.youtube.com/watch?v=B8diSUGiklM)
+* Relic (kittenic), short | [Got My Eyes on You](https://www.youtube.com/watch?v=DlRkSjJ-wvI)
+* Relic (kittenic), medium | [Wrong Step](https://www.youtube.com/watch?v=NuudxByC7V8)
+* Relic (kittenic boss), short | [Mechanicalchemy](https://www.youtube.com/watch?v=0p0IbHYMOxM)
+* Relic (kittenic), medium | [Echoes of the Moon](https://www.youtube.com/watch?v=R_sn9CwApbQ)
 
 Set 9
 * Relic (kittenic), short | [Deep Story](https://www.youtube.com/watch?v=B0HA-D67rgI)
