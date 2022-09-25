@@ -4,6 +4,15 @@
 * Relic (five empires), short | [To the Edge](https://www.youtube.com/watch?v=zkrddPWSZ4s) - slow it down!
 * Faction (kebek), short | [Scenes of Devastation](https://www.youtube.com/watch?v=2PwpM_nl-ag)
 * Faction (witches), short | [Dangerous Situation](https://www.youtube.com/watch?v=b18zIxMx138)
+* Relic (kittenic), short | [Ghosts](https://www.youtube.com/watch?v=JA5rc4M-YrA)
+* Ruins, short | [Ghosts 2](https://www.youtube.com/watch?v=T6R8GCX_wSs)
+* Relic (kittenic), short | [Ghosts 5](https://www.youtube.com/watch?v=srJYQESO34g)
+* Relic (kittenic), short | [Ghosts 6](https://www.youtube.com/watch?v=y-1SsMn67m8)
+* Relic (kittenic), short | [Ghosts 9](https://www.youtube.com/watch?v=tbmj8e5HRkY)
+* Relic (kittenic), short | [Ghosts III-25](https://www.youtube.com/watch?v=oTYb5XwJ7Ss)
+
+Set2
+* Affliction | [Ghosts II-15](https://www.youtube.com/watch?v=EJ51kW684FM)
 
 ---
 ### Combat Music
@@ -77,6 +86,19 @@ Set 7
 * Relic (five empires), short | [Systems Check](https://www.youtube.com/watch?v=8d-AKQA75-A)
 
 Set 8
+* Relic (kittenic - Quality), short | [Droogdroogdroog](https://www.youtube.com/watch?v=DApuMNoN3ME)
+* Relic (kittenic), short | [Droogdroogdroog 2](https://www.youtube.com/watch?v=OJHABPMb7Uw)
+* Relic (kittenic - Quality), short | [Droogdroogdroog 3](https://www.youtube.com/watch?v=qibx62koZr8)
+* Relic (kittenic), short | [Droogdroogdroog 4](https://www.youtube.com/watch?v=AXT-ZpP2lTI)
+* Relic (kittenic), short | [Droogdroogdroog 5](https://www.youtube.com/watch?v=qYqXYbyON0Q)
+* Relic (kittenic), short | [Droogdroogdroog 6](https://www.youtube.com/watch?v=m6Usk1eoQcM)
+* Relic (kittenic boss), short | [Droogdroogdroog 7](https://www.youtube.com/watch?v=B8diSUGiklM)
+* Relic (kittenic), short | [Droogdroogdroog 8](https://www.youtube.com/watch?v=DlRkSjJ-wvI)
+* Relic (kittenic), medium | [Droogdroogdroog 9](https://www.youtube.com/watch?v=NuudxByC7V8)
+* Relic (kittenic boss), short | [Droogdroogdroog 10](https://www.youtube.com/watch?v=0p0IbHYMOxM)
+* Relic (kittenic), medium | [Pinnacle](https://www.youtube.com/watch?v=R_sn9CwApbQ)
+
+Set 9
 * Relic (kittenic), short | [Deep Story](https://www.youtube.com/watch?v=B0HA-D67rgI)
 * Relic (kittenic), short | [Donnie Drost Water](https://www.youtube.com/watch?v=wdMH6XWgAr4)
 * Relic (kittenic), short | [Clouds](https://www.youtube.com/watch?v=DZanT4DfCUU)
