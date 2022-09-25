@@ -1,3 +1,7 @@
+### Meta
+* [Redacted Information](https://github.com/dandelion25/underking/wiki/Redacted-Information)
+* [Themed Music](https://github.com/dandelion25/underking/wiki/Themed-Music)
+
 ### Haashug Peninsula
 * [Geography](https://github.com/dandelion25/underking/wiki/Regional-Geography)
 * [Political Bodies](https://github.com/dandelion25/underking/wiki/Regional-Polities)
