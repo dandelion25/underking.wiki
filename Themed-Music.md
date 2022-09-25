@@ -4,7 +4,6 @@
 * Relic (five empires), short | [To the Edge](https://www.youtube.com/watch?v=zkrddPWSZ4s) - slow it down!
 * Faction (kebek), short | [Scenes of Devastation](https://www.youtube.com/watch?v=2PwpM_nl-ag)
 * Faction (witches), short | [Dangerous Situation](https://www.youtube.com/watch?v=b18zIxMx138)
-* Faction (witches), short | [Natural Response](https://www.youtube.com/watch?v=ZrHbCo6UP0Q)
 
 ---
 ### Combat Music
