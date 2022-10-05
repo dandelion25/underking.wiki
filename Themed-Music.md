@@ -111,7 +111,7 @@ Set 7
 * Relic (five empires), short | [Out of My Way - FtD SD](https://www.youtube.com/watch?v=pd5HmLslHo0)
 * Faction (hel), Battlefield (standoff), short | [Rise and Fury - FtD SD](https://www.youtube.com/watch?v=KyGp2bqPO-4)
 * Relic (five empires), short | [Subspace - FtD SD](https://www.youtube.com/watch?v=1ziwXmlEpWY)
-* Relic (besaric), short | [Throne Machine - FtD SD](https://www.youtube.com/watch?v=h9Nln-E70R0)
+* Relic (besaric), short | [The Haunted - FtD SD](https://www.youtube.com/watch?v=h9Nln-E70R0)
 * Relic (besaric), short | [Through its Eyes - FtD SD](https://www.youtube.com/watch?v=C6J3Ym8umZM)
 * Relic (five empires), short | [Chasing Chaos - FtD SD](https://www.youtube.com/watch?v=W_KbbmySbuQ)
 * Relic (five empires), short | [Cyber Hero - FtD SD](https://www.youtube.com/watch?v=GEIkWfUdSbE)
