@@ -1,4 +1,4 @@
-### Ambient Music
+### Misc. Music
 
 Set 1
 * Relic (besaric, five empires), short | [Laboratory - FtD LH](https://www.youtube.com/watch?v=ZJrCbb4sF9M)
@@ -11,10 +11,17 @@ Set 1
 * Relic (kittenic), short | [Ghosts 6 - synth](https://www.youtube.com/watch?v=y-1SsMn67m8)
 * Relic (kittenic), short | [Ghosts 9 - synth](https://www.youtube.com/watch?v=tbmj8e5HRkY)
 * Relic (kittenic), short | [Ghosts III-25 - synth](https://www.youtube.com/watch?v=oTYb5XwJ7Ss)
-* Affliction | [Ghosts II-15 - synth](https://www.youtube.com/watch?v=EJ51kW684FM)
 
 Set 2
 * Faction (witches, cats), short | [The Black Sea - HOI4](https://www.youtube.com/watch?v=DIjKZj0AF6U)
+* Setting (the deal), short | [Meeting with Cigars - HOI4](https://www.youtube.com/watch?v=8UrDzOVdADs)
+* Faction (kebek), medium | [Countryside Stories - HOI4 comintern radio](https://www.youtube.com/watch?v=6wC6Q0nBiDI)
+* Faction (kebek), medium | [Leaving the Harbour - HOI4 comintern radio](https://www.youtube.com/watch?v=0QpoReLyqHM)
+* Faction (kebek), medium | [March from Red Square - HOI4 comintern radio](https://www.youtube.com/watch?v=9KJDfTzuAaU)
+* Faction (kebek), medium | [Siberia in my Heart - HOI4 comintern radio](https://www.youtube.com/watch?v=Ak24L6kwOmw)
+* Faction (kebek), medium | [Dark is the Night - HOI4](https://www.youtube.com/watch?v=-DYLuir2gxo)
+* Faction (kebek), short | [La Marcia Dei Soldati - HOI4 Blood Alone](https://www.youtube.com/watch?v=5YlsOJQZsj4)
+* Faction (kebek), Setting (the deal), short | [Lotta Di Vecchi Amici - HOI4 Blood Alone](https://www.youtube.com/watch?v=C3u7yrKyRxs)
 
 ---
 ### Combat Music
@@ -57,6 +64,10 @@ Set 5
 * Faction (hel), short | [Rolling Fog - FtD WF](https://www.youtube.com/watch?v=P5VUmfN-Vl0)
 * Faction (noerr), Battlefield (skirmish), short | [Sacrifice for Triglav - FtD WF](https://www.youtube.com/watch?v=NFhBYdj0Q4E)
 * Faction (noerr), Battlefield (skirmish), short | [Skull Tomalhawk - FtD WF](https://www.youtube.com/watch?v=YH6aigv00Sk)
+* Faction (noerr, hel), Battlefield (skirmish), short | [Ethiopian Highlands - HOI4 Blood Alone](https://www.youtube.com/watch?v=adEKAeMWVs8)
+* Faction (noerr, hel), Battlefield (skirmish), short | [Safer Grounds - HOI4 Blood Alone](https://www.youtube.com/watch?v=qI5IvqCN-M4)
+* Faction (noerr, hel), Battlefield (skirmish), short | [Threat from Red Sea - HOI4 Blood Alone](https://www.youtube.com/watch?v=7_YsZtaUPrY)
+* Faction (noerr, cats), Battlefield (standoff), short | [Wildlife Surroundings - HOI4 Blood Alone](https://www.youtube.com/watch?v=5XYr2wfm-DM)
 
 Set 6
 * Faction (witches, cats), short | [Dark Techniques - FtD SS](https://www.youtube.com/watch?v=IKIv0WiSEAo)
@@ -84,6 +95,13 @@ Set 6
 * Faction (witches, kebek), Battlefield (siege, naval), short | [Heavy Water - HOI4](https://www.youtube.com/watch?v=kcMSjKcK9RU)
 * Faction (kebekkkk), short | [The Great Patriotic War - HOI4](https://www.youtube.com/watch?v=W5M63arovEM)
 * Faction (kebek), short | [The Red Army - HOI4](https://www.youtube.com/watch?v=JbcP1126WyY)
+* Faction (kebek), Battlefield (rally), short | [Smoke of Revenge - HOI4 comintern radio](https://www.youtube.com/watch?v=em6LQstzlc0)
+* Faction (kebek), Battlefield (preparation), short | [Snow Patrol - HOI4 comintern radio](https://www.youtube.com/watch?v=SPwoqMa1qbY)
+* Faction (kebek), Battlefield (preparation), medium | [The Plan - HOI4 comintern radio](https://www.youtube.com/watch?v=-Rabi4XvNe4)
+* Faction (kebek - quality), medium | [My, Pierwsza Brygada - HOI4 pol](https://www.youtube.com/watch?v=WfCc6_7NmCc)
+* Faction (kebek - quality), medium | [Treceti Batalioane - HOI4 italy](https://www.youtube.com/watch?v=rx1ESsnkJow)
+* Faction (kebek - quality), short | [Drum Bun - HOI4 romania](https://www.youtube.com/watch?v=TCLNmVlk8A4)
+
 
 Set 7
 * Faction (hel), Battlefield (engaged), short | [Dark Spirals - FtD SD](https://www.youtube.com/watch?v=gP-ZssvCR_k)
