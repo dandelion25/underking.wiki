@@ -1,6 +1,6 @@
 Welcome to the **underking** wiki!
 
-**Underking** is a campaign about plotting, scheming, and making people disappear. Your objective? Side with your candidate - man, woman, cat, or dog - and ensure they survive as chosen heir to the throne of **Hel'lnoh**.
+**Underking** is set in the Haashug Peninsula, ancestral domain of the Empire of Hel and gateway to the Flailing Ocean. Five great powers rule over it, and one amongst them - the most powerful - is experiencing a succession crisis: the voluntary retirement of the Underking, greatest monarch-general of the millennium, has created a power vacuum the size of Hel itself. Countless aspirants - men, women, cats, dogs - fight amongst themselves; the sole survivor shall inherit the throne of **Hel'lnoh**.
 
 ***
 
@@ -9,7 +9,7 @@ Welcome to the **underking** wiki!
 
 The **Underking** is monarch of the glorious kingdom of **Hel'lnoh**. Though young and relatively unmarked for one of his people, he is respected throughout the known world as an undefeated duellist and general; in two hundred years of putting down Hel's rivals and internal uprisings, he has never once failed to bring victory to the kingdom of Hel'lnoh. Alas - while His Majesty's tactical acumen is widely considered superior even to that of the First Underqueen herself, the duties and proceedings of the court have never once failed to arouse his profound and utter disinterest.
 
-After two hundred years of dutifully tending to matters of the kingdom, it is commonly understood that His Majesty is now quite fed up with governing. No longer willing to grapple with the volatile politics of the Kingdom's thousand squabbling dukes and duchesses, His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and handsome - and despite the legions of courtiers attempting to convince him otherwise, the Underking has officially declared himself unfit for the throne.
+After two hundred years of dutifully tending to matters of the kingdom, it is commonly understood that His Majesty is now quite fed up with governing. No longer willing to grapple with the volatile politics of the Kingdom's thousand squabbling dukes and duchesses, His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and handsome - and despite legions of courtiers begging to convince him otherwise, the Underking has officially declared himself unfit for the throne.
 
 So there's a bit of a succession crisis.
 
@@ -25,7 +25,7 @@ The Hel Caldera sits at the heart of the **Haashug Peninsula**, nestled between 
 
 The people of Hel'lnoh are not content to settle for anything but a truly worthy Underking. In the event that a new monarch is needed, aspirants to the throne must unanimously agree to the holding of the **Trial of Succession** on the day of the winters solstice. Though not strictly necessary, it is expected that aspirants will write a letter of approval in the event of their assassination or natural death before the Succession - so long as their body and soul are accounted for, pre-Trial deaths are both expected and encouraged. Still, it is in good taste to leave enough opponents to challenge oneself and one's companions during the Trial's bare-skinned gladiatorial tournaments.
 
-Hel'lnoh is bordered by four powers, with which it has courted both hostile and cordial relations over the centuries: unscrupulous **Gran Goodland**, domain of the buccanneering sky witches; the revolutionary **Commonwealth of Kebek**, with its guillotine-happy populace; the byzantine **Noerr Court**, with its scheming feudal lords, courtiers and mercenaries - and the Underking's bitter foe, the **Holy Catskatat Dominion**, bound by zealous faith to the service of its bloody-minded prince. Each and every one has planted spies and emissaries within Hel'lnoh, bidding to influence the outcome of the coming succession.
+Hel'lnoh is bordered by four powers, with which it has courted both hostile and cordial relations over the centuries: unscrupulous **Gran Goodland**, domain of the buccanneering sky witches; the revolutionary **Commonwealth of Kebek**, with its bloody-minded peasantry; the byzantine **Noerr Court**, with its scheming feudal lords, courtiers and mercenaries - and the Underking's bitter foe, the **Catskatat Confederation**, an upstart nation of seafaring cats that has wrested control of Hel's southern vassals over the past few centuries. Each and every one has planted spies and emissaries within Hel'lnoh, bidding to influence the outcome of the coming succession.
 
 ***
 
