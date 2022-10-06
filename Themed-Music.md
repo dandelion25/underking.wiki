@@ -17,9 +17,8 @@
 * Faction (hel), short | [A Fair Fight - FtD OW](https://www.youtube.com/watch?v=vYgWekXs0tU)
 * Faction (hel), Battle (ambush), short | [So We Meet - FtD OW](https://www.youtube.com/watch?v=I8SMNrIec2c)
 * Faction (hel), Battle (skirmish), short | [Test of Spears - FtD OW](https://www.youtube.com/watch?v=OqURxLG311Y)
-* Faction (witches, Hel), Battlefield (standoff), short | [End of the War - HOI4](https://www.youtube.com/watch?v=AYHy9ZjNkBA)
-* Faction (witches), Battlefield (preparation), short | [The Final Frontier - HOI4](https://www.youtube.com/watch?v=xEc7qZyEhbQ)
-* Faction (witches, cats), Battlefield (skirmish) short | [The Black Sea - HOI4](https://www.youtube.com/watch?v=DIjKZj0AF6U)
+* Faction (hel, witches, noerr), Battlefield (sea, preparation), short | [The Final Frontier - HOI4](https://www.youtube.com/watch?v=xEc7qZyEhbQ)
+* Faction (cats, witches, noerr), Battlefield (skirmish) short | [The Black Sea - HOI4](https://www.youtube.com/watch?v=DIjKZj0AF6U)
 
 **SET 2 :: [ELDER THINGS]**
 * Faction (cultists, noerr), short | [Abraxas - FtD WF](https://www.youtube.com/watch?v=D8BIgPjqrk4)
@@ -86,6 +85,7 @@
 * Faction (kebek), Ambient (gloom), medium | [Siberia in my Heart - HOI4 comintern radio](https://www.youtube.com/watch?v=Ak24L6kwOmw)
 * Faction (kebek), Ambient (gloom), medium | [Dark is the Night - HOI4](https://www.youtube.com/watch?v=-DYLuir2gxo)
 * Faction (kebek), Ambient (gloom), short | [Lotta Di Vecchi Amici - HOI4 Blood Alone](https://www.youtube.com/watch?v=C3u7yrKyRxs)
+* Faction (witches, hel, noerr), Battlefield (admiral, standoff), short | [End of the War - HOI4](https://www.youtube.com/watch?v=AYHy9ZjNkBA)
 
 **SET 5 :: [JUGGERNAUT JIBES]**
 * Relic (besaric), Battlefield (juggernaut), short | [Fahrenheit - FtD SD](https://www.youtube.com/watch?v=OQfQrnvdSZw)
