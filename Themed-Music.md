@@ -1,32 +1,6 @@
-### Calmer Music
+### Music Music Music
 
-Set 1: Discovery
-* Relic (besaric, five empires), short | [Laboratory - FtD LH](https://www.youtube.com/watch?v=ZJrCbb4sF9M)
-* Relic (five empires), short | [To the Edge - FtD LH](https://www.youtube.com/watch?v=zkrddPWSZ4s) - slow it down!
-* Faction (kebek), short | [Scenes of Devastation - FtD SD](https://www.youtube.com/watch?v=2PwpM_nl-ag)
-* Faction (witches), short | [Dangerous Situation - FtD GT](https://www.youtube.com/watch?v=b18zIxMx138)
-* Relic (kittenic), short | [Ghosts - synth](https://www.youtube.com/watch?v=JA5rc4M-YrA)
-* Ruins, short | [Ghosts 2](https://www.youtube.com/watch?v=T6R8GCX_wSs)
-* Relic (kittenic), short | [Ghosts 5 - synth](https://www.youtube.com/watch?v=srJYQESO34g)
-* Relic (kittenic), short | [Ghosts 6 - synth](https://www.youtube.com/watch?v=y-1SsMn67m8)
-* Relic (kittenic), short | [Ghosts 9 - synth](https://www.youtube.com/watch?v=tbmj8e5HRkY)
-* Relic (kittenic), short | [Ghosts III-25 - synth](https://www.youtube.com/watch?v=oTYb5XwJ7Ss)
-
-Set 2
-* Faction (witches, cats), short | [The Black Sea - HOI4](https://www.youtube.com/watch?v=DIjKZj0AF6U)
-* Setting (the deal), short | [Meeting with Cigars - HOI4](https://www.youtube.com/watch?v=8UrDzOVdADs)
-* Faction (kebek), medium | [Countryside Stories - HOI4 comintern radio](https://www.youtube.com/watch?v=6wC6Q0nBiDI)
-* Faction (kebek), medium | [Leaving the Harbour - HOI4 comintern radio](https://www.youtube.com/watch?v=0QpoReLyqHM)
-* Faction (kebek), medium | [March from Red Square - HOI4 comintern radio](https://www.youtube.com/watch?v=9KJDfTzuAaU)
-* Faction (kebek), medium | [Siberia in my Heart - HOI4 comintern radio](https://www.youtube.com/watch?v=Ak24L6kwOmw)
-* Faction (kebek), medium | [Dark is the Night - HOI4](https://www.youtube.com/watch?v=-DYLuir2gxo)
-* Faction (kebek), short | [La Marcia Dei Soldati - HOI4 Blood Alone](https://www.youtube.com/watch?v=5YlsOJQZsj4)
-* Faction (kebek), Setting (the deal), short | [Lotta Di Vecchi Amici - HOI4 Blood Alone](https://www.youtube.com/watch?v=C3u7yrKyRxs)
-
----
-### Combat Music
-
-Set 1: Pirates, Ninjas, Knights by Night
+**SET 1 :: [PIRATES, NINJAS, KNIGHTS]**
 * Faction (cats), 1hr | [For Catskatatia! - FtD DWG](https://www.youtube.com/watch?v=LqVXs4enyG4)
 * Faction (cats), Battlefield (ship), short | [May the best cat win. - FtD DWG](https://www.youtube.com/watch?v=21qJd_GC9EQ)
 * Faction (cats), Battlefield (ship), short | [The Admiral - FtD DWG](https://www.youtube.com/watch?v=NDwIQU3wiyk)
@@ -45,8 +19,9 @@ Set 1: Pirates, Ninjas, Knights by Night
 * Faction (hel), Battle (skirmish), short | [Test of Spears - FtD OW](https://www.youtube.com/watch?v=OqURxLG311Y)
 * Faction (witches, Hel), Battlefield (standoff), short | [End of the War - HOI4](https://www.youtube.com/watch?v=AYHy9ZjNkBA)
 * Faction (witches), Battlefield (preparation), short | [The Final Frontier - HOI4](https://www.youtube.com/watch?v=xEc7qZyEhbQ)
+* Faction (witches, cats), Battlefield (skirmish) short | [The Black Sea - HOI4](https://www.youtube.com/watch?v=DIjKZj0AF6U)
 
-Set 2: Elder Things that Beat the Drums
+**SET 2 :: [ELDER THINGS]**
 * Faction (cultists, noerr), short | [Abraxas - FtD WF](https://www.youtube.com/watch?v=D8BIgPjqrk4)
 * Relic (besaric), short | [Black Hole Ceremony - FtD WF](https://www.youtube.com/watch?v=xzBW88g9crc)
 * Faction (hel), short | [Rolling Fog - FtD WF](https://www.youtube.com/watch?v=P5VUmfN-Vl0)
@@ -62,7 +37,7 @@ Set 2: Elder Things that Beat the Drums
 * Relic (besaric), 37min | [Children of the Omnissiah - Mechanicus](https://www.youtube.com/watch?v=C2Yx90pytqs)
 * Relic (kittenic - Quality), Hazard (presence), short | [Little Crucibles - experimental](https://www.youtube.com/watch?v=DApuMNoN3ME)
 
-Set 4: Inevitable Engagement
+**SET 3 :: [INEVITABLE ENGAGEMENT]**
 * Faction (witches, cats), Battlefield (admiral), short | [Dark Powers - FtD SS](https://www.youtube.com/watch?v=IKIv0WiSEAo)
 * Faction (hel, cats), Battlefield (suspense), short | [Offensive - FtD SS](https://www.youtube.com/watch?v=SwbjZI9yS68)
 * Faction (hel, witches), Battlefield (admiral) short | [Resistance - FtD SS](https://www.youtube.com/watch?v=zF_JaLNB238)
@@ -82,8 +57,12 @@ Set 4: Inevitable Engagement
 * Relic (five empires), Battlefield (skirmish), short | [Deadly Mission - FtD TG](https://www.youtube.com/watch?v=a_oB9pJgU0Q)
 * Relic (five empires), Hazard (Awakened), short | [Andromeda - FtD LH](https://www.youtube.com/watch?v=nsqdwGT2p84)
 * Relic (five empires), Battlefield (skirmish), short | [Hack the Mainframe - FtD Main](https://www.youtube.com/watch?v=XFxyIdgh6oc)
+* Relic (kittenic), Battlefield (skirmish), short | [Megapestle Factory - experimental](https://www.youtube.com/watch?v=AXT-ZpP2lTI)
+* Relic (kittenic), Battlefield (juggernaut), short | [Robot of Reaction - experimental](https://www.youtube.com/watch?v=qYqXYbyON0Q)
+* Relic (kittenic boss), Battlefield (skirmish), short | [Banshee Biscuits - experimental](https://www.youtube.com/watch?v=B8diSUGiklM)
+* Relic (kittenic), Battlefield (skirmish), medium | [Wrong Step - experimental](https://www.youtube.com/watch?v=NuudxByC7V8)
 
-Set 5: The People and their Arms
+**SET 4 :: [A WORLD AT WAR]**
 * Faction (kebek), Battlefield (siege, sky), short | [Look to the Skies - FtD GT](https://www.youtube.com/watch?v=J_CeSUo8fnM)
 * Faction (witches,cats+kebek), Battlefield (siege, admiral), short | [Soldiers Fight On 2 - FtD GT](https://www.youtube.com/watch?v=GM7rUlNiG5Q)
 * Faction (kebek), Relic (Besaric), Battlefield (gloom), short | [Cloak and Dagger - HOI4](https://www.youtube.com/watch?v=4emR3i3zyPY)
@@ -102,8 +81,13 @@ Set 5: The People and their Arms
 * Faction (kebek - quality), medium | [My, Pierwsza Brygada - HOI4 pol](https://www.youtube.com/watch?v=WfCc6_7NmCc)
 * Faction (kebek - quality), medium | [Treceti Batalioane - HOI4 italy](https://www.youtube.com/watch?v=rx1ESsnkJow)
 * Faction (kebek - quality), short | [Drum Bun - HOI4 romania](https://www.youtube.com/watch?v=TCLNmVlk8A4)
+* Faction (kebek), Battlefield (gloom) short | [Scenes of Devastation - FtD SD](https://www.youtube.com/watch?v=2PwpM_nl-ag)
+* Faction (kebek), Ambient (gloom), medium | [Countryside Stories - HOI4 comintern radio](https://www.youtube.com/watch?v=6wC6Q0nBiDI)
+* Faction (kebek), Ambient (gloom), medium | [Siberia in my Heart - HOI4 comintern radio](https://www.youtube.com/watch?v=Ak24L6kwOmw)
+* Faction (kebek), Ambient (gloom), medium | [Dark is the Night - HOI4](https://www.youtube.com/watch?v=-DYLuir2gxo)
+* Faction (kebek), Ambient (gloom), short | [Lotta Di Vecchi Amici - HOI4 Blood Alone](https://www.youtube.com/watch?v=C3u7yrKyRxs)
 
-Set 5: Juggernaut Jibes
+**SET 5 :: [JUGGERNAUT JIBES]**
 * Relic (besaric), Battlefield (juggernaut), short | [Fahrenheit - FtD SD](https://www.youtube.com/watch?v=OQfQrnvdSZw)
 * Relic (besaric, kittenic), Hazard (awakened), short | [Grand Steel - FtD SD](https://www.youtube.com/watch?v=8vJwCjS7Mds)
 * Faction (hel), Relic (besaric), Battlefield (juggernaut) short | [New Breed - FtD SD](https://www.youtube.com/watch?v=EnOdDELb8Jk)
@@ -121,15 +105,21 @@ Set 5: Juggernaut Jibes
 * Relic (five empires), Hazard (presence), short | [Keel - FtD LH](https://www.youtube.com/watch?v=MQMMuLrYasI)
 * Relic (five empires), Battlefield (skirmish), short | [The Cards - FtD LH](https://www.youtube.com/watch?v=IAl8fncdfWY)
 * Relic (five empires), Battlefield (juggernaut), short | [Every Day Division - FtD LH](https://www.youtube.com/watch?v=nCEg5JWzh8w)
+* Relic (kittenic), Hazard (awakened), short | [Discrepancy Destroyer - experimental](https://www.youtube.com/watch?v=OJHABPMb7Uw)
+* Relic (kittenic - Quality), Hazard (awakened), short | [Misalignment - experimental](https://www.youtube.com/watch?v=qibx62koZr8)
+* Relic (kittenic boss), Battlefield (juggernaut), short | [Mechanicalchemy - experimental](https://www.youtube.com/watch?v=0p0IbHYMOxM)
 
-Set 8
-* Relic (kittenic), short | [Discrepancy Destroyer - experimental](https://www.youtube.com/watch?v=OJHABPMb7Uw)
-* Relic (kittenic - Quality), short | [Misalignment - experimental](https://www.youtube.com/watch?v=qibx62koZr8)
-* Relic (kittenic), short | [Megapestle Factory - experimental](https://www.youtube.com/watch?v=AXT-ZpP2lTI)
-* Relic (kittenic), short | [Robot of Reaction - experimental](https://www.youtube.com/watch?v=qYqXYbyON0Q)
-* Relic (kittenic), short | [Reactor Density - experimental](https://www.youtube.com/watch?v=m6Usk1eoQcM)
-* Relic (kittenic boss), short | [Banshee Biscuits - experimental](https://www.youtube.com/watch?v=B8diSUGiklM)
-* Relic (kittenic), short | [Got My Eyes on You - experimental](https://www.youtube.com/watch?v=DlRkSjJ-wvI)
-* Relic (kittenic), medium | [Wrong Step - experimental](https://www.youtube.com/watch?v=NuudxByC7V8)
-* Relic (kittenic boss), short | [Mechanicalchemy - experimental](https://www.youtube.com/watch?v=0p0IbHYMOxM)
-* Relic (kittenic), medium | [Echoes of the Moon - experimental](https://www.youtube.com/watch?v=R_sn9CwApbQ)
+**SET -1 :: [RUINED ASCENSION]**
+* Relic (kittenic), Hazard (awakened), short | [Reactor Density - experimental](https://www.youtube.com/watch?v=m6Usk1eoQcM)
+* Relic (kittenic), Hazard (approaching), short | [Got My Eyes on You - experimental](https://www.youtube.com/watch?v=DlRkSjJ-wvI)
+* Relic (kittenic apex), Hazard (awakened), medium | [Echoes of the Moon - experimental](https://www.youtube.com/watch?v=R_sn9CwApbQ)
+* Relic (kittenic, besaric), Ambient (gloom) short | [Ghosts - synth](https://www.youtube.com/watch?v=JA5rc4M-YrA)
+* Ruins, Ambient (rise), short | [Ghosts 2](https://www.youtube.com/watch?v=T6R8GCX_wSs)
+* Relic (kittenic), Ambient (intrigue), medium | [Ghosts 5 - synth](https://www.youtube.com/watch?v=srJYQESO34g)
+* Relic (kittenic), Hazard (presence), medium | [Ghosts 6 - synth](https://www.youtube.com/watch?v=y-1SsMn67m8)
+* Relic (kittenic, besaric), Hazard (slumbering), short | [Ghosts 9 - synth](https://www.youtube.com/watch?v=tbmj8e5HRkY)
+* Relic (kittenic), Hazard (approaching), short | [Ghosts III-25 - synth](https://www.youtube.com/watch?v=oTYb5XwJ7Ss)
+* Relic (kittenic), Ambient (gloom), short | [Meeting with Cigars - HOI4](https://www.youtube.com/watch?v=8UrDzOVdADs)
+* Relic (besaric), Ambient (gloom), medium | [Leaving the Harbour - HOI4 comintern radio](https://www.youtube.com/watch?v=0QpoReLyqHM)
+* Relic (besaric), Ambient (gloom) medium | [March from Red Square - HOI4 comintern radio](https://www.youtube.com/watch?v=9KJDfTzuAaU)
+* Relic (besaric), Ambient (gloom) short | [La Marcia Dei Soldati - HOI4 Blood Alone](https://www.youtube.com/watch?v=5YlsOJQZsj4)
