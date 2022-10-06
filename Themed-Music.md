@@ -1,6 +1,6 @@
-### Misc. Music
+### Calmer Music
 
-Set 1
+Set 1: Discovery
 * Relic (besaric, five empires), short | [Laboratory - FtD LH](https://www.youtube.com/watch?v=ZJrCbb4sF9M)
 * Relic (five empires), short | [To the Edge - FtD LH](https://www.youtube.com/watch?v=zkrddPWSZ4s) - slow it down!
 * Faction (kebek), short | [Scenes of Devastation - FtD SD](https://www.youtube.com/watch?v=2PwpM_nl-ag)
@@ -26,27 +26,40 @@ Set 2
 ---
 ### Combat Music
 
-Set 1
+Set 1: Pirates, Ninjas, Knights by Night
 * Faction (cats), 1hr | [For Catskatatia! - FtD DWG](https://www.youtube.com/watch?v=LqVXs4enyG4)
 * Faction (cats), Battlefield (ship), short | [May the best cat win. - FtD DWG](https://www.youtube.com/watch?v=21qJd_GC9EQ)
 * Faction (cats), Battlefield (ship), short | [The Admiral - FtD DWG](https://www.youtube.com/watch?v=NDwIQU3wiyk)
 * Faction (cats), Battlefield (skirmish), short | [Dance of Gonnes - FtD DWG](https://www.youtube.com/watch?v=kCj8WFRIAMM)
 * Faction (cats), Battlefield (siege), short | [Heading To Sea - FtD DWG](https://www.youtube.com/watch?v=rczXShuFHFw)
+* Faction (cats), Battlefield (sea, kraken), short | [Mutiny on the Sea - FtD DWG](https://www.youtube.com/watch?v=MuOchbl1FSI)
 * Faction (witches), Battlefield (siege), 1hr | [Forward. - piratecollection](https://www.youtube.com/watch?v=fwW6DGYEw88)
 * Faction (cats), Battlefield (aahhhhgeneral), short | [Battle of Wuhan - HOI4](https://www.youtube.com/watch?v=44RoK_4qAcQ)
 * Faction (cats), Battlefield (aahhhhgeneral), short | [War of Resistance - HOI4](https://www.youtube.com/watch?v=wuCyssGHCvg)
-
-Set 2
-* Faction (noerr), Battlefield (siege - FtD DWG), short | [Duty of the Dead](https://www.youtube.com/watch?v=2rRqLko7jDY)
+* Faction (cats), short | [Seven Seas - FtD DWG](https://www.youtube.com/watch?v=P8n4JDhX3d0)
 * Faction (noerr), Battlefield (skirmish - FtD DWG), short | [Barataria](https://www.youtube.com/watch?v=bLX_evOngLQ)
-
-Set 3
 * Faction (hel), short | [Meeting. - FtD OW](https://www.youtube.com/watch?v=JlfZ4PXfBOY)
 * Faction (hel), short | [A Fair Fight - FtD OW](https://www.youtube.com/watch?v=vYgWekXs0tU)
 * Faction (hel), Battle (ambush), short | [So We Meet - FtD OW](https://www.youtube.com/watch?v=I8SMNrIec2c)
 * Faction (hel), Battle (skirmish), short | [Test of Spears - FtD OW](https://www.youtube.com/watch?v=OqURxLG311Y)
+* Faction (witches, Hel), Battlefield (standoff), short | [End of the War - HOI4](https://www.youtube.com/watch?v=AYHy9ZjNkBA)
+* Faction (witches), Battlefield (preparation), short | [The Final Frontier - HOI4](https://www.youtube.com/watch?v=xEc7qZyEhbQ)
 
-Set 4
+Set 2: Elder Things that Beat the Drums
+* Faction (cultists, noerr), short | [Abraxas - FtD WF](https://www.youtube.com/watch?v=D8BIgPjqrk4)
+* Relic (besaric), short | [Black Hole Ceremony - FtD WF](https://www.youtube.com/watch?v=xzBW88g9crc)
+* Faction (hel), short | [Rolling Fog - FtD WF](https://www.youtube.com/watch?v=P5VUmfN-Vl0)
+* Faction (noerr), Battlefield (skirmish), short | [Sacrifice for Triglav - FtD WF](https://www.youtube.com/watch?v=NFhBYdj0Q4E)
+* Faction (noerr), Battlefield (skirmish), short | [Skull Tomalhawk - FtD WF](https://www.youtube.com/watch?v=YH6aigv00Sk)
+* Faction (noerr, hel), Battlefield (skirmish), short | [Ethiopian Highlands - HOI4 Blood Alone](https://www.youtube.com/watch?v=adEKAeMWVs8)
+* Faction (noerr, hel), Battlefield (skirmish), short | [Safer Grounds - HOI4 Blood Alone](https://www.youtube.com/watch?v=qI5IvqCN-M4)
+* Faction (noerr, hel), Battlefield (skirmish), short | [Threat from Red Sea - HOI4 Blood Alone](https://www.youtube.com/watch?v=7_YsZtaUPrY)
+* Faction (noerr, cats), Battlefield (standoff), short | [Wildlife Surroundings - HOI4 Blood Alone](https://www.youtube.com/watch?v=5XYr2wfm-DM)
+* Faction (witches - Perfect!!!), short | [Tribal Warfare - FtD GT](https://www.youtube.com/watch?v=_nQ0cYL2GVA)
+* Dreadnought (kraken, ironclad) short | [Wreckage - FtD OW](https://www.youtube.com/watch?v=p_hT1jOENbs)
+* Relic (besaric), 37min | [Children of the Omnissiah - Mechanicus](https://www.youtube.com/watch?v=C2Yx90pytqs)
+
+Set 3: Acme Arcana, Alchemical Americium
 * Relic (besaric), short | [Core Drive - FtD LH](https://www.youtube.com/watch?v=g5mDgnuSlMg)
 * Relic (besaric), short | [Rocket Pods??? - FtD LH](https://www.youtube.com/watch?v=a_oB9pJgU0Q)
 * Relic (besaric), short | [RunRunRunRun - FtD LH](https://www.youtube.com/watch?v=GlRxpWOagy0)
@@ -57,19 +70,10 @@ Set 4
 * Relic (five empires), short | [Process Penultimate - FtD LH](https://www.youtube.com/watch?v=QTDlvTmgWOg)
 * Faction (witches), Relic (five empires), short | [Systems Online - FtD LH](https://www.youtube.com/watch?v=MQMMuLrYasI)
 * Faction (witches), Relic (five empires), short | [Retro Protocol - FtD LH](https://www.youtube.com/watch?v=IAl8fncdfWY)
+* Faction (witches), short | [Hack the Mainframe - FtD Main](https://www.youtube.com/watch?v=XFxyIdgh6oc)
+* Relic (five empires), short | [Every Day Division - FtD LH](https://www.youtube.com/watch?v=nCEg5JWzh8w)
 
-Set 5
-* Faction (cultists, noerr), short | [Abraxas - FtD WF](https://www.youtube.com/watch?v=D8BIgPjqrk4)
-* Relic (besaric), short | [Black Hole Ceremony - FtD WF](https://www.youtube.com/watch?v=xzBW88g9crc)
-* Faction (hel), short | [Rolling Fog - FtD WF](https://www.youtube.com/watch?v=P5VUmfN-Vl0)
-* Faction (noerr), Battlefield (skirmish), short | [Sacrifice for Triglav - FtD WF](https://www.youtube.com/watch?v=NFhBYdj0Q4E)
-* Faction (noerr), Battlefield (skirmish), short | [Skull Tomalhawk - FtD WF](https://www.youtube.com/watch?v=YH6aigv00Sk)
-* Faction (noerr, hel), Battlefield (skirmish), short | [Ethiopian Highlands - HOI4 Blood Alone](https://www.youtube.com/watch?v=adEKAeMWVs8)
-* Faction (noerr, hel), Battlefield (skirmish), short | [Safer Grounds - HOI4 Blood Alone](https://www.youtube.com/watch?v=qI5IvqCN-M4)
-* Faction (noerr, hel), Battlefield (skirmish), short | [Threat from Red Sea - HOI4 Blood Alone](https://www.youtube.com/watch?v=7_YsZtaUPrY)
-* Faction (noerr, cats), Battlefield (standoff), short | [Wildlife Surroundings - HOI4 Blood Alone](https://www.youtube.com/watch?v=5XYr2wfm-DM)
-
-Set 6
+Set 4: Ace Engagement
 * Faction (witches, cats), short | [Dark Techniques - FtD SS](https://www.youtube.com/watch?v=IKIv0WiSEAo)
 * Faction (witches, cats), short | [Iron Wave - FtD SS](https://www.youtube.com/watch?v=SwbjZI9yS68)
 * Faction (witches), short | [Resistance - FtD SS](https://www.youtube.com/watch?v=zF_JaLNB238)
@@ -80,9 +84,9 @@ Set 6
 * Faction (kebek, witches), Battlefield (siege), short | [Soldiers Fight On 2 - FtD GT](https://www.youtube.com/watch?v=GM7rUlNiG5Q)
 * Faction (kebek), Battlefield (sky, sea), short | [The Pain And Struggle - FtD GT](https://www.youtube.com/watch?v=1MH5WoTuNrQ)
 * Faction (kebek), Battlefield (siege, sky), short | [Look to the Skies - FtD GT](https://www.youtube.com/watch?v=J_CeSUo8fnM)
-* Faction (witches - Perfect!!!), short | [Tribal Warfare - FtD GT](https://www.youtube.com/watch?v=_nQ0cYL2GVA)
-* Faction (witches), short | [Battlescream - FtD Main](https://www.youtube.com/watch?v=6lu0aEzvXkg)
-* Faction (witches), short | [Hack the Mainframe - FtD Main](https://www.youtube.com/watch?v=XFxyIdgh6oc)
+* Faction (noerr, kebek), Battlefield (siege), short | [Heavy Responsibility - FtD DWG](https://www.youtube.com/watch?v=2rRqLko7jDY)
+
+Set 5: The People and their Arms
 * Faction (witches, kebek), short | [Imperterrita - HOI4](https://www.youtube.com/watch?v=Z246s7QlptU)
 * Faction (kebek), Relic (Besaric), Battlefield (gloom), short | [Cloak and Dagger - HOI4](https://www.youtube.com/watch?v=4emR3i3zyPY)
 * Faction (kebek), Battlefield (glory, siege), short | [Liberty, Equality, Fraternity - HOI4](https://www.youtube.com/watch?v=eUZvLlmH72s)
@@ -103,7 +107,8 @@ Set 6
 * Faction (kebek - quality), short | [Drum Bun - HOI4 romania](https://www.youtube.com/watch?v=TCLNmVlk8A4)
 
 
-Set 7
+Set 5: Juggernaut Jibes
+* Faction (witches), short | [Battlescream - FtD Main](https://www.youtube.com/watch?v=6lu0aEzvXkg)
 * Faction (hel), Battlefield (engaged), short | [Dark Spirals - FtD SD](https://www.youtube.com/watch?v=gP-ZssvCR_k)
 * Relic (besaric), short | [Fahrenheit - FtD SD](https://www.youtube.com/watch?v=OQfQrnvdSZw)
 * Relic (besaric, kittenic), short | [Grand Steel - FtD SD](https://www.youtube.com/watch?v=8vJwCjS7Mds)
@@ -131,30 +136,3 @@ Set 8
 * Relic (kittenic), medium | [Wrong Step - experimental](https://www.youtube.com/watch?v=NuudxByC7V8)
 * Relic (kittenic boss), short | [Mechanicalchemy - experimental](https://www.youtube.com/watch?v=0p0IbHYMOxM)
 * Relic (kittenic), medium | [Echoes of the Moon - experimental](https://www.youtube.com/watch?v=R_sn9CwApbQ)
-
-Set 9
-* Relic (kittenic), short | [Deep Story - FTD Alpha](https://www.youtube.com/watch?v=B0HA-D67rgI)
-* Relic (kittenic), short | [Donnie Drost Water - FTD Alpha](https://www.youtube.com/watch?v=wdMH6XWgAr4)
-* Relic (kittenic), short | [Clouds - FTD Alpha](https://www.youtube.com/watch?v=DZanT4DfCUU)
-
-Set 10
-* Faction (witches, Hel), Battlefield (standoff), short | [End of the War - HOI4](https://www.youtube.com/watch?v=AYHy9ZjNkBA)
-* Faction (witches), Battlefield (preparation), short | [The Final Frontier - HOI4](https://www.youtube.com/watch?v=xEc7qZyEhbQ)
-
----
-### Encounter Music
-
-Set 1
-* Faction (cats), short | [A chance meeting!](https://www.youtube.com/watch?v=P8n4JDhX3d0)
-* Faction (cats), Dreadnought (kraken), short | [We Can Do This](https://www.youtube.com/watch?v=MuOchbl1FSI)
-* Relic (besaric), 37min | [Emperor's Legacy](https://www.youtube.com/watch?v=C2Yx90pytqs)
-* Dreadnought (kraken, ironclad) short | [Wreckage](https://www.youtube.com/watch?v=p_hT1jOENbs)
-* Faction (witches), short | [Ancient Power](https://www.youtube.com/watch?v=nCEg5JWzh8w)
-
-Set 2
-* Relic (kittenic), short | [Crystal is Still](https://www.youtube.com/watch?v=Ioy-casBOfU)
-* Relic (kittenic), short | [Leaf is Move](https://www.youtube.com/watch?v=ykZCR8BB9pM)
-* Relic (kittenic), short | [Cog is Push](https://www.youtube.com/watch?v=My3iBkbQLYE)
-* Relic (kittenic), short | [Box Has Key](https://www.youtube.com/watch?v=YfVANkuaHkM)
-* Relic (kittenic), short | [Mountain](https://www.youtube.com/watch?v=VMGdiRPV6MU)
-* Relic (kittenic), short | [Lava is Hot](https://www.youtube.com/watch?v=wy19uUKHPao)
