@@ -1,18 +1,18 @@
-# Polities of Haashug
+# Major Factions
 
-The Haashug Peninsula's difficult terrain and proximity to the Flailing Ocean has long isolated it from the rest of the known world, with few safe roads and fewer safe naval routes. Many continental empires have attempted to gain a foothold in the region, to no avail; even discounting Hashuug's native civilizations, the constant attrition of krakens and Haashug's uniquely hostile environment are difficult barriers to overcome. Both the Noerr Court and the Kebekian Commonwealth were once domains of the Haggarkan and Baalandish empires, respectively; the former seceded, the latter was left to fend for itself. 
+Since antiquity, the politics of the Haashug Peninsula were insulated from the attentions of foreign powers; even discounting Hashuug's formidable armies, its hostile terrain and frequent kraken activity has spelt an end to many an expedition. There are exceptions - the Noerr Court and the Kebekian Commonwealth were once domains of the Haggarkan and Baalandish empires, respectively - but these were as remarkable as they were short-lived, in the end. So it is that the Haashugite dynasties may trace their lineage five thousand years without error, and carry with them five thousand years of remembered enmity; one thing alone unites the peoples of Haashug, and it is spite.
 
-There are **five** major powers on the Haashug Peninsula, around which all others revolve. While neither large nor populous by the standards of the East, each has come to wield considerable influence - the Dorisere Strait controls the flow of many strategic resources, and one does not last long on the Boiling Coast without a powerful navy.
+Though the holds of Haashug are fierce as they are numerous, some among them have risen to the very top: **five** major factions vie for control over the Haashug Peninsula, their . While by no means large when compared to the empires of the Continent, they have long held considerable sway over the rest of the known world - many strategic trade routes pass through the Dorisere Strait, and one does cannot thrive on the Boiling Coast without aid of a powerful navy.
 
 The witches of **Gran Goodland** roost in the northwest, secure in their dominion of the skies.
 
-The **Noerr Court** stretches to the northeast, united in fear of its southern neighbours.
+The **Noerr Court** stretches to the northeast, made untouchable by right of its endless schemes.
 
-The **Kebekian Commonwealth** lies to the west, dogged in its pursuit of a secure future.
+The **Kebekian Commonwealth** stands in the west, relentless in scattering its revolutionary ideals.
 
-The **Kingdom of Hel'lnoh** reigns in the centre, uncompromising in its quest for order.
+The **Kingdom of Hel'lnoh** reigns in the centre, peerlessly forged in a cauldron of its own making.
 
-The **Catskatat Confederation** sits in the south, certain in its designs for hegemony.
+The **Catskatat Confederation** watches in the south, masters of the sea and all silver upon it.
 
 ***
 
