@@ -6,13 +6,13 @@ Though the holds of Haashug are fierce as they are numerous, some among them hav
 
 The witches of **Gran Goodland** roost in the northwest, secure in their dominion of the skies.
 
-The **Noerr Court** stretches to the northeast, made untouchable by right of its endless schemes.
+The **Noerr Court** stretches to the northeast, untouchable by right of its endless schemes.
 
-The **Kebekian Commonwealth** stands in the west, relentless in scattering its revolutionary ideals.
+The **Kebekian Commonwealth** stands in the west, relentless in its revolutionary ideals.
 
-The **Kingdom of Hel'lnoh** reigns in the centre, peerlessly forged in a cauldron of its own making.
+The **Kingdom of Hel'lnoh** reigns over the centre, peerlessly forged in a cauldron of its own making.
 
-The **Catskatat Confederation** watches in the south, masters of the sea and all silver upon it.
+The **Catskatat Confederation** sprawls across the south, chaotic as the waters that carry their fleets.
 
 ***
 
