@@ -1,6 +1,6 @@
 # Playable Races
 An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. This list is non-exhaustive, and players may ask to use other races if it does not conflict with the setting.
-- **Dwarves** are awesome. Also, beard-gals. Every dwarf deserves a beard.
+- **Dwarves** are awesome.
 - **Nesharak**, most eligible beings for supreme leader.
 - **Kobolds** are very helpful. The most helpful. Good lizard-puppers.
 - **Cats** will do what cats will do.
