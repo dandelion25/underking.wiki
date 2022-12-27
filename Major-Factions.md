@@ -4,19 +4,19 @@ Since antiquity, the politics of the Haashug Peninsula were insulated from the a
 
 Though the holds of Haashug are fierce as they are numerous, some among them have risen to the very top: **five** major factions vie for control over the Haashug Peninsula, their . While by no means large when compared to the empires of the Continent, they have long held considerable sway over the rest of the known world - many strategic trade routes pass through the Dorisere Strait, and one does cannot thrive on the Boiling Coast without aid of a powerful navy.
 
-The witches of **Gran Goodland** roost in the northwest, secure in their dominion of the skies.
+The witches of **Gran Gudlanh** roost in the northwest, secure in their dominion of the skies.
 
 The **Noerr Court** stretches to the northeast, untouchable by right of its endless schemes.
 
 The **Kebekian Commonwealth** stands in the west, relentless in its revolutionary ideals.
 
-The **Kingdom of Hel'lnoh** reigns over the centre, peerlessly forged in a cauldron of its own making.
+The **Hel'lnoh** reigns over the centre, peerlessly forged in a cauldron of its own making.
 
 The **Catskatat Confederation** sprawls across the south, chaotic as the waters that carry their fleets.
 
 ***
 
-## Gran Goodland
+## Gran Gudlanh
 
 ### Territories
 
@@ -101,8 +101,32 @@ In the year 37, the Underqueen assembled her court to organize her acquisitions.
 ### Economy
 
 ### History
+In the year 706, the dragon empire of Ranse staged an opportunistic invasion of eastern Haashug. Occupied by the war with the Hurans, neither the Noerr Court nor Hel'lnoh could muster the ships to intercept the draconic wave at sea - and with the treasury drained of funds, many of the garrisons protecting Ennazer and Nemm were poorly maintained and lacking in supplies. Ennazer was overrun in less than a month, and the dragons quickly carved a path through northern Nemm; before long they had carved a path from the Inner Sea to the Boiling Coast, providing them the toll-free land route they had coveted for centuries.
+
+With the dragons having breached land, and the fleets still tied up in Huran waters, the Noerr Court and Hel'lnoh grudgingly signed a peace with the Ransites, who likewise were uninterested in prolonging their conflict with a powerful Haashugite empire; having suitably humiliated the natives, the dragons quickly set about securing their ill-gotten gains with shiploads of kobold settlers and architects - the castles of the dragon empires were famed for their seemingly impervious construction, and it was correctly deduced that even the forces of Hel would hesitate in retaking lands so secured.
+
+Thus was established the colony of Kebek.
+
+Not all was well in the empire of Ranse, however; for all the devotion the kobolds had for their leaders, the conspicuous hoarding of wealth and callous disregard for the lives of kobold soldiers had engendered a deep resentment amongst the dragons' loyal servants. Furthermore, the dragons of Ranse were lax and incompetent with their governance - with the lack of order, many kobold tribes were forced to create their own hierarchies, decentralized and hidden from the prying eyes of their dragon masters. Still, on the mainland, resistance was futile - and the kobolds knew that if Ranse was to fall, they would become subjects of those who viewed them with little more than disgust.
+
+When the kobolds arrived in Haashug, they found in the cities of Nemm a remarkable, deep-seated indifference. Here was a land where dwarves mingled with fae, where cats ran market stalls and byssites discussed politics. It was, in defiance of all expectations, a place that would accept them - not even their status as invaders perturbed the people of Nemm, who complained only that their presence was raising the price of bread.
+
+As the occupying dragons slowly filtered their way back to the homeland, the kobolds realised that there was nothing stopping them from seceding.
+
+On the first day of the year 740, the Kebekian tribal assemblies voted in favor of independence; on the seventh day, nineteen dragons lay dead at the hands of the kobold colonial militia. On the thirtieth, the **Kebekian Commonwealth** was officially established, and the kobolds celebrated their independence. After four hundred years, they were finally free.
+
+Unfortunately for them, the Huran war was over - and now that the dragons no longer had control of Kebek, Noerros and Hel'lnoh were eager to retake their holdings.
+
+Accustomed to fighting under the shadow of draconic cataphracts, the kobold militias were caught completely off guard by the impact of unsuppressed artillery and mage battalions. City after city was lost to the reclamation forces; hundreds of thousands of kobold refugees fled westwards with their tribes, watching as their homes and castles were reduced to ash and rubble. Battered by storms and food shortages, they limped their way past the Na'genaad mountains - and suddenly, as if granted a miracle, they were free.
+
+The armies of Hel and Noerros dared not continue, for kraken season was soon to be upon them.
+
+[describe kobolds getting wailed on by sea monsters]
 
 ### Assets
+
+### Military
+The Commonwealth is famed for its legions of gunners, capable of delivering pinpoint shots through thick fog and smoke; though the Hurans were first to develop the handgun, the Kebekian militias perfected the use of accurate volley fire, having already been accustomed to the slow fire rate of the crossbows used by its disciplined kobold formations. Few are capable of standing up to the power of the kobold gun line - fewer are capable of reproducing it.
 
 ### Notables 
 
@@ -154,9 +178,9 @@ Unfortunately for the cats, who still lacked the discipline and tactical acumen 
 
 In the year 704, a coalition was formed between Hel'lnoh and the western duchies of the Noerr Court; between them, a grand fleet of four thousand ships was launched towards the cats - Gran Goodland, not wishing to risk a war on two fronts, refused Huran calls for aid. Towns and fields burned as the cities of Hura scrambled to put up a resistance, their loose and disorganised flotillas disassembled piecemeal by the seasoned admirals of the mainland; just two months into the expedition, the founding city of Kittaun was reduced to rubble. Unrest and calls for reform began to boil over, and an emergency gathering was called amongst the leaders of Hura.
 
-Despite the desperate situation, the meeting quickly turned to an impasse; no city would willingly leave itself unprotected, and the formation of a unified navy was continuously delayed. Weeks passed with no solution, and the increasingly furious pirate captain Greenepaulle - Corsair-Admiral of his destroyed home city, Myaas'qh - finally took matters into his own hands. Rallying the docked vessels and abandoning the squabbling diplomats, Greenepaulle established a base at the fortified cove of Catskatat; from which he led a series of daring raids, striking at the heart of the now-overextended coalition fleet. Greenpaulle's relentless stealth attacks planted fear into the hearts of its admirals; skilled as they were, they were not used to fighting in the rough seas and heavy fog of the Flailing Ocean, and thousands of ships were destroyed - lured, then dashed across Hura's deadly reefs with the changing of the winds.
+Despite the desperate situation, the meeting quickly turned to an impasse; no city would willingly leave itself unprotected, and the formation of a unified navy was continuously delayed. Weeks passed with no solution, and the increasingly furious pirate captain Greenepaulle - Corsair-Admiral of his destroyed home city, Myaas'qh - finally took matters into his own hands. Rallying the docked vessels and abandoning the squabbling diplomats, Greenepaulle established a base at the fortified cove of Catskatat from which he led a series of daring raids, striking at the heart of the now-overextended coalition fleet. Greenpaulle's relentless stealth attacks planted fear into the hearts of its admirals; experienced as they were, having maintained naval dominance for centuries in the Inner Sea, they were not used to fighting in the rough seas and heavy fog of the Flailing Ocean, and thousands of ships were destroyed - lured, trapped, and dashed across Hura's hidden reefs with the changing of the winds.
 
-In the end, Corsair-Admiral Greenepaulle emerged victorious; the old councils had lost all legitimacy, and he had emerged a saviour of all cats. Many wished to see him crowned as a king, but he - tired and haunted by the horrors of the invasion - eventually declined the position, intending to retire to the isle of Kitt with his beau; despite this, his role in the formation of the new government was crucial. Inspired by both the self-sufficiency of the Baalandish colonies and the ancient texts of cat kingdoms past, he supervised the creation of the modern, five-limbed government - "two legs to lead the cat, two legs to leap the cat, and a tail to help it land on its feet," as he often described the system.
+In the end, Corsair-Admiral Greenepaulle emerged victorious. The old councils had lost all legitimacy, and he had emerged a saviour of all cats. Many wished to see him crowned as a king, but he - tired and haunted by the horrors of the invasion - eventually declined the position, intending to retire to the isle of Kitt with his beau; despite this, his role in the formation of the new government was crucial. Inspired by the self-governance of the Kebekian colonies and ancient texts of cat kingdoms past, he supervised the creation of the modern, five-limbed government - "two legs to lead the cat, two legs to leap the cat, and a tail to help it land on its feet," as he often described the system.
 
 Such was created the framework of the Catskatat Confederation, named in honour of his actions.
 
