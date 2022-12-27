@@ -1,8 +1,8 @@
 # Playable Races
 An list of the races of Haashug, with some recast in context of the world's culture, history, and magic. This list is non-exhaustive, and players may ask to use other races if it does not conflict with the setting.
 - **Dwarves** are awesome.
-- **Nesharak**, most eligible beings for supreme leader.
-- **Kobolds** are very helpful. The most helpful. Good lizard-puppers.
+- **Necheraj**, most eligible beings for supreme leader.
+- **Kobolds** are skilled and loyal followers. They are most often affiliated with Kebek.
 - **Cats** will do what cats will do.
 - **Fae** will eat your child. Then you. Beware anyone offering you lollipops with minimal down payment.
 - **Humans**, actually as tough as you would assume a 'why are they everywhere' species would be.
@@ -12,7 +12,7 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 ### Dwarves
 
-***With their long histories and equally long beards, the dwarves have served as builders and administrators of empires since antiquity. Diligent, stubborn, and hardworking in their millennial ambitions, many regard other peoples with disdain; what could they offer, when the dwarven empires alone have stood as beacons of civilization for ten thousand continuous years? Dwarves, however, are nothing if not entrepeneurial - gold is gold, and they are all too happy to show off their finely crafts to the four corners of the world.***
+***With their long histories and equally long beards, dwarven expertise in craft and administration has been coveted since antiquity. Diligent, stubborn, and hardworking in their century-spanning ambitions, many regard other peoples with disdain; what could they offer, when dwarven traditions alone have stood for ten thousand continuous years? Dwarves are, however, are nothing if not entrepreneurial - gold is gold, and they are all too happy to offer their services to the four corners of the world.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 1, and your Intelligence score increases by 2.
@@ -20,38 +20,37 @@ An list of the races of Haashug, with some recast in context of the world's cult
 * **Alignment.** Dwarves tend towards lawful behaviour, but exceptions are plentiful in the Haashugite population.
 * **Size.** Dwarves stand between 4 and 5 feet tall and average about 150 pounds in weight. Your size is Medium.
 * **Tool Proficiency.** You gain proficiency with an artisan's tool of your choice.
-* **Dwarven Exceptionalism.** When performing an action with a non-combat tool you are proficient in, you channel the hairiness of your beard to apply advantage to all rolls - attack rolls, damage rolls, skill checks, and skill saves alike. Things created using this trait can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality. Once you use this trait, you can't use it again until you finish a short or long rest.
+* **Dwarven Exceptionalism.** Once per day, When performing an action with a non-combat skill and/or tool you are proficient in, you channel the wisdom of some ancient precept to apply advantage to a single roll of any type. Objects or services affected by this ability can be sold at twice the market rate to non-dwarves, and will otherwise be considered superior in quality.
 * **Languages.** You can read, speak, and write Tradetongue and Darrah.
 
 ---
 
-### Nesherak
+### Necheraj
 
-***A warlike people native to Haashug, the Nesherak place great emphasis on the virtues of strength and ambition. More than any other people, they thrive on conflict; those who never stop fighting will continue growing throughout their lives, unafflicted by age or sickness.***
+***A warlike people native to to the perilous lands of the Boiling Coast, the Necheraj place great emphasis on the virtues of personal ambition. Whether through ritual or the blessing of some ancient god, pursuit of self-improvement will prolong their lives and toughen their bodies - those who never stop improving will continue growing throughout their lives, untouched by age or sickness.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Strength score increases by 2, and your Charisma score increases by 1.
-* **Age.** Nesherak mature around the age of twenty; most die at sixty years of age, but there are those who live thousands of years by sheer force of will.
-* **Alignment.** Nesherak are typically either Neutral or Evil in alignment.
-* **Size.** Lesser Nesherak stand between 5 and 7 feet tall and weigh between 200 and 300 pounds. Your size is Medium.
-* **Ironskin.** You have resistance to fire damage.
-* **Imposing.** For every five levels you gain, add one foot to your height and double your lifespan.
+* **Age.** Necheraj mature around the age of twenty; those without ambition will find themselves infirm and sickly at sixty years of age.
+* **Alignment.** Necheraj are typically either Neutral or Evil in alignment.
+* **Size.** At level 0, Necheraj stand between 5 and 7 feet tall and weigh between 200 and 300 pounds. Your size is Medium.
+* **Blood of the Stone.** Every four levels (4, 8, 12, 16, 20), add one foot to your height, double your lifespan, and gain 1 natural armor. Every six levels (6, 12, 18), gain resistance to a single damage type of your choice.
 * **Languages.** You can read, speak, and write Tradetongue and Choroic.
 
 ---
 
 ### Kobolds
 
-***Lone kobolds often find themselves at the bottom of the food chain, maligned for their weakness and cowardice by cats and those of greater stature - but kobolds are both clever and devoted to their tribe. Together, their capacity for coordination more than makes up for their limitations.***
+***Lone kobolds often find themselves at the bottom of the food chain, maligned for their weakness and cowardice by cats and those of greater stature - but kobolds are clever and devoted to those they consider part of their tribe. In groups, their capacity for teamwork more than makes up for their limitations.***
 
 || T R A I T S
-- **Ability Score Increase.** Your Dexterity score increases by 1, and your Charisma score increases by 1.
-- **Age.** Kobolds reach adulthood at age 6 and can live up to 120 years but rarely do so.
+- **Ability Score Increase.** Your Dexterity score increases by 1.
+- **Age.** Kobolds reach adulthood at age 6 and can live up to 120 years of age.
 - **Size.** Kobolds are between 2 and 3 feet tall and weigh between 25 and 35 pounds. Your size is Small.
 - **Speed.** Your base walking speed is 30 feet.
 - **Darkvision.** You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
-- **H A L P.** As an action on your turn, you can wail pathetically to distract nearby foes. Until the end of your next turn, your allies gain advantage on attack rolls against enemies within 10 feet of you that can see you. Once you use this trait, you can't use it again until you finish a short or long rest.
-- **Pack Tactics.** You have advantage on an attack roll against a creature if at least one of your allies is within 5 feet of the creature and the ally isn't incapacitated.
+- **Instant Regret.** As an action on your turn, you can wail and beg pathetically to distract nearby foes. Until the end of your next turn, your allies gain advantage on attack rolls against enemies within 10 feet of you that can see or hear you. Once you use this ability, you can't use it again until you finish a short or long rest.
+- **Follow the Leader.** When performing an action, you gain a +3 bonus to attack and skill rolls for every ally within 10 feet who performed the same action right before you.
 - **Languages.** You can speak, read, and write Tradetongue and Choroic.
 
 ---
@@ -62,14 +61,14 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 || T R A I T S
 * **Ability Score Increase.** Your Dexterity score increases by 2.
-* **Age.** Most cats live to be about twenty years old; however, some cat lineages have greatly extended their natural lifespans through various alchemical means. Cats are considered mature at the age of four.
+* **Age.** Naturally, cats live to be about twenty years old; however, many cats have greatly extended their natural lifespans through alchemical means. Cats are considered mature at the age of four.
 * **Alignment.** Cats seldom lean heavily towards good or evil, and are typically chaotic in temperament.
 * **Size.** Your size is Small. Cats are typically one to two feet in length, and weigh about 10 pounds.
 * **Speed.** Your base walking speed is 30ft.
 * **Darkvision.** You have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
 * **Knife Hands.** Because of your claws, you have a climbing speed of 30 feet. In addition, your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal slashing damage equal to 1d4 + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike.
 * **Natural Stalker.** You have proficiency in the Perception and Stealth skills.
-* **Witchbane.** As a cat, you cannot cast magic; however, you gain immunity to illusions, charms, and enchantments, and you are resistant to psychic damage.
+* **Witchblood.** As a cat, you cannot cast non-ritual magic; however, you gain immunity to illusions, charms, and enchantments, and you are resistant to psychic damage.
 * **Languages.** You can read, speak, and write Tradetongue and Nracetic.
 
 ---
@@ -80,12 +79,12 @@ An list of the races of Haashug, with some recast in context of the world's cult
 
 || T R A I T S
 * **Ability Score Increase.** Your Charisma score increases by 2.
-* **Age.** Fae can live indefinitely - but their bodies last but twenty-one years, at which point they will shrivel and die as if from old age. A faerie must therefore steal the skin of another (non-cat) sapient creature, restoring their physical youth. Some, especially young fae, may choose not to partake in the hunt, preferring to live out their lives as mortal creatures.
+* **Age.** Fae can survive indefinitely - but their bodies last only twenty-one years, at the end of which they will shrivel and die as if from old age. A faerie must therefore steal the body of another (non-cat) sapient creature, restoring their physical youth. Some may choose not to partake in the hunt, preferring to live out their lives as mortal creatures.
 * **Alignment.** Fae tend to be lawful creatures, and are seldom neutral in outlook.
 * **Size.** Your size is Medium. Fae range from four to twelve feet in height, and vary wildly in weight depending on their form.
 * **Speed.** Your base walking speed is 30ft.
 * **Mancatcher.** Once every short rest, you can pick a creature as your quarry; you can travel at twice your normal speed when moving directly towards it. Incapacitating your quarry will not only restore use of this ability, but allow you to steal its voice, granting you advantage on skill checks where appropriate. You may only hold one stolen voice at a time.
-* **Faebane.** You have disadvantage on attack rolls and ability checks while in contact with cold iron or large bodies of flowing water.
+* **Faebane.** You have disadvantage on attack rolls and ability checks when in contact with cold iron or large bodies of flowing water.
 * **Languages.** You can read, speak, and write Tradetongue and Darrah.
 
 ***
@@ -98,11 +97,11 @@ At the far edge of the known world, the Haashug Peninsula has served as the port
 
 ### Humans
 
-***Humans have always been well-travelled; even before the time of the Five Empires, there were few kingdoms that did not know of them. Hardy, sociable, and adaptable to a variety of climes, they have long travelled great distances in search of a better life - but it was the fall of An Besar that scattered them so thoroughly, that there is no place in the world where they are not and none where they belong. Despite everything, they persevere.***
+***Humans were always a well-travelled people; even in antiquity, you could not find a kingdom that did not know of them. Hardy, sociable, and adaptable to a variety of climes, they have long travelled great distances in search of a better life - but it was the fall of An Besar that scattered them so thoroughly, that there is no place in the world where they are not and none where they belong. Despite everything, they persevere.***
 
 || T R A I T S
 * **Ability Score Increase.** Your Constitution score increases by 2, and your Charisma score increases by 1.
-* **Age.** Humans mature around the age of sixteen, and live naturally to the age of a century.
+* **Age.** Humans mature around the age of sixteen, and live naturally to the age of one hundred.
 * **Alignment.** The beliefs of humans are varied as the lands they travel, scattered as they are.
 * **Size.** Your size is Medium. Humans are typically about five to six feet in height, and weigh around 150 pounds.
 * **Speed.** Your base walking speed is 30ft.
