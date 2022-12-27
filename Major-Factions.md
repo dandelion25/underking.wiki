@@ -56,14 +56,33 @@ The **Catskatat Confederation** sprawls across the south, chaotic as the waters 
 ## Hel'lnoh
 
 ### Territories
+The Hel Caldera sits at the heart of the **Haashug Peninsula**, nestled between the Na'geyr and Ennasseram mountain ranges. Hot, dry, and at times swallowed by a thick, vaguely sulfurous miasma, it is nevertheless a rich land - bestowed with copper, gold, lead, alchemical salts, and fertile soils, it has been a coveted possession of empires since time immemorial. With scarce rain and briny groundwater, the people of Hel have long relied on irrigation to water their crops - vast canals transport this water and connect the kingdom to the known world's riverine and maritime trade networks.
 
 ### Society
 
 ### Politics
+The state of Hel'lnoh is subject to the iron will of its despot, holder of the title of Underking or Underqueen; all of Hel'lnoh exists for their use, and it is their duty to lead Hel'lnoh to victory. Managing the state's everyday affairs are the various Imperial Comissaries, established and overseen by the Underking and those loyal to them; ranging from the Censorate to the Granariate, their leaders are chosen directly by the Underking, but otherwise given free reign over their duties.
+
+The nobles of Hel'lnoh - holders of fiefs and/or private armies, obligated to pass their titles down through hand-picked children from imperial orphanages - are granted seats in the Imperial Assembly, a body within which proposals and advice are presented before the Underking in daily sessions. The size of the assembly must always be three times the number of nobles, a number which is maintained in various ways as seen fit by the Underking - some abduct commoners from off the street, occasionally these seats are filled with patsies and yes-men. In accordance with the latest verdict of the retired Underking, the remainder of the Imperial Assembly is currently filled with sailors and bards - it is the fear of every travelling man to be stopped at a checkpoint and made to read legislation.
+
+The people of Hel'lnoh are not content to settle for anything but a truly worthy Underking. In the event that a new monarch is needed, aspirants to the throne must unanimously agree to the holding of the **Trial of Succession** on the day of the winters solstice. Though not strictly necessary, it is expected that aspirants will write a letter of approval in the event of their assassination or natural death before the Succession - so long as their body and soul are accounted for, pre-Trial deaths are both expected and encouraged. Still, it is in good taste to leave enough opponents to challenge oneself and one's companions during the Trial's bare-skinned gladiatorial tournaments.
 
 ### Economy
 
 ### History
+The ancient Empire of Hel was truly vast at the height of its power - the whole of the Inner Sea was subject to its laws, and it is written that the sewers of the capital were lined with gold. So great was its wealth, silver coins had fallen out of use on the Haashug Peninsula - to prevent devaluation of the currency, the ancient emperors established the use of the imperial pearl (*Nacrasparah*), a measure that is still in use today.
+
+Its fall was chaotic and shrouded in mystery; few records were created in this time, and even the dwarven traditions did not preserve what had befallen the Empire - but result was certain. Two hundred years before the start of this calendar cycle, Hel lay in ruins - and much of its periphery was ruled by strange kingdoms that spoke an unknown tongue, wrote in unknown scripts. The tongue of Old Choroic was forever lost, and there was hardly a trace of the great empire that had ruled a hundred million souls.
+
+Yet, for all that had occurred, the capital city still stood - the traditions of the Empire had survived, and an Underqueen ruled from the throne.
+
+The Shahadie Underqueen was a consummate student of the arcane arts, and greatly enjoyed debating the natural qualities of magic. It is said that she enjoyed close friendships with many sky-witches, who sent her gifts of enchanted kites and carpets that stood still in the air; these she would use to visit faraway lands on expeditions and diplomatic missions, bringing back gifts and bounties she used to restore the crumbling roads and temples that littered ancient Oruus. Slowly, she built a reputation as a great warrior, sage, and diplomat - many a monarch must have envied her, in those times.
+
+As Oruus' wealth grew, so did the ambitions of surrounding kingdoms, envious and greedy - but the Shahadie Underqueen was a formidable foe, and a coalition slowly formed around the ancient city. Siege weapons, soldiers, and supplies were gathered; the Underqueen was not blind, and knew what was to come. The armies of Oruus rallied - and as was tradition, the Underqueen struck first.
+
+The Underqueen did not have many soldiers, but one did not become an empress by being unprepared; they had been trained in the Arts and made strong, so that the soldiers of Oruus towered over the soldiers of the enemy. Their magic could shatter stone and ice, but the arrows of the enemy could not pierce their skins; one soldier of Oruus would be a match for ten raised by a lesser monarch. No mercy was granted to the generals, who were complicit, nor the nobles, who had the gall to attack her - the campaign of the Shahadie Underqueen would be so brutal and devastating that, by its end, the whole of the Hel Caldera - even territories held by neutral states - would be relinquished to Her Majesty's domain, out of fear and respect for her power.
+
+In the year 37, the Underqueen saw fit to declare a new era. The Empire of Hel may have long passed, but Oruus alone her domain was no longer - so marked the beginning of **Hel'lnoh**, hegemon of the Haashug Peninsula and preserver of the imperial legacy.
 
 ### Assets
 
