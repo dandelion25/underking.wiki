@@ -82,7 +82,7 @@ As Oruus' wealth grew, so did the ambitions of surrounding kingdoms, envious and
 
 The Underqueen did not have many soldiers, but one did not become an empress by being unprepared; they had been trained in the Arts and made strong, so that the soldiers of Oruus towered over the soldiers of the enemy. Their magic could shatter stone and ice, but the arrows of the enemy could not pierce their skins; one soldier of Oruus would be a match for ten raised by a lesser monarch. No mercy would be granted to the enemy generals, who dared to attack her, nor the nobles, who had the gall to resist her: their heads would be returned by catapult during the sieges of their cities, which would be burned to ashes in the midst of her inevitable victory. the campaign of the Shahadie Underqueen would be so brutal and devastating that, by its end, the whole of the Hel Caldera - even territories held by neutral states - would be relinquished to Her Majesty's domain, out of fear and respect for her power.
 
-In the year 37, the Underqueen assembled her court to organize her acquisitions. So she spoke: that the Empire was long gone, but Oruus alone her holdings were no longer - so began the history of **Hel'lnoh**, hegemon of the Haashug Peninsula and preserver of the imperial legacy.
+In the year 37, the Underqueen assembled her court to organize her acquisitions. So she spoke: that the Empire was long gone, but Oruus alone her holdings were no longer - so was established **Hel'lnoh**, 'Offspring of Hel', destined hegemon of the Haashug Peninsula and preserver of the imperial legacy.
 
 ### Assets
 
