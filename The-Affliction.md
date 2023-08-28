@@ -31,34 +31,70 @@ Other focus types may be created by a DM as needed; these are just a few.
 
 The Affliction is seldom straightforward in its development. Many of its symptoms can be strangely benign, others deadly - but those far progressed in their affliction seldom consider theirs a life worth living.
 
-To select your symptoms, roll a d100. With permission of your DM, you may choose to roll again.
+To select your symptoms, roll a d20. With permission of your DM, you may choose to roll again. Repeated rolls will progress that symptom to a new level.
 
 | Stage | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Warp | 0 | 5 | 10 | 25 | 50 | 100 |
 | Symptoms | 0 | 2 | 3 | 4 | 5 | 6 |
 
-| NUM | TYPE | STAGE | DESCRIPTION |
+| NUM | TYPE | LVL | DESCRIPTION |
 | --- | --- | --- | --- |
-| 1 | Mental | STAGE 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
-||| STAGE 2 | testtesttest
-||| STAGE 3 | testtesttest
-| 2 | Thaumic | Any targeted spell you cast will also target yourself. |
-| 3 | Physical | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
-| 4 | Physical | You cannot open or close your eyes - another must do it for you. |
-| 5 | Mental | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
-| 6 | Thaumic | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw against your own spell save DC to toss it away. |
-| 7 | Mental | You are plagued constantly by the sound of distant bells; if your Flux is greater than or equal to your Inoculation, you will be deafened by it. Certain artifacts are known to relieve this pressure. |
-| 8 | Thaumic | You lose the ability to cast magic. Your presence acts like an antimagic field, suppressing all magic in a 10 ft radius. |
+| 1 | Mental | 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 2 | Thaumic | 1 | Any targeted spell you cast will also target yourself. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 3 | Physical | 1 | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 4 | Physical | 1 | You cannot open or close your eyes - another must do it for you. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 5 | Mental | 1 | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 6 | Thaumic | 1 | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw against your own spell save DC to toss it away. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 7 | Mental | 1 | You are plagued constantly by the sound of distant bells; if your Flux is greater than or equal to your Inoculation, you will be deafened by it. Certain artifacts are known to relieve this pressure. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 8 | Thaumic | 1 | You lose the ability to cast magic. Your presence acts like an antimagic field, suppressing all magic in a 10 ft radius. |
 | 9 | Physical | You must pluck one flower a day, and keep it on your person as it wilts; failure to do so will cause you to fall into a deep sleep until a freshly plucked flower is brought to you. You no longer age. |
-| 10 | Thaumic | At the beginning of each day, add 1d6 to your Flux. |
-| 11 | Mental | You are compelled to repeat the words of anyone in a 10 ft radius; cutting out the tongue will render these words unintelligible. |
-| 12 | Thaumic | You body has become unstable. You take double damage from spells, and non-damaging/healing spells deal 1d6 Force damage. |
-| 13 | Thaumic | Some time in the next day, you will be approached by an unknown creature that only you can see. It will follow you and heed your commands. It is capable of teleporting anywhere within 30 feet of you, and can attack a creature for 1d4 psychic damage; as an action, you can call it back to your person. it cannot be separated from you, and cannot interact with physical objects. It may be used as an arcane focus. |
-| 14 | Physical | You gain the ability to eat moss, grass, and lichens; you can no longer eat anything else. |
-| 15 | Mental, Thaumic | Something is trying to find you. You gain Visibility, which falls by 2 points every long rest. Speaking to a stranger increases your visibility by 5. Speaking to someone outside your party increases your visibility by 1. Casting a spell in public increases your visibility by 1. Leaving survivors in combat will increase your visibility by 1. Once your Visibility reaches 10, people you have never met will know your name. At 20, you gain disadvantage on Deception checks. At 30, others will instinctually avoid associating with you. At 50, you are taken away. |
-| 16 | Thaumic | You can see as if casting Detect Magic at all times. Spells cast on you will cause you to go blind until the end of your next turn. |
-| 17 | Physical, Thaumic | You lose control of one of your hands, which dangles limply from your wrist; any harm done towards it will cause it to respond in kind through unknown means. An attack roll directed towards you triggers a Dexterity saving throw, with the attack roll as the DC. If you succeed and are hit, the offending creature will suffer what you suffer.
-| 18 | Mental | Each time an attack against you misses, make a Wisdom saving throw against your spell save DC. On failure, take 1d6 psychic damage. |
-| 19 | Thaumic | The air around you smells distinctly of ozone. |
-| 20 | Mental, Thaumic | Spells no longer require somatic components. You cannot describe or speak aloud the name of a spell you have ready without casting it. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 10 | Thaumic | 1 | At the beginning of each day, add 1d6 to your Flux. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 11 | Mental | 1 | You are compelled to repeat the words of anyone in a 10 ft radius; cutting out the tongue will render these words unintelligible. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 12 | Thaumic | 1 | Your body has become unstable. You take double damage from spells, and non-damaging/healing spells deal 1d6 Force damage. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 13 | Thaumic | 1 | Some time in the next day, you will be approached by an unknown creature that only you can see. It will follow you and heed your commands. It is capable of teleporting anywhere within 30 feet of you, and can attack a creature for 1d4 psychic damage; as an action, you can call it back to your person. it cannot be separated from you, and cannot interact with physical objects. It may be used as an arcane focus (see: FRIEND). |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 14 | Physical | 1 | You gain the ability to eat moss, grass, and lichens; you can no longer eat anything else. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 15 | Mental, Thaumic | 1 | Something is trying to find you. You gain Visibility, which falls by 2 points every long rest. Speaking to a stranger increases your visibility by 5. Speaking to someone outside your party increases your visibility by 1. Casting a spell in public increases your visibility by 1. Leaving survivors in combat will increase your visibility by 1. Once your Visibility reaches 10, people you have never met will know your name. At 20, you gain disadvantage on Deception checks. At 30, others will instinctually avoid associating with you. At 50, you are taken away. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 16 | Thaumic | 1 | You can see as if casting Detect Magic at all times. Spells cast on you will cause you to go blind until the end of your next turn. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 17 | Physical, Thaumic | 1 | You lose control of one of your hands, which dangles limply from your wrist; any harm done towards it will cause it to respond in kind through unknown means. An attack roll directed towards you triggers a Dexterity saving throw, with the attack roll as the DC. If you succeed and are hit, the offending creature will suffer what you suffer. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 18 | Mental | 1 | Each time an attack against you misses, make a Wisdom saving throw against your spell save DC. On failure, take 1d6 psychic damage. |
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 19 | Thaumic | 1 | Air within 10 feet of you smells distinctly of ozone. The smell cannot be suppressed by any means, even without a nose.|
+||| 2 | testtesttest
+||| 3 | testtesttest
+| 20 | Mental, Thaumic | 1 | Spells no longer require somatic components. You cannot describe or speak aloud the name of a spell you have ready without casting it. |
+||| 2 | testtesttest
+||| 3 | testtesttest
