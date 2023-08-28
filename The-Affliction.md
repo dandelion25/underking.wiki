@@ -38,13 +38,13 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 | Warp | 0 | 5 | 10 | 25 | 50 | 100 |
 | Symptoms | 0 | 2 | 3 | 4 | 5 | 6 |
 
-| NUM | TYPE | LVL | DESCRIPTION |
+| NUM | TYP | SEV | DESCRIPTION |
 | --- | --- | --- | --- |
-| 1 | Mental | 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
-||| 2 | testtesttest
-||| 3 | testtesttest
-| 2 | Thaumic | 1 | Any targeted spell you cast will also target yourself. |
-||| 2 | testtesttest
+| 1 | Mental | i | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
+||| ii | testtesttest
+||| iii | testtesttest
+| 2 | Thaumic | 1 | Any single-target spell you cast will also target yourself. |
+||| 2 | 
 ||| 3 | testtesttest
 | 3 | Physical | 1 | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
 ||| 2 | testtesttest
