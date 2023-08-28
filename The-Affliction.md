@@ -38,11 +38,11 @@ To select your symptoms, roll a d100. With permission of your DM, you may choose
 | Warp | 0 | 5 | 10 | 25 | 50 | 100 |
 | Symptoms | 0 | 2 | 3 | 4 | 5 | 6 |
 
-| NUM | TYPE | DESCRIPTION |
-| --- | --- | --- |
-| 1 | Mental | STAGE 1: Every so often, you hear something no one else hears. Some of it holds grains of truth. 
-STAGE 2: testtesttest
-STAGE 3: testtesttest |
+| NUM | TYPE | STAGE | DESCRIPTION |
+| --- | --- | --- | --- |
+| 1 | Mental | STAGE 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
+||| STAGE 2 | testtesttest
+||| STAGE 3 | testtesttest
 | 2 | Thaumic | Any targeted spell you cast will also target yourself. |
 | 3 | Physical | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
 | 4 | Physical | You cannot open or close your eyes - another must do it for you. |
