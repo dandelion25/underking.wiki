@@ -31,7 +31,7 @@ Other focus types may be created by a DM as needed; these are just a few.
 
 The Affliction is seldom straightforward in its development. Many of its symptoms can be strangely benign, others deadly - but those far progressed in their affliction seldom consider theirs a life worth living.
 
-To select your symptoms, roll a d20. With permission of your DM, you may choose to roll again. Repeated rolls will progress that symptom to a new level.
+To select your symptoms, roll a d20. With permission of your DM, you may choose to roll again. Repeated rolls will progress that symptom to the next level of severity (SEV), adding new effects.
 
 | Stage | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -40,18 +40,18 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 
 | NUM | TYP | SEV | DESCRIPTION |
 | --- | --- | --- | --- |
-| 1 | Mental | i | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
-||| ii | testtesttest
-||| iii | testtesttest
+| 1 | Mental | 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. 
+||| 2 | You can ask a single question in response. Make a DC15 WIS save; on success, it will answer.
+||| 3 | 
 | 2 | Thaumic | 1 | Any single-target spell you cast will also target yourself. |
 ||| 2 | 
 ||| 3 | testtesttest
-| 3 | Physical | 1 | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
-||| 2 | testtesttest
-||| 3 | testtesttest
+| 3 | Mental | 1 | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
+||| 2 | You sink deeper into the mask; skill checks contradicting your role will now suffer disadvantage. If you succeed regardless, a porcelain mask resembling you will drop from your head and shatter, inflicting 1d12 psychic damage onto yourself. Choose a new role.
+||| 3 | Your dropped masks no longer shatter. You can use a bonus action to replace your mask at will, with no penalty.
 | 4 | Physical | 1 | You cannot open or close your eyes - another must do it for you. |
-||| 2 | testtesttest
-||| 3 | testtesttest
+||| 2 | You cannot hear any sound unless told to listen for it - you retain three instructions at any given time. You no longer require sleep.
+||| 3 | You cannot open or close your mouth fully - another must do it for you. You no longer accumulate Warp.
 | 5 | Mental | 1 | Choose between laughing, crying, or screaming. When performing a speech skill check or casting a spell with a verbal component, you must make a Wisdom saving throw (DC 10). Failing it induces an uncontrollable bout of your chosen action. |
 ||| 2 | testtesttest
 ||| 3 | testtesttest
