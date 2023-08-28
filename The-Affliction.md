@@ -64,11 +64,11 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 || 1 | Whenever you target or create an object or creature with a spell, roll a d6. If you roll a 2 or below, you will perceive the object as being infested by tiny creatures; touching it will dispel the effect and deal 1d4 psychic damage. If you are already touching the object, make a Dexterity saving throw against your own spell save DC to toss it away. |
 || 2 | testtesttest |
 || 3 | testtesttest |
-| 7 | Mental | **Ceremony** |
+| 7 | Mental | **Terminal Ceremony** |
 || 1 | You are plagued constantly by the sound of distant bells; if your Flux is greater than or equal to your Inoculation, you will be deafened by it. Certain artifacts are known to relieve this pressure. |
 || 2 | testtesttest |
 || 3 | testtesttest |
-| 8 | Thaumic | **The Daydreamer** |
+| 8 | Thaumic | **Daydreamer** |
 || 1 | You lose the ability to cast magic. Your presence acts like an antimagic field, suppressing all magic in a 10 ft radius. |
 || 2 | testtesttest |
 || 3 | testtesttest |
@@ -76,8 +76,8 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 || 1 | You must pluck one flower a day, and keep it on your person as it wilts; failure to do so will cause you to fall into a deep sleep until a freshly plucked flower is brought to you. You no longer age. |
 || 2 | testtesttest |
 || 3 | testtesttest |
-| 10 | Thaumic | **The Weary** |
-|| 1 | At the beginning of each day, add 1d6 to your Flux. |
+| 10 | Thaumic | **Songs of the Wandsmen** |
+|| 1 | If a long rest ends under the open sky, add 1d6 to your Flux. Successful skill checks involving a the sky will give you 1d4 Flux.  |
 || 2 | testtesttest |
 || 3 | testtesttest |
 | 11 | Mental | **I Am Closest** |
@@ -108,7 +108,7 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 || 1 | You lose control of one of your hands, which dangles limply from your wrist; any harm done towards it will cause it to respond in kind through unknown means. An attack roll directed towards you triggers a Dexterity saving throw, with the attack roll as the DC. If you succeed and are hit, the offending creature will suffer what you suffer. |
 || 2 | testtesttest |
 || 3 | testtesttest |
-| 18 | Mental | **PLACEHOLDER** |
+| 18 | Mental | **Correct** |
 || 1 | Each time an attack against you misses, make a Wisdom saving throw against your spell save DC. On failure, take 1d6 psychic damage. |
 || 2 | testtesttest |
 || 3 | testtesttest |
