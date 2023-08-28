@@ -11,7 +11,7 @@ For hundreds of years, **Hel'lnoh's** vast and well-equipped armies have maintai
 
 The **Underking** is champion and emperor of the glorious state of **Hel'lnoh**. Though young and relatively unmarked for one of his people, he is respected throughout the known world as an undefeated duellist and general; over three hundred years of putting down Hel's rivals and internal uprisings, he has never once failed to bring victory to the kingdom of Hel'lnoh. Alas - after three hundred and seventy years of governing, duties and proceedings of the court no longer fail to arouse his profound and utter disinterest.
 
-It is understood that His Majesty is fed up with governing. The Underking has many duties, least of which is dealing with the petty squabbling of the Kingdom's bloated nobility; it is a testament to His patience and skill, that his only physical ailment is a persistent case of stress-induced hemorrhoids. His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and handsome - and despite legions of courtiers desperate to stop it, the Underking has officially declared himself unfit for the throne.
+It is understood that His Majesty is fed up with governing. The Underking has many duties, least of which is dealing with the petty squabbling of the Kingdom's bloated nobility; it is a testament to His patience and skill, that his only physical ailment is a persistent case of stress-induced hemorrhoids. His Majesty has expressed a desire to retire to the island province of **Un-bahham'as** while he is still young and adventurous - no longer heeding the pleas of his ever-embattled courtiers, the Underking has officially declared himself unfit for the throne.
 
 
 ***
