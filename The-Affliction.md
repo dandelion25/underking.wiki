@@ -62,7 +62,7 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 ||| 2 | testtesttest
 ||| 3 | testtesttest
 | 8 | Thaumic | 1 | You lose the ability to cast magic. Your presence acts like an antimagic field, suppressing all magic in a 10 ft radius. |
-| 9 | Physical | You must pluck one flower a day, and keep it on your person as it wilts; failure to do so will cause you to fall into a deep sleep until a freshly plucked flower is brought to you. You no longer age. |
+| 9 | Physical | 1 | You must pluck one flower a day, and keep it on your person as it wilts; failure to do so will cause you to fall into a deep sleep until a freshly plucked flower is brought to you. You no longer age. |
 ||| 2 | testtesttest
 ||| 3 | testtesttest
 | 10 | Thaumic | 1 | At the beginning of each day, add 1d6 to your Flux. |
