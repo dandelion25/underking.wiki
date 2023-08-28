@@ -40,7 +40,9 @@ To select your symptoms, roll a d100. With permission of your DM, you may choose
 
 | NUM | TYPE | DESCRIPTION |
 | --- | --- | --- |
-| 1 | Mental | Every so often, you hear something no one else hears. Some of it holds grains of truth. |
+| 1 | Mental | STAGE 1: Every so often, you hear something no one else hears. Some of it holds grains of truth. 
+STAGE 2: testtesttest
+STAGE 3: testtesttest |
 | 2 | Thaumic | Any targeted spell you cast will also target yourself. |
 | 3 | Physical | At the beginning of your day, choose one of the following: joy, sadness, anger, fear. Your voice and countenance will change to fit the chosen role until the next long rest. Skill checks that reinforce your role (grovelling, intimidation, fleeing, etc.) will be affected by your proficiency bonus regardless of your actual skill. |
 | 4 | Physical | You cannot open or close your eyes - another must do it for you. |
@@ -60,84 +62,3 @@ To select your symptoms, roll a d100. With permission of your DM, you may choose
 | 18 | Mental | Each time an attack against you misses, make a Wisdom saving throw against your spell save DC. On failure, take 1d6 psychic damage. |
 | 19 | Thaumic | The air around you smells distinctly of ozone. |
 | 20 | Mental, Thaumic | Spells no longer require somatic components. You cannot describe or speak aloud the name of a spell you have ready without casting it. |
-| 21 | Mental, Physical | mrelmrelrmelrm |
-| 22 | mrlmrlrm | mrelmrelrmelrm |
-| 23 | mrlmrlrm | mrelmrelrmelrm |
-| 24 | mrlmrlrm | mrelmrelrmelrm |
-| 25 | mrlmrlrm | mrelmrelrmelrm |
-| 26 | mrlmrlrm | mrelmrelrmelrm |
-| 27 | mrlmrlrm | mrelmrelrmelrm |
-| 28 | mrlmrlrm | mrelmrelrmelrm |
-| 29 | mrlmrlrm | mrelmrelrmelrm |
-| 30 | mrlmrlrm | mrelmrelrmelrm |
-| 31 | mrlmrlrm | mrelmrelrmelrm |
-| 32 | mrlmrlrm | mrelmrelrmelrm |
-| 33 | mrlmrlrm | mrelmrelrmelrm |
-| 34 | mrlmrlrm | mrelmrelrmelrm |
-| 35 | mrlmrlrm | mrelmrelrmelrm |
-| 36 | mrlmrlrm | mrelmrelrmelrm |
-| 37 | mrlmrlrm | mrelmrelrmelrm |
-| 38 | mrlmrlrm | mrelmrelrmelrm |
-| 39 | mrlmrlrm | mrelmrelrmelrm |
-| 40 | mrlmrlrm | mrelmrelrmelrm |
-| 41 | mrlmrlrm | mrelmrelrmelrm |
-| 42 | mrlmrlrm | mrelmrelrmelrm |
-| 43 | mrlmrlrm | mrelmrelrmelrm |
-| 44 | mrlmrlrm | mrelmrelrmelrm |
-| 45 | mrlmrlrm | mrelmrelrmelrm |
-| 46 | mrlmrlrm | mrelmrelrmelrm |
-| 47 | mrlmrlrm | mrelmrelrmelrm |
-| 48 | mrlmrlrm | mrelmrelrmelrm |
-| 49 | mrlmrlrm | mrelmrelrmelrm |
-| 50 | mrlmrlrm | mrelmrelrmelrm |
-| 51 | mrlmrlrm | mrelmrelrmelrm |
-| 52 | mrlmrlrm | mrelmrelrmelrm |
-| 53 | mrlmrlrm | mrelmrelrmelrm |
-| 54 | mrlmrlrm | mrelmrelrmelrm |
-| 55 | mrlmrlrm | mrelmrelrmelrm |
-| 56 | mrlmrlrm | mrelmrelrmelrm |
-| 57 | mrlmrlrm | mrelmrelrmelrm |
-| 58 | mrlmrlrm | mrelmrelrmelrm |
-| 59 | mrlmrlrm | mrelmrelrmelrm |
-| 60 | mrlmrlrm | mrelmrelrmelrm |
-| 61 | mrlmrlrm | mrelmrelrmelrm |
-| 62 | mrlmrlrm | mrelmrelrmelrm |
-| 63 | mrlmrlrm | mrelmrelrmelrm |
-| 64 | mrlmrlrm | mrelmrelrmelrm |
-| 65 | mrlmrlrm | mrelmrelrmelrm |
-| 66 | mrlmrlrm | mrelmrelrmelrm |
-| 67 | mrlmrlrm | mrelmrelrmelrm |
-| 68 | mrlmrlrm | mrelmrelrmelrm |
-| 69 | mrlmrlrm | mrelmrelrmelrm |
-| 70 | mrlmrlrm | mrelmrelrmelrm |
-| 71 | mrlmrlrm | mrelmrelrmelrm |
-| 72 | mrlmrlrm | mrelmrelrmelrm |
-| 73 | mrlmrlrm | mrelmrelrmelrm |
-| 74 | mrlmrlrm | mrelmrelrmelrm |
-| 75 | mrlmrlrm | mrelmrelrmelrm |
-| 76 | mrlmrlrm | mrelmrelrmelrm |
-| 77 | mrlmrlrm | mrelmrelrmelrm |
-| 78 | mrlmrlrm | mrelmrelrmelrm |
-| 79 | mrlmrlrm | mrelmrelrmelrm |
-| 80 | mrlmrlrm | mrelmrelrmelrm |
-| 81 | mrlmrlrm | mrelmrelrmelrm |
-| 82 | mrlmrlrm | mrelmrelrmelrm |
-| 83 | mrlmrlrm | mrelmrelrmelrm |
-| 84 | mrlmrlrm | mrelmrelrmelrm |
-| 85 | mrlmrlrm | mrelmrelrmelrm |
-| 86 | mrlmrlrm | mrelmrelrmelrm |
-| 87 | mrlmrlrm | mrelmrelrmelrm |
-| 88 | mrlmrlrm | mrelmrelrmelrm |
-| 89 | mrlmrlrm | mrelmrelrmelrm |
-| 90 | mrlmrlrm | mrelmrelrmelrm |
-| 91 | mrlmrlrm | mrelmrelrmelrm |
-| 92 | mrlmrlrm | mrelmrelrmelrm |
-| 93 | mrlmrlrm | mrelmrelrmelrm |
-| 94 | mrlmrlrm | mrelmrelrmelrm |
-| 95 | mrlmrlrm | mrelmrelrmelrm |
-| 96 | mrlmrlrm | mrelmrelrmelrm |
-| 97 | mrlmrlrm | mrelmrelrmelrm |
-| 98 | mrlmrlrm | mrelmrelrmelrm |
-| 99 | mrlmrlrm | mrelmrelrmelrm |
-| 100 | mrlmrlrm | mrelmrelrmelrm |
-
