@@ -40,10 +40,10 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 
 | NUM | TYP/LVL | DESCRIPTION |
 | --- | --- | --- |
-| 1 | Mental | **Little Whispers** |
+| 1 | Mental | **Lilisces' Listeners** |
 || 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. |
 || 2 | You can ask a single question in response. Make a DC15 WIS save; on success, it will answer. |
-|| 3 |  |
+|| 3 | You can put a name to the whispers.  |
 | 2 | Thaumic | **Dream Solipsis** |
 || 1 | Any single-target spell you cast will also target yourself. |
 || 2 |  |
