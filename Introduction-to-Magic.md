@@ -21,7 +21,6 @@ NEW: MAGIC STATS
 There is no hard limit to your Flux buildup; however, exceeding the limits of your Inoculation will cause the following complications.
 1. Once your Flux equals your Inoculation, take 1d6 damage for every additional point of Flux contributed from spells or other phenomena.
 2. Any Flux remaining at the end of a long rest will be added to your Warp.
-3. If your 
 
 ---
 
