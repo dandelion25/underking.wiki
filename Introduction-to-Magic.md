@@ -8,7 +8,7 @@
 
 CHANGES: CASTING SPELLS
 * Arcane foci have additional properties. For new behaviour, see [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction).
-* Spell slots now affect another property. See: **Flux**
+* Spell slots now constitute another property. See: **Flux**
 
 CHANGES: PREPARING SPELLS
 * Spells can be used with this system in place of the spell slot system.
