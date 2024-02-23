@@ -20,9 +20,9 @@ NEW: MAGIC STATS
 * **Warp**. This stat represents your buildup of permanent thaumic pollution. See [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction) for its effects.
 
 There is no hard limit to your Flux buildup; however, exceeding the limits of your Inoculation will cause the following complications.
-1. Once your Flux exceeds your Inoculation, take 1d6 damage for every additional point of Flux from spells or other phenomena.
-3. Any Flux remaining at the end of a long rest will be subtracted from your maximum health until the next long rest.
+1. Once your Flux equals your Inoculation, take 1d6 damage for every additional point of Flux contributed from spells or other phenomena.
 2. Any Flux remaining at the end of a long rest will be added to your Warp.
+3. If your 
 
 ---
 
