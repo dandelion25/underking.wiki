@@ -40,10 +40,10 @@ To select your symptoms, roll a d20. With permission of your DM, you may choose 
 
 | NUM | TYP/LVL | DESCRIPTION |
 | --- | --- | --- |
-| 1 | Mental | **Lilisces' Listeners** |
-|| 1 | Every so often, you hear something no one else hears. Some of it holds grains of truth. |
-|| 2 | You can ask a single question in response. Make a DC15 WIS save; on success, it will answer. |
-|| 3 | You can put a name to the whispers.  |
+| 1 | Mental | **Lilisces' Listener** |
+|| 1 | You hear something no one else hears. When making any perception check, roll a 1d4; on a 4, fail the check and detect a presence. When making any speech-related skill check, a 4 will cause you to go mute for 1 minute. |
+|| 2 | You can ask one yes or no question to the presence in regards to your failed perception check. Make a DC15 WIS save; on success you will receive an answer, and take 1d12 psychic damage. Failure will cause you to go deaf, lasting for five minutes. |
+|| 3 |  |
 | 2 | Thaumic | **Dream Solipsis** |
 || 1 | Any single-target spell you cast will also target yourself. |
 || 2 |  |
