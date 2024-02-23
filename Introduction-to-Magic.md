@@ -8,8 +8,7 @@
 
 CHANGES: CASTING SPELLS
 * Arcane foci have additional properties. For new behaviour, see [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction).
-* Spell slots now have another use. See: **Flux**
-* Material components must be available when casting spells, even with a focus. They need not be consumed; this is up to the DM.
+* Spell slots now affect another property. See: **Flux**
 
 CHANGES: PREPARING SPELLS
 * Spells can be used with this system in place of the spell slot system.
