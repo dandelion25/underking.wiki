@@ -20,5 +20,8 @@
   * [CASTING: Visions and Nightmares]
   * [INFUSION: Witches and Alchemy]
   * [CATALYSIS: A Kittenic Legacy]
-* [Arcane Disciplines](https://github.com/dandelion25/underking/wiki/Arcane-Disciplines)
 * [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction)
+* [The Arcane Disciplines](https://github.com/dandelion25/underking/wiki/Arcane-Disciplines)
+  * [The Besaric Arts](https://github.com/dandelion25/underking/wiki/Arcane-Disciplines#dreams-of-the-outsiders-the-besaric-arts)
+  * [The Nacraic Reveries](https://github.com/dandelion25/underking/wiki/Arcane-Disciplines#the-blood-of-stones-the-nacraic-reveries)
+  * [The Learnings of Catalhiixis](https://github.com/dandelion25/underking/wiki/Arcane-Disciplines#elixirs-of-fury-the-learnings-of-catalhiixis)
