@@ -20,4 +20,5 @@
   * [CASTING: Visions and Nightmares]
   * [INFUSION: Witches and Alchemy]
   * [CATALYSIS: A Kittenic Legacy]
+* [Arcane Disciplines](https://github.com/dandelion25/underking/wiki/Arcane-Disciplines)
 * [The Affliction](https://github.com/dandelion25/underking/wiki/The-Affliction)
